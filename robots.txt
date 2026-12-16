@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://offerdesignlab.dothome.co.kr/sitemap.xml

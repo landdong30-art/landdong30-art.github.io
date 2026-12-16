@@ -3,166 +3,361 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>오퍼디자인랩 | 노후 건물 리모델링 · 호스텔 · 사무실 · 상업 공간</title>
+<title>오퍼디자인랩 ODL | 노후 건물 리모델링 · 숙박업 · 상업 공간 인테리어</title>
 <meta name="description" content="서울·경기 노후 건물 리모델링, 대수선, 용도변경, 호스텔·숙박업, 사무실, 상업 공간 인테리어. 설계부터 시공까지 한 팀이 맡습니다. 강남구 삼성로108길 5, 삼성중앙역 도보 3분.">
-<meta name="claude:search" content="오퍼디자인랩 임시 홈페이지 한 장짜리. 첫 화면, 인사말, 서비스 4가지, 대표 프로젝트 10개(사진 갤러리), 오시는 길 약도, 상담 문의 방법. 흰 바탕 먹색 글자 주홍 강조, 프리텐다드.">
 <meta property="og:title" content="오퍼디자인랩 | Offer Design Lab">
-<meta property="og:description" content="낡은 건물에도 다음 이야기가 있어요. 서울·경기 건물 리모델링 · 호스텔 · 사무실 · 상업 공간">
-<meta property="og:image" content="images/hero.jpg">
+<meta property="og:description" content="오래된 공간을 항상 새로운 공간으로 바꾸는 디자인. 노후 건물 리모델링 · 숙박업 · 상업 공간">
+<meta property="og:image" content="http://offerdesignlab.dothome.co.kr/images/hero.jpg">
+<meta property="og:url" content="http://offerdesignlab.dothome.co.kr/">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#037cc4">
+<link rel="canonical" href="http://offerdesignlab.dothome.co.kr/">
+<!-- 네이버 서치어드바이저 인증 태그를 받으면 바로 아래 줄에 붙여 넣기 -->
+<!-- <meta name="naver-site-verification" content="여기에 코드"> -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"오퍼디자인랩 Offer Design Lab","alternateName":"ODL","url":"http://offerdesignlab.dothome.co.kr/","image":"http://offerdesignlab.dothome.co.kr/images/hero.jpg","telephone":"+82-2-553-8333","email":"landdong@naver.com","address":{"@type":"PostalAddress","streetAddress":"삼성로108길 5, 1층","addressLocality":"강남구","addressRegion":"서울특별시","addressCountry":"KR"},"sameAs":["https://www.instagram.com/offer_design.lab/","https://www.instagram.com/hope_offer/","https://blog.naver.com/landdong"]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Mrs+Saint+Delafield&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-/* VOICE work: 한 달 동안 쓰는 회사 소개 한 장 — 사례가 먼저 말하고 상담으로 끝나는 페이지
-   IDEA 건축 사무소의 작품집 표지 + 목차처럼 숫자를 단 섹션
-   PICTURE 첫 화면 전체를 채운 성수동 완공 외관 위의 큰 문장 '낡은 건물에도 다음 이야기가 있어요.'
-   COLOUR 흰 #fff, 먹 #111, 회색 괘선, 주홍 #e2401c 하나 */
-:root{--ink:#111;--sub:#6b6b68;--line:#e4e4e0;--soft:#f5f5f3;--red:#e2401c}
+/* v2 — 흑백 기본, 주홍은 상담 신청 버튼에만. 사진이 주인공, 글은 작고 여유 있게 */
+:root{--ink:#141414;--sub:#7a7a76;--line:#e6e6e2;--soft:#f6f6f4;--red:#037cc4}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 "Pretendard","Pretendard Variable",system-ui,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#fff;color:var(--ink);font:15.5px/1.8 "Pretendard","Pretendard Variable",system-ui,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
 a{color:inherit}
 img{display:block;max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.lbl{font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--sub)}
 /* nav */
-.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,border-color .3s,color .3s;border-bottom:1px solid transparent;color:#fff}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:900;letter-spacing:.02em;text-decoration:none;color:#fff;font-size:17px}
-.logo small{font-weight:500;opacity:.75;margin-left:8px;font-size:12px;letter-spacing:.08em}
-.menu{display:flex;gap:22px;font-size:14px;font-weight:600}
-.menu a{text-decoration:none;color:#fff}
-.nav.solid{background:#fff;border-bottom-color:var(--line)}
-.nav.solid .logo,.nav.solid .menu a{color:var(--ink)}
-.menu .cta{background:var(--red);color:#fff!important;padding:7px 14px;border-radius:4px}
+.logo{display:block;line-height:0}
+.logo img{height:30px;width:auto}
+.logo .lc{display:none}
+.nav.solid .logo .lw,body.mopen .logo .lw{display:none}
+.nav.solid .logo .lc,body.mopen .logo .lc{display:block}
+.menu{display:flex;gap:30px;font-size:13px;font-weight:500;letter-spacing:.04em;align-items:center}
+.menu a{text-decoration:none;opacity:.85}
+.menu a:hover{opacity:1}
+.menu a.on:not(.cta){opacity:1;box-shadow:inset 0 -1px 0 currentColor}
+.menu .cta{opacity:1;border-bottom:1px solid currentColor;padding-bottom:2px}
+.nav.solid{background:rgba(255,255,255,.96);border-bottom-color:var(--line);color:var(--ink);backdrop-filter:blur(8px)}
 @media(max-width:720px){.menu a:not(.cta){display:none}.logo small{display:none}}
 /* hero */
-.hero{position:relative;height:100svh;min-height:560px;color:#fff;display:flex;align-items:flex-end;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 70%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.1) 35%,rgba(0,0,0,.65))}
-.hero .wrap{position:relative;z-index:1;padding-bottom:9vh;width:100%}
-.hero .k{font-size:13px;font-weight:700;letter-spacing:.14em;opacity:.85}
-.hero h1{font-size:clamp(36px,6.4vw,84px);line-height:1.1;letter-spacing:-.035em;margin:14px 0 18px;font-weight:800}
-.hero h1 em{font-style:normal;color:#ffb39e}
-.hero p{font-size:clamp(15px,1.6vw,19px);max-width:34em;margin:0 0 26px;opacity:.92}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;font-weight:700;text-decoration:none;font-size:15px}
+.hero{position:relative;height:100svh;min-height:600px;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:#222}
+.slides{position:absolute;inset:0}
+.sl{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.4s ease}
+.sl.on{opacity:1}
+.sl img,.sl video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;transform:scale(1.0);transition:transform 7s linear}
+.sl.on img{transform:scale(1.07)}
+.dots{display:flex;gap:6px;justify-content:flex-end;margin-top:14px}
+.dots button{width:34px;height:20px;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.dots button::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:rgba(255,255,255,.35)}
+.dots button i{position:absolute;left:0;top:9px;height:2px;width:0;background:#fff}
+.dots button.on i{animation:fill var(--d,5.5s) linear forwards}
+.dots button.done i{width:100%}
+@keyframes fill{to{width:100%}}
+#capT{min-height:3.2em;transition:opacity .5s}
+@media (prefers-reduced-motion:reduce){.sl.on img{transform:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,0) 22%,rgba(0,0,0,.05) 40%,rgba(0,0,0,.7))}
+@media(max-width:720px){.hero::after{background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,0) 18%,rgba(0,0,0,.35) 42%,rgba(0,0,0,.8))}.cap #capT{display:none}.dots{justify-content:flex-start}}
+.hero .wrap{position:relative;z-index:1;padding-bottom:clamp(36px,8vh,80px);width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px}
+.hero .k{font-size:11.5px;font-weight:600;letter-spacing:.22em;opacity:.8}
+.hero h1{font-size:clamp(30px,4.6vw,62px);line-height:1.18;letter-spacing:-.04em;margin:16px 0 18px;font-weight:300}
+.hero h1 em{font-style:normal;font-weight:700}
+.hero p{font-size:clamp(14px,1.3vw,16px);max-width:32em;margin:0 0 30px;opacity:.88}
+.cap{font-size:11.5px;letter-spacing:.14em;opacity:.8;text-align:right;line-height:1.6}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.cap{text-align:left}}
+.btns{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;font-weight:600;text-decoration:none;font-size:14.5px;letter-spacing:.01em}
 .btn.red{background:var(--red);color:#fff}
-.btn.line{border:1px solid rgba(255,255,255,.7);color:#fff}
-.btn.ink{background:var(--ink);color:#fff}
+.btn.red:hover{background:#02659f}
+.tl{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;line-height:1.4;padding:0 0 2px;align-self:center;min-height:0}
+.btn.ink{background:none;border:1px solid var(--ink);color:var(--ink)}
+.btn.ink:hover{background:var(--ink);color:#fff}
 /* sections */
-section{padding:clamp(72px,10vw,130px) 0}
-.sh{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);border-top:2px solid var(--ink);padding-top:22px;margin-bottom:40px}
-.sh .no{font-size:14px;font-weight:800;color:var(--red)}
-.sh h2{font-size:clamp(28px,3.4vw,44px);line-height:1.2;letter-spacing:-.03em;margin:6px 0 0}
-.sh p{margin:0;color:#333;font-size:17px;align-self:end;max-width:40em}
+section{padding:clamp(88px,12vw,160px) 0}
+.sh{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);margin-bottom:clamp(40px,6vw,72px);align-items:end}
+.sh{position:relative;padding-top:22px;border-top:1px solid currentColor}
+.sh .no{display:flex;align-items:flex-start;gap:14px;font-size:11.5px;font-weight:600;letter-spacing:.18em;color:var(--sub)}
+.sh .no .n{font-size:clamp(48px,6.4vw,96px);font-weight:200;line-height:.82;letter-spacing:-.05em;color:currentColor;opacity:.9}
+.sh .no .l{padding-top:4px}
+section>.wrap>.sh{border-top-color:var(--ink)}
+#process .sh,#contact .sh{border-top-color:currentColor}
+.sh h2{font-size:clamp(30px,3.8vw,52px);line-height:1.15;letter-spacing:-.04em;margin:14px 0 0;font-weight:300}
+.sh p{margin:0;color:#555;font-size:15.5px;max-width:36em}
 @media(max-width:760px){.sh{grid-template-columns:minmax(0,1fr)}}
 /* greeting */
 .greet{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px)}
-.greet blockquote{margin:0;font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.5;letter-spacing:-.02em}
-.greet .body p{margin:0 0 16px;font-size:17px;color:#222}
-.greet .sign{margin-top:22px;font-weight:700}
-.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:56px}
-.sv{padding:22px 20px 6px 0}
-.sv+.sv{padding-left:20px;border-left:1px solid var(--line)}
-.sv b{display:block;font-size:12px;color:var(--red);letter-spacing:.08em}
-.sv h3{margin:6px 0;font-size:19px;letter-spacing:-.02em}
-.sv p{margin:0;font-size:14.5px;color:var(--sub)}
-@media(max-width:900px){.greet{grid-template-columns:minmax(0,1fr)}.services{grid-template-columns:repeat(2,minmax(0,1fr))}.sv:nth-child(3){padding-left:0;border-left:0}.sv:nth-child(n+3){border-top:1px solid var(--line)}}
+.greet blockquote{margin:0;font-size:clamp(19px,1.9vw,24px);font-weight:500;line-height:1.6;letter-spacing:-.025em}
+.greet .body{max-width:38em}
+.greet .body p{margin:0 0 18px;font-size:15.5px;color:#3a3a38}
+.greet .sign{margin-top:28px}
+.sign .script{font-family:"Mrs Saint Delafield",cursive;font-size:42px;font-weight:400;letter-spacing:0;line-height:1}
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(16px,2.4vw,36px);margin-top:clamp(64px,8vw,110px)}
+.sv{padding:22px 0 0;border-top:1px solid var(--ink)}
+.sv .ic{display:block;width:28px;height:28px;fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;margin-bottom:22px}
+.sv h3{margin:0 0 6px;font-size:16.5px;font-weight:600;letter-spacing:-.02em}
+.sv p{margin:0;font-size:13.5px;color:var(--sub);line-height:1.7}
+@media(max-width:900px){.greet{grid-template-columns:minmax(0,1fr)}.services{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}}
 /* projects */
-#projects{background:var(--soft)}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:-16px 0 26px}
-.filters button{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:#fff;padding:8px 14px;border-radius:99px;cursor:pointer;min-height:40px}
-.filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
-.card{background:#fff;border:0;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column}
-.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:#ddd}
-.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.card:hover .ph img{transform:scale(1.04)}
-.card .n{position:absolute;left:12px;top:12px;background:#111;color:#fff;font-size:12px;font-weight:800;padding:3px 8px}
-.card .ba{position:absolute;right:12px;top:12px;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;letter-spacing:.06em}
-.card .tx{padding:16px 18px 20px}
-.card .t{font-size:12.5px;font-weight:700;color:var(--red)}
-.card h3{margin:4px 0 2px;font-size:18px;line-height:1.4;letter-spacing:-.02em}
-.card .m{font-size:13.5px;color:var(--sub)}
+.filters{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0 0 36px}
+.filters button{font:inherit;font-size:14px;font-weight:500;border:0;background:none;padding:6px 0;cursor:pointer;color:var(--sub);border-bottom:1px solid transparent}
+.filters button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,5vw,72px) clamp(20px,3vw,40px)}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:block;width:100%}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.03)}
+.card .tx{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:8px;padding-top:16px;align-items:baseline}
+.card .n{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.card h3{margin:0;font-size:16.5px;font-weight:600;letter-spacing:-.02em;line-height:1.45}
+.card .m{grid-column:2/4;font-size:13px;color:var(--sub);margin-top:-4px}
+.card .t{font-size:12px;color:var(--sub);white-space:nowrap}
 /* modal */
-.ov{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.88);display:none;align-items:center;justify-content:center;padding:20px}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(250,250,248,.98);display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)}
 .ov.on{display:flex}
-.md{background:#fff;max-width:1000px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
-.md .gal{background:#111;position:relative}
-.md .gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.md .gnav{display:flex;gap:6px;padding:8px;background:#111}
-.md .gnav button{width:60px;height:45px;padding:0;border:2px solid transparent;cursor:pointer;background:#333}
-.md .gnav button[aria-current=true]{border-color:var(--red)}
-.md .gnav img{width:100%;height:100%;object-fit:cover}
-.md .info{padding:28px 26px}
-.md .info .t{font-size:12.5px;font-weight:700;color:var(--red)}
-.md h3{margin:6px 0 12px;font-size:24px;line-height:1.3;letter-spacing:-.02em}
-.md dl{display:grid;grid-template-columns:5em minmax(0,1fr);gap:6px 12px;margin:0 0 16px;font-size:14.5px;border-top:1px solid var(--line);padding-top:12px}
-.md dt{color:var(--sub);font-weight:600}.md dd{margin:0}
-.md p{font-size:15px;margin:0 0 18px}
-.x{position:absolute;right:16px;top:12px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;line-height:1;z-index:2}
+.md{background:#fff;max-width:1180px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,3vw,48px)}
+.md .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--soft)}
+.md .gnav{display:flex;gap:8px;padding-top:10px}
+.md .gnav button{width:64px;height:48px;padding:0;border:0;cursor:pointer;background:none;opacity:.45;transition:opacity .2s}
+.md .gnav button[aria-current=true]{opacity:1;outline:1px solid var(--ink);outline-offset:2px}
+.md .gnav img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+.ba{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--soft);user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .bf{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba .hd{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.ba .hd::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:.1em;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.ba .bl,.ba .al{position:absolute;top:14px;font-size:11px;font-weight:600;letter-spacing:.16em;color:#fff;background:rgba(0,0,0,.45);padding:4px 9px;pointer-events:none}
+.ba .bl{left:14px}.ba .al{right:14px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;-webkit-appearance:none;appearance:none}
+.md .gnav .cmp{font:inherit;font-size:12px;font-weight:600;color:var(--ink);border:1px solid var(--line)}
+.md .info{padding:8px 0 24px}
+.md .info .t{font-size:11.5px;font-weight:600;letter-spacing:.16em;color:var(--sub)}
+.md h3{margin:12px 0 22px;font-size:clamp(22px,2.2vw,28px);font-weight:500;line-height:1.3;letter-spacing:-.03em}
+.md dl{display:grid;grid-template-columns:5em minmax(0,1fr);margin:0 0 22px;font-size:14px;border-top:1px solid var(--ink)}
+.md dt,.md dd{padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+.md dt{color:var(--sub)}
+.md p{font-size:14.5px;margin:0 0 26px;color:#3a3a38}
+.x{position:fixed;right:clamp(14px,2.5vw,32px);top:12px;background:none;border:0;color:var(--ink);font-size:32px;font-weight:200;cursor:pointer;line-height:1;z-index:60}
 @media(max-width:760px){.md{grid-template-columns:minmax(0,1fr)}}
+/* team */
+.teamsec{padding:clamp(72px,9vw,120px) 0 0}
+.team{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);padding-top:22px;border-top:1px solid var(--ink)}
+.team .no{font-size:11.5px;font-weight:600;letter-spacing:.18em;color:var(--sub)}
+.team .tl2 p{margin:12px 0 0;font-size:14.5px;color:#55554f;max-width:22em}
+.tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.tm{margin:0}
+.tm .ph{aspect-ratio:3/4;overflow:hidden;background:var(--soft);display:flex;align-items:center;justify-content:center}
+.tm .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .5s}
+.tm:hover .ph img{filter:none}
+.tm .ph{position:relative}
+.tm .sig{position:absolute;left:7%;right:7%;bottom:7%;overflow:visible;font-family:"Mrs Saint Delafield",cursive;font-style:normal;font-size:clamp(24px,3vw,44px);line-height:1;color:#fff;transform:rotate(-7deg);transform-origin:left bottom;text-shadow:0 1px 10px rgba(0,0,0,.35);pointer-events:none;white-space:nowrap}
+.tm .ph span{font-size:48px;font-weight:300;color:var(--sub)}
+.tm figcaption{padding-top:18px}
+.tm blockquote{margin:0 0 16px;font-size:clamp(15px,1.4vw,17px);line-height:1.65;letter-spacing:-.02em;color:var(--ink)}
+.tm b{font-size:16px;font-weight:600;margin-right:8px}
+.tm small{font-size:13px;color:var(--sub);letter-spacing:.04em}
+@media(max-width:760px){.team{grid-template-columns:minmax(0,1fr)}.tg{gap:14px}.tm blockquote{font-size:14px}}
+/* guide */
+.guide{background:#fff;border-top:1px solid var(--line)}
+.gd{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+.gd figure{margin:0;box-shadow:0 18px 40px rgba(0,0,0,.18);max-width:340px;transform:rotate(-2deg)}
+.gd .no{font-size:11.5px;font-weight:600;letter-spacing:.18em;color:var(--sub)}
+.gd h2{font-size:clamp(28px,3.4vw,46px);line-height:1.18;letter-spacing:-.04em;margin:14px 0 16px;font-weight:300}
+.gd p{margin:0 0 26px;color:#55554f;max-width:34em}
+.gf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto;gap:10px;max-width:640px}
+.gf input[type=text],.gf input[type=tel]{font:inherit;font-size:16px;border:1px solid #c9c9c4;background:#fff;padding:13px 14px;border-radius:0;-webkit-appearance:none;appearance:none}
+.gf input:focus{outline:0;border-color:var(--ink)}
+.gf button{border:0;background:var(--ink);color:#fff;font:inherit;font-size:14.5px;font-weight:600;padding:0 24px;cursor:pointer}
+.gf button[disabled]{opacity:.6}
+.gf .agree{grid-column:1/-1;display:flex;gap:8px;align-items:center;font-size:13px;color:#55554f}
+.gf .agree input{width:17px;height:17px;accent-color:var(--ink)}
+.gf .err{grid-column:1/-1;color:var(--red);font-size:13.5px;min-height:1em}
+.gdone b{display:block;font-size:20px;font-weight:600;margin-bottom:10px}
+@media(max-width:760px){.gd{grid-template-columns:minmax(0,1fr)}.gd figure{max-width:200px}.gf{grid-template-columns:minmax(0,1fr)}.gf button{min-height:50px}}
+/* mobile bar */
+.mbar{display:none}
+@media(max-width:720px){
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);background:#fff;border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;transition:transform .3s}
+  .mbar.off{transform:translateY(110%)}
+  .mbar a{display:flex;align-items:center;justify-content:center;height:48px;text-decoration:none;font-size:15px;font-weight:600;border:1px solid var(--ink);color:var(--ink)}
+  .mbar a.go{background:var(--red);border-color:var(--red);color:#fff}
+  .top{bottom:84px}
+  footer{padding-bottom:96px}
+}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* scroll cue */
+.cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;opacity:.85}
+.cue i{display:block;width:1px;height:38px;background:linear-gradient(#fff,#fff) 0 0/1px 40% no-repeat,rgba(255,255,255,.3);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{background-position:0 -40%}100%{background-position:0 140%}}
+@media(max-width:720px){.cue{display:none}}
+/* first project wide */
+@media(min-width:641px){#grid .card:first-child{grid-column:1/-1}#grid .card:first-child .ph{aspect-ratio:21/9}}
+/* mobile menu */
+.burger{display:none}
+.mnav{display:none}
+@media(max-width:720px){
+  .burger{order:3;display:flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;margin-left:6px;background:none;border:0;cursor:pointer;color:inherit;padding:0 10px}
+  .burger i{display:block;height:1.5px;background:currentColor;transition:transform .3s}
+  .menu{gap:4px;margin-left:auto}
+  body.mopen .burger i:first-child{transform:translateY(3.75px) rotate(45deg)}
+  body.mopen .burger i:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+  body.mopen .nav{background:#fff;color:var(--ink);border-bottom-color:var(--line)}
+  .mnav{display:flex;flex-direction:column;justify-content:space-between;position:fixed;inset:64px 0 0;z-index:19;background:#fff;padding:28px 24px calc(28px + env(safe-area-inset-bottom));opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s,transform .3s,visibility 0s .3s}
+  body.mopen .mnav{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .3s}
+  body.mopen{overflow:hidden}
+  body.mopen .mbar{transform:translateY(110%)}
+  .mnav nav a{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:26px;font-weight:300;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
+  .mnav nav a span{font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--sub)}
+  .mnav .mi{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}
+  .mnav .mi a{text-decoration:none;color:var(--sub)}
+  .mnav .mi a:first-child{color:var(--ink);font-weight:600;font-size:18px;flex-basis:100%}
+}
+/* stats */
+.stats{padding:clamp(56px,7vw,96px) 0;background:var(--soft)}
+.stats .st{border-top-color:#d6d6d1}
+.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(16px,2.4vw,36px)}
+.st{padding-top:20px;border-top:1px solid var(--line)}
+.st .pre{display:block;height:18px;font-size:11.5px;font-weight:600;letter-spacing:.18em;color:var(--sub);text-transform:uppercase;margin-bottom:6px}
+.st b{display:flex;align-items:flex-start;font-family:"Gaegu","Pretendard",cursive;font-size:clamp(40px,4.6vw,68px);font-weight:700;letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.st b .u{font-size:.85em;font-weight:700;line-height:1;margin:.02em 0 0 .08em;letter-spacing:0;color:var(--red)}
+.st b .u.k{font-size:.3em;font-weight:500;color:var(--sub);margin:auto 0 .14em .18em}
+.st>span{display:block;margin-top:14px;font-size:14px;color:#55554f}
+@media(max-width:760px){.st b{font-size:clamp(38px,10.5vw,50px)}}
+.st b .num{display:inline-block;transform:rotate(-2deg)}
+.st:nth-child(2n) b .num{transform:rotate(1.5deg)}
+@media(max-width:760px){.sg{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}}
+/* process slides */
+.pc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 clamp(32px,4vw,52px)}
+.pc button{font:inherit;text-align:left;color:#8d8d89;background:none;border:1px solid #3a3a3a;padding:20px 22px;cursor:pointer;display:grid;gap:4px;transition:border-color .2s,background .2s,color .2s}
+.pc button b{font-size:clamp(17px,1.6vw,20px);font-weight:500;color:#c9c9c4;letter-spacing:-.02em}
+.pc button span{font-size:13px;line-height:1.6}
+.pc button i{font-style:normal;font-size:11px;letter-spacing:.16em;margin-top:8px}
+.pc button:hover{border-color:#777}
+.pc button[aria-selected=true]{background:#fff;border-color:#fff;color:#6b6b68}
+.pc button[aria-selected=true] b{color:var(--ink)}
+.pq{display:inline-flex;align-items:center;gap:6px;margin-left:8px;align-self:center;height:36px;padding:0 14px;border-radius:99px;background:var(--red);color:#fff;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.01em}
+.pq svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+#process .sh{grid-template-columns:minmax(0,6fr) minmax(0,6fr)}
+@media(max-width:760px){#process .sh{grid-template-columns:minmax(0,1fr)}#process .sh h2{min-height:2.3em}}
+#ph,#pp{transition:opacity .25s}#ph.fade,#pp.fade{opacity:0}
+.pc button{position:relative}
+.pc button em{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--red)}
+.pc button.run em{animation:fill var(--r,3s) linear forwards}
+.pq:hover{background:#02659f}
+@media(max-width:860px){.pc{display:flex;overflow-x:auto;scrollbar-width:none}.pc::-webkit-scrollbar{display:none}.pc button{flex:none;width:72%;padding:16px 18px}}
+#process{background:var(--ink);color:#fff}
+#faq{background:var(--soft)}
+#process .sh .no{color:#8d8d89}
+#process .sh p{color:#b5b5b0}
+.pv{position:relative;display:grid}
+.pi{grid-area:1/1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility 0s .8s}
+.pi.on{opacity:1;visibility:visible;transition:opacity .8s ease}
+.pi figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#222}
+.pi img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 6s ease-out}
+.pi.on img{transform:scale(1)}
+.pn{font-size:13px;letter-spacing:.14em;color:#8d8d89;font-variant-numeric:tabular-nums}
+.pn b{color:#fff;font-weight:500}
+.px h3{font-size:clamp(30px,3.6vw,48px);font-weight:300;letter-spacing:-.04em;line-height:1.15;margin:16px 0 18px}
+.px p{margin:0;font-size:15.5px;color:#c9c9c4;max-width:26em}
+.px small{display:block;margin-top:12px;font-size:13px;color:#8d8d89}
+.pa{display:flex;gap:10px;margin-top:clamp(28px,4vw,56px)}
+.pa button{width:48px;height:48px;border-radius:50%;border:1px solid #555;background:none;color:#fff;font-size:16px;cursor:pointer;transition:border-color .2s,background .2s}
+.pa button:hover{border-color:#fff;background:#fff;color:var(--ink)}
+.pt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0 12px;margin-top:clamp(36px,5vw,64px)}
+.pt button{position:relative;font:inherit;font-size:13.5px;color:#8d8d89;background:none;border:0;border-top:1px solid #3a3a3a;padding:14px 0 0;text-align:left;cursor:pointer;white-space:nowrap}
+.pt button span{display:block;font-size:11px;letter-spacing:.14em;margin-bottom:4px}
+.pt button[aria-selected=true]{color:#fff}
+.pt button i{position:absolute;left:0;top:-1px;height:1px;width:0;background:#fff}
+.pt button[aria-selected=true] i{width:100%}
+.pt button.run i{width:0;animation:fill var(--d,6s) linear forwards}
+@media(max-width:860px){
+  .pi{grid-template-columns:minmax(0,1fr);gap:22px}
+  .pi figure{aspect-ratio:4/3}
+  .pa{margin-top:22px}
+  .pt{display:flex;overflow-x:auto;gap:18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .pt::-webkit-scrollbar{display:none}
+  .pt button{flex:none;min-width:84px}
+}
+/* faq */
+.faq{border-top:1px solid var(--ink);max-width:960px;margin-left:auto}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-size:clamp(15.5px,1.4vw,17.5px);font-weight:500;letter-spacing:-.02em;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;margin-top:-6px;background:linear-gradient(var(--ink),var(--ink)) center/12px 1.3px no-repeat,linear-gradient(var(--ink),var(--ink)) center/1.3px 12px no-repeat;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 44px 24px 0;color:#55554f;font-size:15px;max-width:44em}
 /* map */
-.loc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:start}
-.loc img{border:1px solid var(--line)}
-.rows{border-top:1px solid var(--ink)}
-.row{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
-.row dt{color:var(--sub);font-weight:700;font-size:14px}
+.loc{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start}
+.gmap{aspect-ratio:1/1;background:var(--soft);border:1px solid var(--line)}
+.gmap iframe{display:block;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05)}
+@media(max-width:760px){.gmap{aspect-ratio:4/3}}
+.rows{border-top:1px solid var(--ink);margin:0}
+.row{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row dt{color:var(--sub);font-size:13px;letter-spacing:.02em}
 .row dd{margin:0}
-.row dd b{font-size:19px;letter-spacing:-.01em}
+.row dd b{font-size:18px;font-weight:600;letter-spacing:-.02em}
 @media(max-width:760px){.loc{grid-template-columns:minmax(0,1fr)}}
 /* contact */
-#contact{background:var(--ink);color:#fff}
-#contact .sh{border-top-color:#fff}
-#contact .sh p{color:#ccc}
-.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:700px){.ways{grid-template-columns:minmax(0,1fr)}}
-.way{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;border:1px solid #333;padding:20px;text-decoration:none;transition:border-color .2s,background .2s}
-.way:hover{border-color:var(--red);background:#1a1a1a}
-.way .i{width:44px;height:44px;border-radius:50%;background:#222;display:flex;align-items:center;justify-content:center;font-weight:900;color:var(--red)}
-.way b{display:block;font-size:18px}
-.way small{color:#aaa;font-size:14px}
-.way .ar{font-size:20px;color:#888}
-.way.main{border-color:var(--red);background:var(--red)}
-.way.main .i{background:#fff}
-.way.main small,.way.main .ar{color:#ffe1d8}
-.cwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
+#contact{background:var(--soft);color:var(--ink)}
+#contact .sh p{color:#55554f}
+#contact .qf{border:1px solid var(--line)}
+.cwrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,72px);align-items:start}
 @media(max-width:860px){.cwrap{grid-template-columns:minmax(0,1fr)}}
-.ways{grid-template-columns:minmax(0,1fr)!important}
-.qf{background:#fff;color:var(--ink);padding:30px;display:grid;gap:20px}
-@media(max-width:700px){.qf{padding:22px 18px}}
-.qf .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.ways{display:grid;border-top:1px solid var(--ink)}
+.way{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:20px 0;border-bottom:1px solid #d6d6d1;text-decoration:none;transition:padding .2s}
+.way:hover{padding-left:6px}
+.way small{color:var(--sub);font-size:12.5px;letter-spacing:.04em}
+.way b{font-size:clamp(17px,1.6vw,20px);font-weight:500;letter-spacing:-.01em}
+.way .ar{color:var(--sub);font-size:14px}
+.qf{background:#fff;color:var(--ink);padding:clamp(22px,3vw,40px);display:grid;gap:22px}
+.qf .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
 @media(max-width:560px){.qf .two{grid-template-columns:minmax(0,1fr)}}
-.qf label.f,.qf .f{display:grid;gap:7px;font-size:14px;font-weight:700}
-.qf .f em{color:var(--red);font-style:normal;margin-left:2px}
-.qf input[type=text],.qf input[type=tel],.qf select,.qf textarea{font:inherit;font-size:16px;font-weight:400;color:var(--ink);border:1px solid #ccc;border-radius:0;padding:13px 14px;background:#fff;width:100%;-webkit-appearance:none;appearance:none}
-.qf select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center}
-.qf textarea{min-height:120px;resize:vertical}
-.qf input:focus,.qf select:focus,.qf textarea:focus{outline:2px solid var(--ink);outline-offset:-1px;border-color:var(--ink)}
+.qf label.f,.qf .f{display:grid;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.02em;color:#555}
+.qf .f em{color:var(--ink);font-style:normal;margin-left:2px}
+.qf input[type=text],.qf input[type=tel],.qf select,.qf textarea{font:inherit;font-size:16px;font-weight:400;color:var(--ink);border:0;border-bottom:1px solid #c9c9c4;border-radius:0;padding:10px 0;background:transparent;width:100%;-webkit-appearance:none;appearance:none;letter-spacing:0}
+.qf select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23141414' stroke-width='1.3'/%3E%3C/svg%3E") no-repeat right 2px center}
+.qf textarea{min-height:110px;resize:vertical;border:1px solid #c9c9c4;padding:12px}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:0;border-color:var(--ink)}
 .qf .chips{display:flex;flex-wrap:wrap;gap:8px}
 .qf .chips label{position:relative}
 .qf .chips input{position:absolute;opacity:0;inset:0}
-.qf .chips span{display:block;border:1px solid #ccc;padding:10px 16px;font-size:15px;font-weight:500;cursor:pointer}
+.qf .chips span{display:block;border:1px solid #c9c9c4;padding:8px 16px;font-size:14px;font-weight:500;cursor:pointer;color:var(--ink);letter-spacing:0}
 .qf .chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
-.qf .chips input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
-.qf .agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#444;font-weight:400}
-.qf .agree input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--ink);flex:none}
-.qf .agree small{display:block;color:#777;font-size:13px;margin-top:2px}
-.qf #etc{margin-top:4px}
-.qf .err{color:var(--red);font-size:14px;min-height:1em;margin:-8px 0}
-.qf button[type=submit]{border:0;background:var(--red);color:#fff;font:inherit;font-size:17px;font-weight:800;padding:17px;cursor:pointer}
+.qf .chips input:focus-visible+span{outline:2px solid var(--ink);outline-offset:2px}
+.qf .agree{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:#444;font-weight:400}
+.qf .agree input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--ink);flex:none}
+.qf .agree small{display:block;color:#8a8a86;font-size:12.5px;margin-top:2px}
+.qf #etc{margin-top:6px}
+.qf .err{color:var(--red);font-size:13.5px;min-height:1em;margin:-8px 0}
+.qf button[type=submit]{border:0;background:var(--red);color:#fff;font:inherit;font-size:15.5px;font-weight:600;padding:18px;cursor:pointer;letter-spacing:.02em}
+.qf button[type=submit]:hover{background:#02659f}
 .qf button[disabled]{opacity:.6;cursor:wait}
-.done{background:#fff;color:var(--ink);padding:40px 30px;text-align:center}
-.done b{display:block;font-size:24px;margin-bottom:8px}
+.done{background:#fff;color:var(--ink);padding:48px 30px;text-align:center}
+.done b{display:block;font-size:22px;font-weight:600;margin-bottom:8px}
 .done p{color:#555;margin:0}
-.step{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid #333}
-.step div{padding:16px 16px 0 0;font-size:14px;color:#bbb}
-.step b{display:block;color:#fff;font-size:15px;margin-bottom:2px}
-.step i{font-style:normal;color:var(--red);font-weight:800;margin-right:6px}
-@media(max-width:700px){.step{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}}
-footer{background:#0b0b0b;color:#888;font-size:13px;padding:28px 0}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-.top{position:fixed;right:18px;bottom:18px;z-index:15;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;border:0;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+.step{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(16px,2.4vw,36px);margin-top:clamp(56px,7vw,96px)}
+.step div{padding-top:18px;border-top:1px solid #3a3a3a;font-size:13px;color:#9a9a96;line-height:1.7}
+.step b{display:block;color:#fff;font-size:15px;font-weight:500;margin-bottom:4px}
+.step i{display:block;font-style:normal;color:#6f6f6b;font-size:11.5px;letter-spacing:.16em;margin-bottom:14px}
+@media(max-width:700px){.step{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+footer{background:var(--ink);color:#6f6f6b;font-size:12px;letter-spacing:.04em;padding:28px 0 36px;border-top:1px solid #2c2c2c}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer .biz{display:flex;flex-wrap:wrap;gap:4px 16px;max-width:620px}
+footer .biz b{flex-basis:100%;color:#b5b5b0;font-weight:600}
+footer .flogo{flex-basis:100%;height:34px;width:auto;max-width:none;opacity:.9;margin-bottom:10px}
+footer .biz .flogo{flex:0 0 auto}
+footer .fl{display:grid;gap:4px;align-content:end;text-align:right}
+footer .fl b{color:#b5b5b0;font-weight:600}
+@media(max-width:720px){footer .fl{text-align:left}}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.top{position:fixed;right:18px;bottom:18px;z-index:15;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--ink);border:1px solid var(--line);font-size:16px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
 .top.show{opacity:1;pointer-events:auto}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -170,49 +365,101 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <body>
 
 <header class="nav" id="nav"><div class="wrap">
-  <a class="logo" href="#top">ODL<small>OFFER DESIGN LAB</small></a>
-  <nav class="menu"><a href="#about">인사말</a><a href="#projects">프로젝트</a><a href="#location">오시는 길</a><a class="cta" href="#contact">상담 문의</a></nav>
+  <a class="logo" href="#top" aria-label="오퍼디자인랩 Offer Design Lab 처음으로"><img class="lw" src="images/logo-white.png" alt="" width="600" height="233"><img class="lc" src="images/logo.png" alt="" width="600" height="233"></a>
+  <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
+  <nav class="menu"><a href="#about">About</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#location">Location</a><a href="#faq">FAQ</a><a class="cta" href="#contact">무료 진단</a></nav>
 </div></header>
 
 <div class="hero" id="top">
-  <img src="images/hero.jpg" alt="오퍼디자인랩이 리모델링한 성수동 건물 외관">
+  <div class="slides" id="slides"><figure class="sl on"><img src="images/hero.webp" alt="오퍼디자인랩이 리모델링한 성수동 건물 외관"></figure></div>
   <div class="wrap">
-    <div class="k">OFFER DESIGN LAB · 서울 · 경기</div>
-    <h1>낡은 건물에도<br><em>다음 이야기</em>가 있어요.</h1>
-    <p>노후 건물 리모델링부터 호스텔, 사무실, 상업 공간까지. 설계와 시공을 한 팀이 끝까지 맡습니다.</p>
-    <div class="btns"><a class="btn red" href="#contact">무료 상담 신청</a><a class="btn line" href="#projects">프로젝트 보기</a></div>
+    <div>
+    <div class="k">OFFER DESIGN LAB</div>
+    <h1>오래된 공간을 항상<br><em>새로운 공간</em>으로 바꾸는 디자인.</h1>
+    <p>노후 건물 리모델링, 숙박업, 상업 공간까지. 설계와 디자인 시공을 한 선으로 이어봅니다.</p>
+    <div class="btns"><a class="btn red" href="#contact">무료 건물 진단 신청</a><a class="tl" data-link="tel">전화&nbsp;<span data-fill="phone"></span></a><a class="tl" href="#projects">프로젝트 보기</a></div>
+    </div>
+    <a class="cue" href="#about" aria-label="아래로 스크롤"><span>Scroll</span><i></i></a>
+    <div class="cap"><div id="capT">ROUND N FLAT<br>SEONGSU, SEOUL</div><div class="dots" id="dots"></div></div>
   </div>
 </div>
 
 <section id="about"><div class="wrap">
-  <div class="sh"><div><div class="no">01 — 인사말</div><h2>부수지 않고,<br>다시 씁니다.</h2></div><p>오래된 건물이 가진 구조와 시간을 살리고, 지금 필요한 쓰임을 더합니다.</p></div>
+  <div class="sh"><div><div class="no">01 — ABOUT</div><h2>오래된 공간을<br>다시 새롭게</h2></div><p>오래된 건물이 가진 구조와 시간을 살리고, 지금 필요한 쓰임을 더합니다.</p></div>
   <div class="greet">
-    <blockquote>"건물주의 예산과 일정,<br>운영자의 하루까지<br>함께 설계합니다."</blockquote>
+    <blockquote>"같은 공간, 같은 디자인은<br>없습니다. 새로운 공간에 맞춰<br>항상 새로운 디자인을<br>제안합니다."</blockquote>
     <div class="body">
-      <p>안녕하세요, 오퍼디자인랩입니다. 저희는 서울·경기의 노후 건물을 리모델링하고, 호스텔과 사무실, 상업 공간을 설계하고 시공합니다.</p>
-      <p>낡은 건물을 새로 짓는 대신 다시 쓰면 비용과 시간을 아끼고, 동네가 가진 분위기도 지킬 수 있습니다. 종로에서 호스텔을 직접 운영하며 얻은 경험으로, 보기 좋은 공간을 넘어 운영하기 좋은 공간을 만듭니다.</p>
-      <p>건물을 사기 전 검토부터 설계, 인허가, 시공, 오픈까지 한 팀이 책임지고 이어 갑니다. 편하게 물어봐 주세요.</p>
-      <div class="sign">오퍼디자인랩 드림</div>
+      <p>안녕하세요, ODL입니다. 오래된 공간에서 건물 리모델링, 숙박업, F&amp;B, 오피스 등 상업 공간을 주력으로 디자인과 시공을 진행하고 있습니다.</p>
+      <p>추억, 온도, 감성, 경제적인 이유 등 여러 이유로 우리는 노후 건물을 마주하게 됩니다.</p>
+      <p>우리는 30년, 40년 된 노후 건물을 리모델링하고 그 공간에 호텔과 상업 공간을 만들면서, 다양한 변수에 대응하는 법을 알게 되었습니다.</p>
+      <p>구조, 기능, 인허가, 설계, 디자인까지 모든 과정을 하나로 이어서 시작합니다.</p>
+      <div class="sign"><span class="script">Offer Design Lab _ODL</span></div>
     </div>
   </div>
   <div class="services">
-    <div class="sv"><b>01</b><h3>노후 건물 리모델링</h3><p>대수선 · 구조 보강 · 용도변경 · 증축</p></div>
-    <div class="sv"><b>02</b><h3>호스텔 · 숙박업</h3><p>매물 검토부터 인허가, 객실 설계, 오픈까지</p></div>
-    <div class="sv"><b>03</b><h3>사무실</h3><p>이전 · 리뉴얼 · 신규 오피스 설계와 시공</p></div>
-    <div class="sv"><b>04</b><h3>상업 공간</h3><p>매장 · 쇼룸 · 카페, 설계부터 가구·간판까지</p></div>
+    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 28V9l10-5 10 5v19"/><path d="M3 28h26"/><path d="M11 13h3v3h-3zM18 13h3v3h-3zM11 20h3v3h-3z"/><path d="M18 28v-8h3v8"/><path d="M24 3v6"/><path d="M22 5h4"/></svg><h3>노후 건물 리모델링</h3><p>대수선 · 구조 보강 · 용도변경 · 증축</p></div>
+    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25V8"/><path d="M3 19h26v6"/><path d="M29 19v-4a3 3 0 0 0-3-3H14v7"/><circle cx="8.5" cy="14.5" r="2.5"/></svg><h3>호스텔 · 숙박업</h3><p>매물 검토, 인허가, 수익률 분석, 객실 설계, 집기 셋팅 등 오픈까지</p></div>
+    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13 6 5h20l2 8"/><path d="M4 13c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3"/><path d="M6 16v12h20V16"/><path d="M13 28v-7h6v7"/></svg><h3>상업 공간</h3><p>매장 · 쇼룸 · 카페, 설계부터 가구·간판까지</p></div>
+    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="16" rx="1"/><path d="M12 10V7a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3"/><path d="M4 17h24"/><path d="M14 17v3h4v-3"/></svg><h3>오피스</h3><p>이전 · 리뉴얼 · 신규 오피스 설계와 시공</p></div>
+  </div>
+</div></section>
+
+<section id="stats" class="stats"><div class="wrap"><div class="sg" id="sg"></div></div></section>
+
+<section id="team" class="teamsec"><div class="wrap">
+  <div class="team">
+    <div class="tl2"><div class="no">TEAM</div><p>설계와 시공, 운영까지 직접 챙기는 두 사람이 처음 상담부터 오픈까지 함께합니다.</p></div>
+    <div class="tg" id="teamg"></div>
   </div>
 </div></section>
 
 <section id="projects"><div class="wrap">
-  <div class="sh"><div><div class="no">02 — 프로젝트</div><h2>우리가 바꾼<br>공간 10곳</h2></div><p>사진을 누르면 공사 전 모습과 자세한 내용을 볼 수 있습니다.</p></div>
-  <div class="filters" id="filters"></div>
+  <div class="sh"><div><div class="no">02 — SELECTED WORKS</div><h2>PROJECTS</h2></div></div>
   <div class="grid" id="grid"></div>
 </div></section>
 
+<section id="process"><div class="wrap">
+  <div class="sh"><div><div class="no">03 — PROCESS</div><h2 id="ph">처음부터 끝까지<br>한 선으로</h2></div><p id="pp">노후 건물은 열어 봐야 아는 변수가 많습니다. 진단부터 오픈까지 같은 팀이 이어서 맡아, 중간에 끊기는 일이 없도록 합니다.</p></div>
+  <div class="pc" id="pc" role="tablist" aria-label="분야"></div>
+  <div class="ps" id="ps">
+    <div class="pv" id="pv"></div>
+    <div class="pt" id="pt" role="tablist" aria-label="진행 단계"></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="sh"><div><div class="no">04 — CONTACT</div><h2>내 공간,<br>무료로 진단받기</h2></div><p>어떤 공간인지부터 들려주세요. 신청서를 남겨 주시면 24시간 안에 먼저 연락드리고, 현장 진단 일정을 잡아 드립니다. 급하시면 전화로 바로 연락 주세요.</p></div>
+  <div class="cwrap">
+  <form class="qf" id="qf" novalidate>
+    <div class="two">
+      <label class="f"><span>이름<em>*</em></span><input type="text" name="name" autocomplete="name" required maxlength="40"></label>
+      <label class="f"><span>연락처<em>*</em></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required maxlength="20"></label>
+    </div>
+    <div class="f" role="group" aria-labelledby="tl"><span id="tl">공간 유형<em>*</em></span>
+      <div class="chips" id="types"></div>
+      <input type="text" name="etc" id="etc" maxlength="60" placeholder="어떤 공간인지 적어 주세요 (예: 학원, 공장)" hidden>
+    </div>
+    <label class="f"><span>시기</span><select name="when" id="when"></select></label>
+    <label class="f"><span>문의 내용</span><textarea name="msg" maxlength="2000" placeholder="건물 위치, 면적, 예산 등 편하게 적어 주세요."></textarea></label>
+    <label class="agree"><input type="checkbox" name="agree" required><span>개인정보 수집·이용에 동의합니다. (필수)<small>이름과 연락처는 상담 연락에만 쓰고, 상담이 끝나면 1년 안에 지웁니다. <a href="privacy.html" target="_blank" rel="noopener">자세히 보기</a></small></span></label>
+    <div class="err" id="qerr" role="alert"></div>
+    <button type="submit" id="qbtn">무료 진단 · 상담 신청하기</button>
+  </form>
+  <div class="ways">
+    <a class="way" data-link="tel"><small>대표 번호</small><b data-fill="phone"></b><span class="ar">→</span></a>
+    <a class="way" data-link="mobile"><small>모바일</small><b data-fill="mobile"></b><span class="ar">→</span></a>
+    <a class="way" data-link="mail"><small>이메일</small><b data-fill="email"></b><span class="ar">→</span></a>
+    <a class="way" data-link="ig" target="_blank" rel="noopener"><small>인스타그램</small><b>@offer_design.lab</b><span class="ar">↗</span></a>
+    <a class="way" data-link="hoffer" target="_blank" rel="noopener"><small>숙박 · HOFFER</small><b>@hope_offer</b><span class="ar">↗</span></a>
+    <a class="way" data-link="blog" target="_blank" rel="noopener"><small>블로그</small><b>네이버 블로그</b><span class="ar">↗</span></a>
+  </div>
+  </div>
+</div></section>
+
 <section id="location"><div class="wrap">
-  <div class="sh"><div><div class="no">03 — 오시는 길</div><h2>삼성중앙역에서<br>걸어서 3분</h2></div><p>코엑스와 봉은사 사이, 삼성중앙역과 코엑스 사이에 있습니다. 방문 전에 연락 주시면 자료를 준비해 두겠습니다.</p></div>
+  <div class="sh"><div><div class="no">05 — LOCATION</div><h2>삼성중앙역에서<br>걸어서 3분</h2></div><p>삼성중앙역과 코엑스 사이에 있습니다. 방문 전에 연락 주시면 자료를 준비해 두겠습니다.</p></div>
   <div class="loc">
-    <img src="images/map.jpg" alt="오퍼디자인랩 손그림 약도: 삼성중앙역, 봉은사, 코엑스, 선정릉 사이">
+    <div class="gmap"><iframe src="https://maps.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%82%BC%EC%84%B1%EB%A1%9C108%EA%B8%B8%205&hl=ko&z=16&output=embed" title="오퍼디자인랩 위치 지도: 서울 강남구 삼성로108길 5" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     <div>
       <dl class="rows">
         <div class="row"><dt>주소</dt><dd><b>서울 강남구 삼성로108길 5</b></dd></div>
@@ -228,45 +475,48 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   </div>
 </div></section>
 
-<section id="contact"><div class="wrap">
-  <div class="sh"><div><div class="no">04 — 상담 문의</div><h2>1분이면<br>충분해요.</h2></div><p>신청서를 남겨 주시면 24시간 안에 먼저 전화드립니다. 급하시면 전화로 바로 연락 주세요.</p></div>
-  <div class="cwrap">
-  <form class="qf" id="qf" novalidate>
-    <div class="two">
-      <label class="f"><span>이름<em>*</em></span><input type="text" name="name" autocomplete="name" required maxlength="40"></label>
-      <label class="f"><span>연락처<em>*</em></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required maxlength="20"></label>
-    </div>
-    <div class="f" role="group" aria-labelledby="tl"><span id="tl">공간 유형<em>*</em></span>
-      <div class="chips" id="types"></div>
-      <input type="text" name="etc" id="etc" maxlength="60" placeholder="어떤 공간인지 적어 주세요 (예: 학원, 공장)" hidden>
-    </div>
-    <label class="f"><span>시기</span><select name="when" id="when"></select></label>
-    <label class="f"><span>문의 내용</span><textarea name="msg" maxlength="2000" placeholder="건물 위치, 면적, 예산 등 편하게 적어 주세요."></textarea></label>
-    <label class="agree"><input type="checkbox" name="agree" required><span>개인정보 수집·이용에 동의합니다. (필수)<small>이름과 연락처는 상담 연락에만 쓰고, 상담이 끝나면 1년 안에 지웁니다.</small></span></label>
-    <div class="err" id="qerr" role="alert"></div>
-    <button type="submit" id="qbtn">상담 신청하기</button>
-  </form>
-  <div class="ways">
-    <a class="way main" data-link="tel"><span class="i">☎</span><span><b data-fill="phone"></b><small>대표 번호 · 전화 상담</small></span><span class="ar">↗</span></a>
-    <a class="way" data-link="mobile"><span class="i">M</span><span><b data-fill="mobile"></b><small>모바일 · 문자</small></span><span class="ar">↗</span></a>
-    <a class="way" data-link="mail"><span class="i">@</span><span><b data-fill="email"></b><small>이메일 · 자료 전달</small></span><span class="ar">↗</span></a>
-  </div>
-  </div>
-  <div class="step">
-    <div><i>1</i><b>문의</b>신청서 · 전화</div>
-    <div><i>2</i><b>전화 상담</b>24시간 안에 연락</div>
-    <div><i>3</i><b>현장 미팅</b>건물을 직접 보고 상담</div>
-    <div><i>4</i><b>제안서 · 견적서</b>설계안과 비용·기간 안내</div>
-  </div>
+<section id="faq"><div class="wrap">
+  <div class="sh"><div><div class="no">06 — FAQ</div><h2>자주 묻는 질문</h2></div><p>더 궁금한 점은 상담 신청서나 전화로 편하게 물어봐 주세요.</p></div>
+  <div class="faq" id="faqList"></div>
 </div></section>
 
+<section id="guide" class="guide"><div class="wrap"><div class="gd">
+  <figure><img src="images/guide.webp" alt="노후 건물 리모델링, 비용과 기간 가이드 표지" loading="lazy"></figure>
+  <div>
+    <div class="no">FREE GUIDE · 12쪽</div>
+    <h2>노후 건물 리모델링,<br>비용과 기간 가이드</h2>
+    <p>상담 전에 먼저 알아보고 싶다면. 노후 건물 리모델링에 드는 비용과 기간을 12쪽에 정리했습니다. 이름과 연락처를 남기시면 바로 받아 보실 수 있습니다.</p>
+    <form class="gf" id="gf" novalidate>
+      <input type="text" name="name" placeholder="이름" autocomplete="name" maxlength="40" aria-label="이름">
+      <input type="tel" name="phone" placeholder="연락처 010-0000-0000" autocomplete="tel" inputmode="tel" maxlength="20" aria-label="연락처">
+      <button type="submit">가이드 받기</button>
+      <label class="agree"><input type="checkbox" name="agree"><span>개인정보 수집·이용 동의 (필수) <a href="privacy.html" target="_blank" rel="noopener">보기</a></span></label>
+      <div class="err" id="gerr" role="alert"></div>
+    </form>
+  </div>
+</div></div></section>
+
 <footer><div class="wrap">
-  <span>오퍼디자인랩 Offer Design Lab · 서울 강남구 삼성로108길 5</span>
-  <span><a data-link="ig" target="_blank" rel="noopener">Instagram</a> · <a data-link="blog" target="_blank" rel="noopener">Blog</a> · © 2026 ODL</span>
+  <div class="biz">
+    <img class="flogo" src="images/logo-white.png" alt="오퍼디자인랩 Offer Design Lab" width="600" height="233">
+    <b>오퍼디자인랩 Offer Design Lab</b>
+    <span>대표 장수진</span><span>사업자등록번호 591-23-00830</span>
+    <span>서울특별시 강남구 삼성로108길 5, 1층</span>
+    <span>T <a data-link="tel" data-fill="phone"></a></span><span>E <a data-link="mail" data-fill="email"></a></span>
+  </div>
+  <div class="fl">
+    <span><a data-link="ig" target="_blank" rel="noopener">Instagram ODL</a> · <a data-link="hoffer" target="_blank" rel="noopener">Instagram HOFFER</a> · <a data-link="blog" target="_blank" rel="noopener">Blog</a></span>
+    <span><a href="privacy.html"><b>개인정보 처리방침</b></a> · © 2026 Offer Design Lab</span>
+  </div>
 </div></footer>
 
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="프로젝트 자세히"><button class="x" id="x" aria-label="닫기">×</button><div class="md" id="md"></div></div>
+<div class="mnav" id="mnav" aria-hidden="true">
+  <nav><a href="#about"><span>01</span>About</a><a href="#projects"><span>02</span>Projects</a><a href="#process"><span>03</span>Process</a><a href="#contact"><span>04</span>무료 진단 신청</a><a href="#location"><span>05</span>Location</a><a href="#faq"><span>06</span>FAQ</a></nav>
+  <div class="mi"><a data-link="tel" data-fill="phone"></a><a data-link="ig" target="_blank" rel="noopener">Instagram</a><a data-link="blog" target="_blank" rel="noopener">Blog</a></div>
+</div>
 <button class="top" id="topBtn" aria-label="맨 위로">↑</button>
+<nav class="mbar off" id="mbar" aria-label="빠른 상담"><a data-link="tel">전화 상담</a><a class="go" href="#contact">무료 건물 진단 →</a></nav>
 
 <script>
 /* ============ 여기만 고치면 됩니다 ============ */
@@ -274,10 +524,79 @@ const SITE = {
   phone: '02-553-8333',                 // 대표 번호
   mobile: '010-3974-4982',              // 모바일
   email: 'landdong@naver.com',
-  hours: '평일 09:00 – 18:00 (방문은 예약 후)',  // [확인 필요]
+  hours: '평일 08:00 – 18:00',
   ig: 'https://www.instagram.com/offer_design.lab/',
+  hoffer: 'https://www.instagram.com/hope_offer/',
   blog: 'https://blog.naver.com/landdong',
-  types: ['건물','숙박업','사무실','상가','기타'],
+  /* 첫 화면 슬라이드: 사진 파일, 오른쪽 아래 글자. heroVideo에 mp4 파일 이름을 넣으면 슬라이드 대신 영상이 나옴 */
+  slides: [
+    ['hero','ROUND N FLAT<br>SEONGSU, SEOUL'],
+    ['s2','RED BRICK HOUSE<br>RETAIL CONVERSION'],
+    ['s3','WOOD DINING LOUNGE<br>COMMERCIAL'],
+    ['s4','HOSTEL LOUNGE<br>HOSPITALITY'],
+    ['s5','CONCRETE LOUNGE<br>COMMERCIAL'],
+  ],
+  heroVideo: '',   // 예: 'images/hero.mp4'
+  /* 숫자로 보는 ODL — 숫자를 채워 주세요. 값이 ''이면 그 칸은 숨겨집니다 */
+  stats: [
+    ['2018', '시작한 해', 'Since'],
+    ['300', '완료한 프로젝트', '+'],
+    ['35', '노후 건물 리모델링 평균 연식', '년'],
+    ['15', '진행한 숙박업 프로젝트', '+'],
+  ],
+  /* 진행 과정: 분야별 [제목, 설명, 기간(비우면 안 보임), 사진]. form은 상담 신청서의 공간 유형 */
+  processRotate: 3000,   // 분야가 자동으로 바뀌는 간격(ms). 1000 = 1초
+  process: [
+    {name:'건물 리모델링', form:'건물', lead:'노후 건물의 구조를 살려 다시 쓰는 과정',
+      title:'부수지 않고,<br>다시 쓰는 7단계', sub:'노후 건물은 열어 봐야 아는 변수가 많습니다. 진단부터 준공까지 같은 팀이 이어서 맡아, 중간에 끊기는 일이 없도록 합니다.', steps:[
+      ['상담', '건물 위치, 연식, 쓰임, 예산과 시기를 여쭙고 24시간 안에 먼저 연락드립니다.', '', 'p03a'],
+      ['건물 진단', '현장을 방문해 구조, 설비, 누수 상태와 대수선·용도변경 필요 여부를 확인합니다.', '', 'p01b'],
+      ['기획 · 예산', '건물의 새 쓰임과 임대·운영 계획에 맞춰 공사 범위와 예산을 정리합니다.', '', 'p01a'],
+      ['설계 · 3D', '평면과 3D 시안으로 완성 모습을 미리 보고, 마감재와 공정별 견적을 확정합니다.', '', 'p09a'],
+      ['인허가', '대수선·용도변경 등 필요한 인허가를 협력 건축사와 함께 진행합니다.', '', 'p02b'],
+      ['구조 보강 · 시공', '구조 보강부터 외관, 내부 마감까지 공정별 일정표에 맞춰 시공합니다.', '', 'p10a'],
+      ['준공 · 오픈', '준공 점검을 마치고 새 쓰임에 맞춰 공간을 넘겨 드립니다.', '', 'hero'],
+    ]},
+    {name:'숙박업', form:'숙박업', lead:'매물 검토부터 객실 오픈까지, 운영해 본 팀이 함께',
+      title:'매물부터 오픈까지,<br>운영자의 눈으로', sub:'숙박업은 허가와 수익이 먼저입니다. 매물 검토부터 객실 설계, 집기 세팅까지 오픈에 필요한 모든 준비를 한 번에 합니다.', steps:[
+      ['상담', '운영하려는 숙박 형태, 지역, 예산과 오픈 희망 시기를 여쭙습니다.', '', 'p04a'],
+      ['매물 검토', '숙박업 허가가 가능한 건물인지, 입지와 구조를 함께 검토합니다.', '', 'p02b'],
+      ['수익률 분석', '객실 수, 객단가, 운영비를 바탕으로 투자 대비 수익을 따져 봅니다.', '', 'p04c'],
+      ['객실 설계 · 3D', '운영 동선과 청소 동선까지 고려해 객실과 공용 공간을 설계합니다.', '', 'p09a'],
+      ['인허가', '숙박업 신고에 필요한 시설 기준과 서류, 일정을 챙깁니다.', '', 'p04b'],
+      ['시공 · 집기 세팅', '시공을 마치고 침구, 가구, 비품까지 바로 운영할 수 있게 세팅합니다.', '', 'p10c'],
+      ['오픈', '직접 숙박 공간을 운영한 경험으로 오픈 준비를 함께합니다.', '', 's4'],
+    ]},
+    {name:'상업 공간', form:'상가', lead:'F&B · 오피스 · 매장, 브랜드가 보이는 공간',
+      title:'브랜드가 보이는<br>공간을 만드는 법', sub:'업종과 동선에 맞춰 공간을 기획하고, 오픈 일정에 맞춰 가구와 조명, 간판까지 설치합니다.', steps:[
+      ['상담', '업종, 면적, 예산과 오픈 희망 시기를 여쭙습니다.', '', 'p08a'],
+      ['현장 실측', '현장을 방문해 치수와 설비, 전기 용량, 동선 조건을 확인합니다.', '', 'p10b'],
+      ['브랜드 · 동선 기획', '브랜드의 분위기와 손님·직원의 동선에 맞춰 공간을 구성합니다.', '', 'p07a'],
+      ['설계 · 3D', '3D 시안으로 완성 모습을 미리 보고 마감재와 조명을 정합니다.', '', 'p09a'],
+      ['견적 · 계약', '공정별 견적서와 일정표를 드리고 계약합니다.', '', 'p05c'],
+      ['시공', '오픈 일정에 맞춰 공정별로 시공하고 중간 점검 내용을 공유합니다.', '', 'p10c'],
+      ['가구 · 사인 · 오픈', '가구, 조명, 간판까지 설치하고 오픈을 함께합니다.', '', 'p06a'],
+    ]},
+  ],
+  /* 자주 묻는 질문: [질문, 답] */
+  faq: [
+    ['비용은 어떻게 정해지나요?', '평당 단가로 한 번에 계산하지 않습니다. 현장에서 구조와 설비 상태를 확인한 뒤, 공사 범위와 마감재 수준에 따라 공정별로 견적을 냅니다. 생각하시는 예산 범위를 알려 주시면 그 안에서 가능한 안을 함께 찾습니다.'],
+    ['공사 기간은 얼마나 걸리나요?', '건물 규모, 공사 범위, 인허가 필요 여부에 따라 달라집니다. 현장 진단 후 공정별 일정표로 정확한 기간을 안내드립니다.'],
+    ['대수선이나 용도변경 같은 인허가도 맡아 주나요?', '인허가가 필요한 공사인지부터 검토합니다. 필요한 경우 협력 건축사와 함께 설계와 인허가 절차까지 이어서 진행하고, 인허가가 필요하지 않은 범위로 계획을 조정하는 방법도 함께 제안합니다.'],
+    ['건물을 사기 전에도 상담할 수 있나요?', '네. 매입을 검토 중인 건물의 구조 상태, 쓰임을 바꿀 수 있는지, 리모델링에 드는 예상 비용을 미리 함께 살펴볼 수 있습니다.'],
+    ['영업을 하면서 공사할 수 있나요?', '가능합니다. 실제로 영업을 하면서 리모델링을 진행하는 경우가 많습니다. 공사 범위와 현장 여건에 따라 방법은 달라지지만, 영업이 꼭 필요하다면 함께 방법을 찾습니다.'],
+    ['숙박업은 인허가와 운영 준비까지 도와주나요?', '매물 검토, 인허가, 수익률 분석, 객실 설계, 집기 세팅까지 오픈에 필요한 과정을 함께합니다. 직접 숙박 공간을 운영한 경험을 바탕으로 운영하기 편한 동선을 설계합니다.'],
+  ],
+  /* 팀: [이름, 직함, 한 마디(비우면 안 보임), 사진 파일(비우면 이니셜)] — 한 마디와 사진은 지금 예시 */
+  team: [
+    /* 5번째 칸: 사진 위 필기체 서명(비우면 안 보임) */
+    ['장수진', '대표', '오래된 건물마다 다시 쓸 이유가 하나씩은 있습니다. 그 이유를 찾는 데서 설계가 시작됩니다.', 'team1.webp', ''],
+    ['임동철', '이사', '도면대로 짓는 것보다, 벽을 열었을 때 나오는 변수를 어떻게 푸느냐가 현장의 실력입니다.', 'team2.webp', 'imdongcheol'],
+  ],
+  /* 가이드 PDF: 파일을 올리면 이름을 적어 주세요 (예: 'guide.pdf'). 비우면 '문자로 보내 드립니다' 안내 */
+  guidePdf: '',
+  /* 신청서 공간 유형: [화면에 보이는 이름, 구글 폼 선택지 글자]. 구글 폼 선택지를 바꾸면 오른쪽 글자도 같이 바꾸기 */
+  types: [['건물 리모델링','건물'],['숙박업','숙박업'],['상업 공간','상가'],['기타','기타']],
   whens: ['1개월 이내','1~3개월','3~6개월','6개월 이후','아직 미정'],
   /* 상담 신청서 → 구글 폼 연결 (비어 있으면 '미리보기'로 동작하고 저장되지 않음)
      action: 구글 폼 주소의 /viewform 을 /formResponse 로 바꾼 것
@@ -287,24 +606,123 @@ const SITE = {
 };
 /* 프로젝트 10개: 사진은 images 폴더, 첫 사진이 대표 사진. before:true면 두 번째 사진을 '공사 전'으로 표시 */
 const PROJECTS = [
-  {type:'건물 리모델링', title:'1968년생 2층 건물 → 리빙 편집숍', place:'성동구 성수동', year:'[연도]', scope:'내외부 전체 리모델링 (대수선·인허가 없이)', text:'국밥집과 부동산이 있던 오래된 2층 건물. 구조는 그대로 두고 외벽 타일과 큰 창, 내부를 새로 만들어 성수동 편집숍으로 바꿨습니다.', imgs:['p01a','p01b'], before:true},
-  {type:'건물 리모델링', title:'붉은 벽돌 단독주택 → 상업 공간', place:'[위치]', year:'[연도]', scope:'용도변경 · 외관 리모델링', text:'붉은 벽돌과 기와의 단독주택을 흰 벽돌과 검정 철물로 정리해 상업 공간으로 바꿨습니다.', imgs:['p02a','p02b'], before:true},
-  {type:'건물 리모델링', title:'6층 건물 외관 리모델링', place:'[위치]', year:'[연도]', scope:'외관 · 창호 교체', text:'벽돌 입면과 깊은 창으로 건물의 인상을 새로 만들었습니다. [설명 보완]', imgs:['p03a']},
-  {type:'호스텔 · 숙박업', title:'호스텔 객실 · 라운지', place:'[위치]', year:'[연도]', scope:'숙박 시설 인테리어', text:'따뜻한 우드 톤과 낮은 조명으로 객실, 복도, 짐 보관 라운지까지 하나의 분위기로 맞췄습니다.', imgs:['p04a','p04b','p04c']},
-  {type:'사무실', title:'유리 회의실과 스투코 벽의 오피스', place:'[위치]', year:'[연도]', scope:'사무실 인테리어', text:'정면에서 유리만 보이도록 프레임을 숨긴 회의실, 스투코 도장 벽, 마블 패턴 회의실로 개방감과 집중을 함께 잡았습니다.', imgs:['p05a','p05b','p05c']},
-  {type:'상업 공간', title:'노출 콘크리트 라운지', place:'[위치]', year:'[연도]', scope:'상업 공간 인테리어', text:'거친 콘크리트 벽에 부드러운 곡선 소파와 조명을 더해 머물고 싶은 라운지를 만들었습니다.', imgs:['p06a']},
-  {type:'상업 공간', title:'원목 다이닝 라운지', place:'[위치]', year:'[연도]', scope:'상업 공간 인테리어', text:'원목 테이블과 계단 아래 수납, 간접 조명으로 따뜻한 모임 공간을 만들었습니다.', imgs:['p07a']},
-  {type:'상업 공간', title:'통창 카페', place:'[위치]', year:'[연도]', scope:'카페 인테리어', text:'한 면 전체를 통창으로 열어 거리 풍경이 공간의 일부가 되도록 했습니다.', imgs:['p08a']},
-  {type:'사무실', title:'브랜드 오피스 설계 (3D)', place:'[위치]', year:'[연도]', scope:'사무실 설계 · 3D', text:'유리 블록 벽과 네이비 브랜드 월로 브랜드가 바로 보이는 오피스 입구를 설계했습니다. 3D 설계 이미지입니다.', imgs:['p09a']},
-  {type:'건물 리모델링', title:'대수선 · 구조 보강 현장', place:'[위치]', year:'[연도]', scope:'대수선 · H빔 구조 보강', text:'오래된 건물의 구조를 H빔으로 보강하고 외장을 새로 하는 공정입니다. 완공 사진은 추가 예정입니다.', imgs:['p10a','p10b','p10c']},
+  {type:'건물 리모델링', title:'1968년생 2층 건물 → 리빙 편집숍', place:'성동구 성수동', year:'', scope:'내외부 전체 리모델링 (대수선·인허가 없이)', text:'국밥집과 부동산이 있던 오래된 2층 건물. 구조는 그대로 두고 외벽 타일과 큰 창, 내부를 새로 만들어 성수동 편집숍으로 바꿨습니다.', imgs:['p01a','p01b'], before:true},
+  {type:'건물 리모델링', title:'붉은 벽돌 단독주택 → 상업 공간', place:'', year:'', scope:'용도변경 · 외관 리모델링', text:'붉은 벽돌과 기와의 단독주택을 흰 벽돌과 검정 철물로 정리해 상업 공간으로 바꿨습니다.', imgs:['p02a','p02b'], before:true},
+  {type:'건물 리모델링', title:'6층 건물 외관 리모델링', place:'', year:'', scope:'외관 · 창호 교체', text:'벽돌 입면과 깊은 창으로 건물의 인상을 새로 만들었습니다.', imgs:['p03a']},
+  {type:'숙박업', title:'호스텔 객실 · 라운지', place:'', year:'', scope:'숙박 시설 인테리어', text:'따뜻한 우드 톤과 낮은 조명으로 객실, 복도, 짐 보관 라운지까지 하나의 분위기로 맞췄습니다.', imgs:['p04a','p04b','p04c']},
+  {type:'상업 공간', title:'유리 회의실과 스투코 벽의 오피스', place:'', year:'', scope:'사무실 인테리어', text:'정면에서 유리만 보이도록 프레임을 숨긴 회의실, 스투코 도장 벽, 마블 패턴 회의실로 개방감과 집중을 함께 잡았습니다.', imgs:['p05a','p05b','p05c']},
+  {type:'상업 공간', title:'노출 콘크리트 라운지', place:'', year:'', scope:'상업 공간 인테리어', text:'거친 콘크리트 벽에 부드러운 곡선 소파와 조명을 더해 머물고 싶은 라운지를 만들었습니다.', imgs:['p06a']},
+  {type:'상업 공간', title:'원목 다이닝 라운지', place:'', year:'', scope:'상업 공간 인테리어', text:'원목 테이블과 계단 아래 수납, 간접 조명으로 따뜻한 모임 공간을 만들었습니다.', imgs:['p07a']},
+  {type:'상업 공간', title:'통창 카페', place:'', year:'', scope:'카페 인테리어', text:'한 면 전체를 통창으로 열어 거리 풍경이 공간의 일부가 되도록 했습니다.', imgs:['p08a']},
+  {type:'상업 공간', title:'브랜드 오피스 설계 (3D)', place:'', year:'', scope:'사무실 설계 · 3D', text:'유리 블록 벽과 네이비 브랜드 월로 브랜드가 바로 보이는 오피스 입구를 설계했습니다. 3D 설계 이미지입니다.', imgs:['p09a']},
+  {type:'건물 리모델링', title:'대수선 · 구조 보강 현장', place:'', year:'', scope:'대수선 · H빔 구조 보강', text:'오래된 건물의 구조를 H빔으로 보강하고 외장을 새로 하는 공정입니다. 완공 사진은 추가 예정입니다.', imgs:['p10a','p10b','p10c']},
 ];
 /* ============================================ */
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 document.querySelectorAll('[data-fill]').forEach(e=>e.textContent=SITE[e.dataset.fill]);
-const L={ig:SITE.ig,blog:SITE.blog,tel:'tel:'+SITE.phone.replace(/[^0-9]/g,''),mobile:'tel:'+SITE.mobile.replace(/[^0-9]/g,''),mail:'mailto:'+SITE.email};
+const L={ig:SITE.ig,hoffer:SITE.hoffer,blog:SITE.blog,tel:'tel:'+SITE.phone.replace(/[^0-9]/g,''),mobile:'tel:'+SITE.mobile.replace(/[^0-9]/g,''),mail:'mailto:'+SITE.email};
 document.querySelectorAll('[data-link]').forEach(e=>e.href=L[e.dataset.link]);
+/* 휴대폰 메뉴 */
+(function(){const b=$('#burger'),m=$('#mnav');if(!b)return;const set=o=>{document.body.classList.toggle('mopen',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');m.setAttribute('aria-hidden',!o)};
+  b.onclick=()=>set(!document.body.classList.contains('mopen'));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})})();
+/* 섹션 번호 크게 */
+document.querySelectorAll('.sh .no').forEach(e=>{const m=e.textContent.match(/^(\d+)\s*—\s*(.+)$/);if(m)e.innerHTML=`<span class="n">${m[1]}</span><span class="l">${esc(m[2])}</span>`});
+/* 메뉴: 지금 보는 섹션 표시 */
+(function(){if(!('IntersectionObserver'in window))return;const links=[...document.querySelectorAll('.menu a[href^="#"]')];
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('section[id]').forEach(s=>io.observe(s))})();
+/* 숫자 · 진행 과정 · FAQ */
+$('#sg').innerHTML=SITE.stats.filter(x=>x[0]).map(x=>{const pre=x[2]==='Since',suf=pre?'':x[2],n=parseInt(String(x[0]).replace(/\D/g,''),10);
+  return `<div class="st"><small class="pre">${pre?'Since':'&nbsp;'}</small><b aria-label="${esc((pre?'Since ':'')+x[0]+suf)}"><span class="num" data-to="${isNaN(n)?'':n}" aria-hidden="true">${esc(x[0])}</span>${suf?`<span class="u${suf==='+'?'':' k'}" aria-hidden="true">${esc(suf)}</span>`:''}</b><span>${esc(x[1])}</span></div>`}).join('');
+/* 숫자 0부터 올라가기 (화면에 들어올 때마다) */
+(function(){const nums=[...document.querySelectorAll('#sg .num')].filter(e=>e.dataset.to);if(!nums.length)return;
+  const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(reduce||!('IntersectionObserver'in window))return;
+  let raf=0;
+  const zero=()=>{cancelAnimationFrame(raf);nums.forEach(e=>e.textContent='0')};
+  const run=()=>{cancelAnimationFrame(raf);const T=1800,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/T),ease=1-Math.pow(1-k,4);
+      nums.forEach(e=>{e.textContent=Math.round(+e.dataset.to*ease)});if(k<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+  zero();new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)run();else zero()})},{threshold:.35}).observe($('#sg'))})();
+/* 진행 과정: 분야 자동 전환 + 단계 슬라이드 */
+(function(){
+  const C=SITE.process,R=SITE.processRotate||3000,pc=$('#pc'),pv=$('#pv'),pt=$('#pt'),ph=$('#ph'),pp=$('#pp'),two=n=>String(n).padStart(2,'0');
+  let c=0,n=0,t,vis=false,hold=false,arts=[],tabs=[];
+  pc.innerHTML=C.map((x,j)=>`<button role="tab" aria-selected="${!j}"><b>${esc(x.name)}</b><span>${esc(x.lead)}</span><i>${x.steps.length} STEPS</i><em></em></button>`).join('');
+  pc.style.setProperty('--r',R+'ms');
+  const cats=[...pc.children];
+  const build=()=>{const P=C[c].steps,N=P.length;
+    pv.innerHTML=P.map((x,j)=>`<article class="pi" role="tabpanel" aria-label="${esc(C[c].name)} ${j+1}단계 ${esc(x[0])}"><figure><img src="images/${esc(x[3])}.webp" alt=""></figure><div class="px"><div class="pn">${esc(C[c].name)} · <b>${two(j+1)}</b> / ${two(N)}</div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>${x[2]?`<small>${esc(x[2])}</small>`:''}<div class="pa"><button data-d="-1" aria-label="이전 단계">←</button><button data-d="1" aria-label="다음 단계">→</button><a class="pq" href="#contact" data-s="${esc(x[0])}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/></svg>즉시 상담</a></div></div></article>`).join('');
+    pt.innerHTML=P.map((x,j)=>`<button role="tab"><span>${two(j+1)}</span>${esc(x[0])}<i></i></button>`).join('');
+    arts=[...pv.children];tabs=[...pt.children];tabs.forEach((b,k)=>b.onclick=()=>{stop();go(k)});pt.scrollLeft=0};
+  const go=j=>{const N=arts.length;n=(j+N)%N;arts.forEach((a,k)=>a.classList.toggle('on',k===n));
+    tabs.forEach((b,k)=>b.setAttribute('aria-selected',k===n));
+    const tb=tabs[n];if(n&&pt.scrollWidth>pt.clientWidth)pt.scrollTo({left:tb.offsetLeft-pt.clientWidth/2+tb.offsetWidth/2,behavior:'smooth'})};
+  const head=()=>{ph.classList.add('fade');pp.classList.add('fade');setTimeout(()=>{ph.innerHTML=C[c].title;pp.textContent=C[c].sub;ph.classList.remove('fade');pp.classList.remove('fade')},250)};
+  const pick=(j,auto)=>{c=(j+C.length)%C.length;cats.forEach((b,k)=>{b.setAttribute('aria-selected',k===c);b.classList.remove('run')});
+    head();build();go(0);
+    const cb=cats[c];if(pc.scrollWidth>pc.clientWidth)pc.scrollTo({left:cb.offsetLeft-16,behavior:'smooth'});
+    clearTimeout(t);if(vis&&!hold){void pc.offsetWidth;cb.classList.add('run');t=setTimeout(()=>pick(c+1,true),R)}};
+  const stop=()=>{hold=true;clearTimeout(t);cats.forEach(b=>b.classList.remove('run'))};
+  cats.forEach((b,k)=>b.onclick=()=>{stop();pick(k)});
+  pv.addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){stop();go(n+ +b.dataset.d);return}
+    const q=e.target.closest('.pq');if(!q)return;stop();
+    const f=$('#qf');if(!f)return;const r=f.querySelector(`[name=type][value="${C[c].form}"]`);if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}))}
+    const m=f.elements.msg,tag=`[${C[c].name} · ${q.dataset.s}] 단계 관련 문의입니다.\n`;if(m&&!m.value.trim())m.value=tag;
+    setTimeout(()=>f.elements.name&&f.elements.name.focus({preventScroll:true}),600)});
+  let x0=null;pv.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+  pv.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){stop();go(n+(dx<0?1:-1))}x0=null});
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)hold=true;
+  ph.innerHTML=C[0].title;pp.textContent=C[0].sub;build();go(0);
+  if('IntersectionObserver'in window)new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v===vis)return;vis=v;
+    if(vis&&!hold){cats[c].classList.remove('run');void pc.offsetWidth;cats[c].classList.add('run');clearTimeout(t);t=setTimeout(()=>pick(c+1,true),R)}
+    else{clearTimeout(t);cats.forEach(b=>b.classList.remove('run'))}},{threshold:.35}).observe($('#process'));
+})();
+$('#faqList').innerHTML=SITE.faq.map(x=>`<details><summary>${esc(x[0])}</summary><p>${esc(x[1])}</p></details>`).join('');
+/* 첫 화면 슬라이드 */
+(function(){
+  const box=$('#slides'),dots=$('#dots'),cap=$('#capT'),D=5500;
+  if(SITE.heroVideo){box.innerHTML=`<figure class="sl on"><video src="${esc(SITE.heroVideo)}" poster="images/hero.jpg" autoplay muted loop playsinline></video></figure>`;dots.remove();return}
+  const S=SITE.slides;if(S.length<2){dots.remove();return}
+  S.slice(1).forEach(x=>box.insertAdjacentHTML('beforeend',`<figure class="sl"><img src="images/${esc(x[0])}.webp" alt=""></figure>`));
+  const els=[...box.children];dots.style.setProperty('--d',D+'ms');
+  dots.innerHTML=S.map((x,j)=>`<button aria-label="${j+1}번째 사진"><i></i></button>`).join('');
+  const bs=[...dots.children];let n=0,t;
+  const go=j=>{n=(j+S.length)%S.length;els.forEach((e,k)=>e.classList.toggle('on',k===n));
+    bs.forEach((b,k)=>{b.classList.remove('on','done');if(k<n)b.classList.add('done')});void dots.offsetWidth;bs[n].classList.add('on');
+    cap.style.opacity=0;setTimeout(()=>{cap.innerHTML=S[n][1];cap.style.opacity=1},350);
+    clearTimeout(t);t=setTimeout(()=>go(n+1),D)};
+  bs.forEach((b,k)=>b.onclick=()=>go(k));
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){go(0);clearTimeout(t);return}
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(t);else go(n)});
+  go(0);
+})();
+/* 팀 */
+$('#teamg').innerHTML=SITE.team.map(x=>`<figure class="tm"><div class="ph">${x[3]?`<img src="images/${esc(x[3])}" alt="${esc(x[0])} ${esc(x[1])}" loading="lazy">`:`<span>${esc(x[0].slice(0,1))}</span>`}${x[4]?`<i class="sig" aria-hidden="true">${esc(x[4])}</i>`:''}</div><figcaption>${x[2]?`<blockquote>“${esc(x[2])}”</blockquote>`:''}<b>${esc(x[0])}</b><small>${esc(x[1])}</small></figcaption></figure>`).join('');
+/* 구글 폼으로 보내기 (상담 신청서·가이드 공용) */
+function sendG(fields,done){const G=SITE.gform;if(!G.action){console.log('미리보기 제출',fields);return done()}
+  const fr=document.createElement('iframe');fr.name='gf_'+Date.now();fr.hidden=true;document.body.appendChild(fr);
+  const pf=document.createElement('form');pf.method='POST';pf.action=G.action;pf.target=fr.name;pf.hidden=true;
+  fields.forEach(([n,v])=>{const i=document.createElement('input');i.type='hidden';i.name=n;i.value=v;pf.appendChild(i)});
+  document.body.appendChild(pf);let ok=false;fr.addEventListener('load',()=>{if(!ok){ok=true;done()}});setTimeout(()=>{if(!ok){ok=true;done()}},6000);pf.submit()}
+/* 가이드 받기 */
+$('#gf').addEventListener('submit',e=>{e.preventDefault();const f=e.target,v=k=>(f.elements[k].value||'').trim(),err=$('#gerr');err.textContent='';
+  if(!v('name')){err.textContent='이름을 적어 주세요.';return f.elements.name.focus()}
+  if(!/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(v('phone'))){err.textContent='연락처를 010-0000-0000 형식으로 적어 주세요.';return f.elements.phone.focus()}
+  if(!f.elements.agree.checked){err.textContent='개인정보 수집·이용에 동의해 주세요.';return}
+  const G=SITE.gform;f.querySelector('button').disabled=true;
+  sendG([[G.name,v('name')],[G.phone,v('phone')],[G.type,'건물'],[G.msg,'[가이드 PDF 요청] 비용과 기간 가이드를 받고 싶습니다.']],()=>{
+    f.outerHTML=`<div class="gdone"><b>신청됐어요, ${esc(v('name'))}님.</b>${SITE.guidePdf?`<a class="btn red" href="${esc(SITE.guidePdf)}" download>가이드 PDF 내려받기</a>`:`<p>${esc(v('phone'))}로 가이드를 문자로 보내 드릴게요.</p>`}</div>`})});
+/* 휴대폰 하단 상담 바: 상담 문의 섹션이 보이면 숨김 */
+(function(){const bar=$('#mbar');if(!bar||!('IntersectionObserver'in window))return;
+  const seen=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('off',seen.size>0)},{threshold:.05});
+  ['#top','#contact','#guide'].forEach(q=>{const el=$(q);if(el)io.observe(el)})})();
+/* 스크롤 등장 효과 */
+(function(){if(!('IntersectionObserver'in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+  const sel='.sh,.greet>*,.sv,.team .tl2,.tm,.st,#grid .card,.pc,.ps,.qf,.ways,.loc>*,.faq,.gd>*';
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const sib=[...e.target.parentElement.children].filter(x=>x.classList.contains('rv'));e.target.style.transitionDelay=Math.min(Math.max(sib.indexOf(e.target),0),5)*80+'ms';e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  const apply=()=>document.querySelectorAll(sel).forEach(e=>{if(!e.classList.contains('rv')){e.classList.add('rv');io.observe(e)}});
+  window.__rv=apply;apply()})();
 /* 상담 신청서 */
-$('#types').innerHTML=SITE.types.map(t=>`<label><input type="radio" name="type" value="${esc(t)}" required><span>${esc(t)}</span></label>`).join('');
+$('#types').innerHTML=SITE.types.map(t=>`<label><input type="radio" name="type" value="${esc(t[1])}" required><span>${esc(t[0])}</span></label>`).join('');
 $('#types').addEventListener('change',()=>{const on=$('#qf [name=type]:checked').value==='기타';$('#etc').hidden=!on;if(on)$('#etc').focus()});
 $('#when').innerHTML='<option value="">선택해 주세요</option>'+SITE.whens.map(t=>`<option>${esc(t)}</option>`).join('');
 $('#qf').addEventListener('submit',e=>{e.preventDefault();
@@ -318,29 +736,26 @@ $('#qf').addEventListener('submit',e=>{e.preventDefault();
   if(!f.elements.agree.checked)return fail('개인정보 수집·이용에 동의해 주세요.',f.elements.agree);
   const G=SITE.gform,data={name:v('name'),phone:v('phone'),type:ty==='기타'?'기타: '+v('etc'):ty,when:v('when'),msg:v('msg')};
   const done=()=>{f.outerHTML=`<div class="done" role="status"><b>신청이 접수됐어요.</b><p>${esc(data.name)}님, 24시간 안에 ${esc(data.phone)}로 먼저 전화드릴게요.${G.action?'':'<br><small style="color:#c00">(미리보기: 구글 폼 연결 전이라 저장되지 않았습니다)</small>'}</p></div>`;};
-  if(!G.action){console.log('미리보기 제출',data);return done();}
   $('#qbtn').disabled=true;$('#qbtn').textContent='보내는 중…';
-  const fr=document.createElement('iframe');fr.name='gf_'+Date.now();fr.hidden=true;document.body.appendChild(fr);
-  const pf=document.createElement('form');pf.method='POST';pf.action=G.action;pf.target=fr.name;pf.hidden=true;
-  const add=(n,val)=>{const i=document.createElement('input');i.type='hidden';i.name=n;i.value=val;pf.appendChild(i)};
-  ['name','phone','when','msg'].forEach(k=>{if(G[k]&&data[k])add(G[k],data[k])});
-  if(ty==='기타'){add(G.type,'__other_option__');add(G.type+'.other_option_response',v('etc'))}else add(G.type,ty);
-  document.body.appendChild(pf);let ok=false;
-  fr.addEventListener('load',()=>{if(!ok){ok=true;done()}});
-  setTimeout(()=>{if(!ok){ok=true;done()}},6000);
-  pf.submit();
+  const fl=[];['name','phone','when','msg'].forEach(k=>{if(G[k]&&data[k])fl.push([G[k],data[k]])});
+  if(ty==='기타'){fl.push([G.type,'__other_option__'],[G.type+'.other_option_response',v('etc')])}else fl.push([G.type,ty]);
+  sendG(fl,done);
 });
-let cur='전체';
-const types=['전체',...new Set(PROJECTS.map(p=>p.type))];
 function render(){
-  $('#filters').innerHTML=types.map(t=>`<button aria-pressed="${t===cur}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
-  $('#grid').innerHTML=PROJECTS.map((p,i)=>(cur==='전체'||p.type===cur)?`<button class="card" data-i="${i}"><div class="ph"><img src="images/${p.imgs[0]}.jpg" alt="${esc(p.title)}" loading="lazy"><span class="n">${String(i+1).padStart(2,'0')}</span>${p.before?'<span class="ba">BEFORE · AFTER</span>':''}</div><div class="tx"><div class="t">${esc(p.type)}</div><h3>${esc(p.title)}</h3><div class="m">${esc(p.place)} · ${esc(p.scope)}</div></div></button>`:'').join('');
+  $('#grid').innerHTML=PROJECTS.slice(0,10).map((p,i)=>(true)?`<button class="card" data-i="${i}"><div class="ph"><img src="images/${p.imgs[0]}.webp" alt="${esc(p.title)}" loading="lazy"></div><div class="tx"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${esc(p.title)}</h3><span class="t"></span><div class="m">${esc([p.place||p.scope,p.before?'Before / After':''].filter(Boolean).join(' · '))}</div></div></button>`:'').join('');
 }
 render();
-$('#filters').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){cur=b.dataset.t;render()}});
-function open(i){const p=PROJECTS[i];let k=0;
-  const draw=()=>{$('#md').innerHTML=`<div class="gal"><img src="images/${p.imgs[k]}.jpg" alt="${esc(p.title)}">${p.imgs.length>1?`<div class="gnav">${p.imgs.map((m,j)=>`<button data-k="${j}" aria-current="${j===k}" aria-label="${p.before&&j===1?'공사 전':'사진 '+(j+1)}"><img src="images/${m}.jpg" alt=""></button>`).join('')}</div>`:''}</div><div class="info"><div class="t">${String(i+1).padStart(2,'0')} · ${esc(p.type)}</div><h3>${esc(p.title)}</h3><dl><dt>위치</dt><dd>${esc(p.place)}</dd><dt>공사</dt><dd>${esc(p.scope)}</dd><dt>연도</dt><dd>${esc(p.year)}</dd>${p.before?'<dt>사진</dt><dd>두 번째 사진이 공사 전 모습</dd>':''}</dl><p>${esc(p.text)}</p><a class="btn red" href="#contact" id="mcta">비슷한 공사 상담하기</a></div>`;
-    $('#md').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;draw()});$('#mcta').onclick=close};
+if(window.__rv)window.__rv();
+function open(i){const p=PROJECTS[i];let k=p.before?-1:0,pos=50;
+  const thumbs=()=>{const t=p.imgs.map((m,j)=>`<button data-k="${j}" aria-current="${j===k}" aria-label="${p.before&&j===1?'공사 전 사진':'사진 '+(j+1)}"><img src="images/${m}.webp" alt=""></button>`);
+    if(p.before)t.unshift(`<button data-k="-1" class="cmp" aria-current="${k===-1}" aria-label="공사 전·후 비교">전 · 후</button>`);
+    return t.length>1?`<div class="gnav">${t.join('')}</div>`:''};
+  const view=()=>k===-1
+    ?`<div class="ba" style="--x:${pos}%"><img src="images/${p.imgs[0]}.webp" alt="${esc(p.title)} 공사 후"><img class="bf" src="images/${p.imgs[1]}.webp" alt="${esc(p.title)} 공사 전"><span class="bl">BEFORE</span><span class="al">AFTER</span><span class="hd" aria-hidden="true"></span><input type="range" min="0" max="100" value="${pos}" aria-label="공사 전·후 비교 위치"></div>`
+    :`<img src="images/${p.imgs[k]}.webp" alt="${esc(p.title)}">`;
+  const draw=()=>{$('#md').innerHTML=`<div class="gal">${view()}${thumbs()}</div><div class="info"><div class="t">${String(i+1).padStart(2,'0')} — ${esc(p.type)}</div><h3>${esc(p.title)}</h3><dl>${[['위치',p.place],['공사',p.scope],['연도',p.year]].filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}${p.before?'<dt>사진</dt><dd>가운데 선을 좌우로 밀면 공사 전·후를 비교할 수 있습니다</dd>':''}</dl><p>${esc(p.text)}</p><a class="btn red" href="#contact" id="mcta">비슷한 공사 상담하기</a></div>`;
+    $('#md').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;draw()});$('#mcta').onclick=close;
+    const r=$('#md .ba input');if(r)r.oninput=()=>{pos=+r.value;$('#md .ba').style.setProperty('--x',pos+'%')}};
   draw();$('#ov').classList.add('on');document.body.style.overflow='hidden'}
 function close(){$('#ov').classList.remove('on');document.body.style.overflow=''}
 $('#grid').addEventListener('click',e=>{const c=e.target.closest('[data-i]');if(c)open(+c.dataset.i)});
