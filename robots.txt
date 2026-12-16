@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://offerdesignlab.dothome.co.kr/sitemap.xml
+Sitemap: https://odl.co.kr/sitemap.xml
