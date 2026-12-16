@@ -164,7 +164,7 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 /* guide */
 .guide{background:#fff;border-top:1px solid var(--line)}
 .gd{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
-.gd figure{margin:0;box-shadow:0 18px 40px rgba(0,0,0,.18);max-width:340px;transform:rotate(-2deg)}
+.gd figure{position:relative;margin:0;box-shadow:0 18px 40px rgba(0,0,0,.18);max-width:340px;transform:rotate(-2deg)}
 .gd .no{font-size:11.5px;font-weight:600;letter-spacing:.18em;color:var(--sub)}
 .gd h2{font-size:clamp(28px,3.4vw,46px);line-height:1.18;letter-spacing:-.04em;margin:14px 0 16px;font-weight:300}
 .gd p{margin:0 0 26px;color:#55554f;max-width:34em}
@@ -176,6 +176,8 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 .gf .agree{grid-column:1/-1;display:flex;gap:8px;align-items:center;font-size:13px;color:#55554f}
 .gf .agree input{width:17px;height:17px;accent-color:var(--ink)}
 .gf .err{grid-column:1/-1;color:var(--red);font-size:13.5px;min-height:1em}
+.gd .badge{position:absolute;top:14px;right:-10px;background:var(--red);color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;padding:6px 12px;transform:rotate(2deg)}
+.gd p .soon{font-weight:600;color:var(--ink)}
 .gdone b{display:block;font-size:20px;font-weight:600;margin-bottom:10px}
 @media(max-width:760px){.gd{grid-template-columns:minmax(0,1fr)}.gd figure{max-width:200px}.gf{grid-template-columns:minmax(0,1fr)}.gf button{min-height:50px}}
 /* mobile bar */
@@ -218,8 +220,9 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 /* first project wide */
 /* featured + strip + all */
 .feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,3vw,48px);align-items:end}
-.feat .fv .ba,.feat .fv>img{aspect-ratio:16/10}
-.feat .fv>img{width:100%;object-fit:cover}
+.feat .fv{display:block;padding:0;border:0;background:var(--soft);cursor:pointer;overflow:hidden;aspect-ratio:16/10;width:100%}
+.feat .fv img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.feat .fv:hover img{transform:scale(1.02)}
 .fx .n{font-size:11.5px;letter-spacing:.16em;color:var(--sub)}
 .fx h3{margin:10px 0 6px;font-size:clamp(20px,2vw,26px);font-weight:500;letter-spacing:-.03em;line-height:1.35}
 .fx p{margin:0 0 10px;color:var(--sub);font-size:14px}
@@ -416,6 +419,7 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 .qf .err{color:var(--red);font-size:13.5px;min-height:1em;margin:-8px 0}
 .qf button[type=submit]{border:0;background:var(--red);color:#fff;font:inherit;font-size:15.5px;font-weight:600;padding:18px;cursor:pointer;letter-spacing:.02em}
 .qf button[type=submit]:hover{background:#02659f}
+.qf.hl{box-shadow:0 0 0 2px var(--red);transition:box-shadow .6s}
 .qf button[disabled]{opacity:.6;cursor:wait}
 .done{background:#fff;color:var(--ink);padding:48px 30px;text-align:center}
 .done b{display:block;font-size:22px;font-weight:600;margin-bottom:8px}
@@ -514,7 +518,7 @@ footer a:hover{color:#fff}
 </div></section>
 
 <section id="contact"><div class="wrap">
-  <div class="sh"><div><div class="no">04 — CONTACT</div><h2>내 공간,<br>무료로 진단받기</h2></div><p>어떤 공간인지부터 들려주세요. 신청서를 남겨 주시면 24시간 안에 먼저 연락드리고, 현장 진단 일정을 잡아 드립니다. 급하시면 전화로 바로 연락 주세요.</p></div>
+  <div class="sh"><div><div class="no">04 — CONTACT</div><h2>내 공간,<br>무료로 진단받기</h2></div><p>어떤 공간인지부터 들려주세요. 신청서를 남겨 주시면 24시간 안에 먼저 연락드리고, 현장 진단 일정을 잡아 드립니다. 급하시면 전화로 바로 연락 주세요. 1차 유선 상담과 자료 검토는 무료입니다. 현장 방문 실측은 건물 정보를 확인한 뒤 일정을 조율해 진행합니다.</p></div>
   <div class="cwrap">
   <form class="qf" id="qf" novalidate>
     <div class="two">
@@ -569,15 +573,15 @@ footer a:hover{color:#fff}
 </div></section>
 
 <section id="guide" class="guide"><div class="wrap"><div class="gd">
-  <figure><img src="images/guide.webp" alt="노후 건물 리모델링, 비용과 기간 가이드 표지" loading="lazy"></figure>
+  <figure><img src="images/guide.webp" alt="노후 건물 리모델링, 비용과 기간 가이드 표지" loading="lazy"><span class="badge">준비 중</span></figure>
   <div>
-    <div class="no">FREE GUIDE · 12쪽</div>
+    <div class="no">FREE GUIDE · 준비 중</div>
     <h2>노후 건물 리모델링,<br>비용과 기간 가이드</h2>
-    <p>상담 전에 먼저 알아보고 싶다면. 노후 건물 리모델링에 드는 비용과 기간을 12쪽에 정리했습니다. 이름과 연락처를 남기시면 바로 받아 보실 수 있습니다.</p>
+    <p>노후 건물 리모델링에 드는 비용과 기간을 정리한 가이드를 <b class="soon">준비하고 있습니다</b>. 이름과 연락처를 남기시면 가이드가 완성되는 대로 가장 먼저 보내 드립니다.</p>
     <form class="gf" id="gf" novalidate>
       <input type="text" name="name" placeholder="이름" autocomplete="name" maxlength="40" aria-label="이름">
       <input type="tel" name="phone" placeholder="연락처 010-0000-0000" autocomplete="tel" inputmode="tel" maxlength="20" aria-label="연락처">
-      <button type="submit">가이드 받기</button>
+      <button type="submit">완성되면 받기</button>
       <label class="agree"><input type="checkbox" name="agree"><span>개인정보 수집·이용 동의 (필수) <a href="privacy.html" target="_blank" rel="noopener">보기</a></span></label>
       <div class="err" id="gerr" role="alert"></div>
     </form>
@@ -687,6 +691,7 @@ const SITE = {
   /* 가이드 PDF: 파일을 올리면 이름을 적어 주세요 (예: 'guide.pdf'). 비우면 '문자로 보내 드립니다' 안내 */
   guidePdf: '',
   /* 신청서 공간 유형: [화면에 보이는 이름, 구글 폼 선택지 글자]. 구글 폼 선택지를 바꾸면 오른쪽 글자도 같이 바꾸기 */
+  stripMax: 12,   // 홈 화면 흐르는 띠에 보여줄 최대 개수(대표 포함). 나머지는 '전체 프로젝트 보기'에서
   types: [['건물 리모델링','건물'],['숙박업','숙박업'],['상업 공간','상가'],['기타','기타']],
   whens: ['1개월 이내','1~3개월','3~6개월','6개월 이후','아직 미정'],
   /* 상담 신청서 → 구글 폼 연결 (비어 있으면 '미리보기'로 동작하고 저장되지 않음)
@@ -716,6 +721,9 @@ document.querySelectorAll('[data-link]').forEach(e=>e.href=L[e.dataset.link]);
 /* 로고: 메뉴 닫고 메인(맨 위)으로 */
 $('#logo').addEventListener('click',e=>{e.preventDefault();document.body.classList.remove('mopen');const ov=$('#ov');if(ov&&ov.classList.contains('on')){ov.classList.remove('on');document.body.style.overflow=''}
   history.replaceState(null,'',location.pathname);scrollTo({top:0,behavior:'smooth'})});
+/* 링크로 바로 상담 신청서 열기 (#contact) */
+if(location.hash==='#contact'||location.hash==='#qf'){addEventListener('load',()=>{const c=$('#contact');if(!c)return;c.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));
+  const y=c.getBoundingClientRect().top+scrollY-56;window.scrollTo({top:y,behavior:'instant'});const q=$('#qf');if(q){q.classList.add('hl');setTimeout(()=>q.classList.remove('hl'),1800)}})}
 /* 휴대폰 메뉴 (오른쪽 아래 작은 창) */
 (function(){const f=$('#fab'),m=$('#mnav'),x=$('#popx');if(!f||!m)return;
   const set=o=>{document.body.classList.toggle('mopen',o);f.setAttribute('aria-expanded',o);f.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');m.setAttribute('aria-hidden',!o)};
@@ -801,6 +809,10 @@ $('#faqList').innerHTML=SITE.faq.map(x=>`<details><summary>${esc(x[0])}</summary
 })();
 /* 팀 */
 $('#teamg').innerHTML=SITE.team.map(x=>`<figure class="tm"><div class="ph">${x[3]?`<img src="images/${esc(x[3])}" alt="${esc(x[0])} ${esc(x[1])}" loading="lazy">`:`<span>${esc(x[0].slice(0,1))}</span>`}${x[4]?`<i class="sig" aria-hidden="true">${esc(x[4])}</i>`:''}</div><figcaption>${x[2]?`<blockquote>“${esc(x[2])}”</blockquote>`:''}<b>${esc(x[0])}</b><small>${esc(x[1])}</small></figcaption></figure>`).join('');
+/* 유입 경로: 링크 끝 ?from=ig 등을 기억해 신청서에 함께 보냄 */
+const SRC_NAMES={ig:'인스타그램',hoffer:'HOFFER 인스타',blog:'네이버 블로그',clip:'네이버 클립',inpock:'인포크',kakao:'카카오톡',naver:'네이버 검색',card:'명함·QR'};
+const SRC=(()=>{let v='';try{v=new URLSearchParams(location.search).get('from')||sessionStorage.getItem('odl_from')||'';if(v)sessionStorage.setItem('odl_from',v)}catch(e){}return v?(SRC_NAMES[v]||v):''})();
+const srcTag=()=>SRC?`[유입: ${SRC}] `:'';
 /* 구글 폼으로 보내기 (상담 신청서·가이드 공용) */
 function sendG(fields,done){const G=SITE.gform;if(!G.action){console.log('미리보기 제출',fields);return done()}
   const fr=document.createElement('iframe');fr.name='gf_'+Date.now();fr.hidden=true;document.body.appendChild(fr);
@@ -813,8 +825,8 @@ $('#gf').addEventListener('submit',e=>{e.preventDefault();const f=e.target,v=k=>
   if(!/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(v('phone'))){err.textContent='연락처를 010-0000-0000 형식으로 적어 주세요.';return f.elements.phone.focus()}
   if(!f.elements.agree.checked){err.textContent='개인정보 수집·이용에 동의해 주세요.';return}
   const G=SITE.gform;f.querySelector('button').disabled=true;
-  sendG([[G.name,v('name')],[G.phone,v('phone')],[G.type,'건물'],[G.msg,'[가이드 PDF 요청] 비용과 기간 가이드를 받고 싶습니다.']],()=>{
-    f.outerHTML=`<div class="gdone"><b>신청됐어요, ${esc(v('name'))}님.</b>${SITE.guidePdf?`<a class="btn red" href="${esc(SITE.guidePdf)}" download>가이드 PDF 내려받기</a>`:`<p>${esc(v('phone'))}로 가이드를 문자로 보내 드릴게요.</p>`}</div>`})});
+  sendG([[G.name,v('name')],[G.phone,v('phone')],[G.type,'건물'],[G.msg,srcTag()+'[가이드 PDF 요청 · 준비 중] 가이드가 완성되면 받고 싶습니다.']],()=>{
+    f.outerHTML=`<div class="gdone"><b>신청됐어요, ${esc(v('name'))}님.</b>${SITE.guidePdf?`<a class="btn red" href="${esc(SITE.guidePdf)}" download>가이드 PDF 내려받기</a>`:`<p>가이드가 완성되면 ${esc(v('phone'))}로 문자로 보내 드릴게요.</p>`}</div>`})});
 /* 휴대폰 하단 상담 바: 상담 문의 섹션이 보이면 숨김 */
 (function(){const bar=$('#mbar');if(!bar||!('IntersectionObserver'in window))return;
   const seen=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('off',seen.size>0)},{threshold:.05});
@@ -838,22 +850,21 @@ $('#qf').addEventListener('submit',e=>{e.preventDefault();
   const ty=f.querySelector('[name=type]:checked').value;
   if(ty==='기타'&&!v('etc'))return fail('어떤 공간인지 적어 주세요.',f.elements.etc);
   if(!f.elements.agree.checked)return fail('개인정보 수집·이용에 동의해 주세요.',f.elements.agree);
-  const G=SITE.gform,data={name:v('name'),phone:v('phone'),type:ty==='기타'?'기타: '+v('etc'):ty,when:v('when'),msg:v('msg')};
+  const G=SITE.gform,data={name:v('name'),phone:v('phone'),type:ty==='기타'?'기타: '+v('etc'):ty,when:v('when'),msg:(srcTag()+v('msg')).trim()};
   const done=()=>{f.outerHTML=`<div class="done" role="status"><b>신청이 접수됐어요.</b><p>${esc(data.name)}님, 24시간 안에 ${esc(data.phone)}로 먼저 전화드릴게요.${G.action?'':'<br><small style="color:#c00">(미리보기: 구글 폼 연결 전이라 저장되지 않았습니다)</small>'}</p></div>`;};
   $('#qbtn').disabled=true;$('#qbtn').textContent='보내는 중…';
   const fl=[];['name','phone','when','msg'].forEach(k=>{if(G[k]&&data[k])fl.push([G[k],data[k]])});
   if(ty==='기타'){fl.push([G.type,'__other_option__'],[G.type+'.other_option_response',v('etc')])}else fl.push([G.type,ty]);
   sendG(fl,done);
 });
-const PJ=PROJECTS.slice(0,10),two=n=>String(n).padStart(2,'0'),meta=p=>[p.place||p.scope,p.year].filter(Boolean).join(' · ');
+const PJ=PROJECTS,two=n=>String(n).padStart(2,'0'),meta=p=>[p.place||p.scope,p.year].filter(Boolean).join(' · ');
 function render(){
   /* 대표 프로젝트 (첫 번째) */
   const f=PJ[0];
-  $('#feat').innerHTML=f?`<div class="fv">${f.before&&f.imgs[1]?`<div class="ba" id="fba" style="--x:50%"><img src="images/${f.imgs[0]}.webp" alt="${esc(f.title)} 공사 후" loading="lazy"><img class="bf" src="images/${f.imgs[1]}.webp" alt="${esc(f.title)} 공사 전" loading="lazy"><span class="bl">BEFORE</span><span class="al">AFTER</span><span class="hd" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="공사 전·후 비교 위치"></div>`:`<img src="images/${f.imgs[0]}.webp" alt="${esc(f.title)}" loading="lazy">`}</div>
-    <div class="fx"><span class="n">01 — FEATURED</span><h3>${esc(f.title)}</h3><p>${esc(meta(f))}</p>${f.before?'<small>가운데 선을 좌우로 밀어 공사 전·후를 비교해 보세요</small>':''}<button class="tl" data-i="0">자세히 보기 →</button></div>`:'';
-  const fr=$('#fba input');if(fr)fr.oninput=()=>$('#fba').style.setProperty('--x',fr.value+'%');
+  $('#feat').innerHTML=f?`<button class="fv" data-i="0" aria-label="${esc(f.title)} 자세히 보기"><img src="images/${f.imgs[0]}.webp" alt="${esc(f.title)}" loading="lazy"></button>
+    <div class="fx"><span class="n">01 — FEATURED</span><h3>${esc(f.title)}</h3><p>${esc(meta(f))}</p>${f.before?'<small>자세히 보기에서 공사 전 모습도 볼 수 있습니다</small>':''}<button class="tl" data-i="0">자세히 보기 →</button></div>`:'';
   /* 흐르는 띠: 나머지 프로젝트를 두 번 이어 붙여 끊김 없이 */
-  const rest=PJ.map((p,i)=>[p,i]).slice(1);
+  const rest=PJ.map((p,i)=>[p,i]).slice(1,SITE.stripMax||12);
   const card=([p,i],dup)=>`<button class="sc" data-i="${i}"${dup?' aria-hidden="true" tabindex="-1"':''}><span class="ph"><img src="images/${p.imgs[0]}.webp" alt="${dup?'':esc(p.title)}" loading="lazy"></span><span class="st2"><b>${two(i+1)}</b>${esc(p.title)}</span></button>`;
   $('#track').innerHTML=rest.map(x=>card(x)).join('')+rest.map(x=>card(x,1)).join('');
   /* 전체 보기 */
@@ -880,14 +891,14 @@ if(window.__rv)window.__rv();
   $('#allBtn').onclick=()=>set(true);$('#allX').onclick=()=>set(false);
   ov.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{ov.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#grid').classList.toggle('list',b.dataset.v==='list')});
   window.__allClose=()=>set(false);window.__allOpen=()=>ov.classList.contains('on')})();
-function open(i){const p=PROJECTS[i];let k=p.before?-1:0,pos=50;
+function open(i){const p=PROJECTS[i];let k=0,pos=50;
   const thumbs=()=>{const t=p.imgs.map((m,j)=>`<button data-k="${j}" aria-current="${j===k}" aria-label="${p.before&&j===1?'공사 전 사진':'사진 '+(j+1)}"><img src="images/${m}.webp" alt=""></button>`);
     if(p.before)t.unshift(`<button data-k="-1" class="cmp" aria-current="${k===-1}" aria-label="공사 전·후 비교">전 · 후</button>`);
     return t.length>1?`<div class="gnav">${t.join('')}</div>`:''};
   const view=()=>k===-1
     ?`<div class="ba" style="--x:${pos}%"><img src="images/${p.imgs[0]}.webp" alt="${esc(p.title)} 공사 후"><img class="bf" src="images/${p.imgs[1]}.webp" alt="${esc(p.title)} 공사 전"><span class="bl">BEFORE</span><span class="al">AFTER</span><span class="hd" aria-hidden="true"></span><input type="range" min="0" max="100" value="${pos}" aria-label="공사 전·후 비교 위치"></div>`
     :`<img src="images/${p.imgs[k]}.webp" alt="${esc(p.title)}">`;
-  const draw=()=>{$('#md').innerHTML=`<div class="gal">${view()}${thumbs()}</div><div class="info"><div class="t">${String(i+1).padStart(2,'0')} — ${esc(p.type)}</div><h3>${esc(p.title)}</h3><dl>${[['위치',p.place],['공사',p.scope],['연도',p.year]].filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}${p.before?'<dt>사진</dt><dd>가운데 선을 좌우로 밀면 공사 전·후를 비교할 수 있습니다</dd>':''}</dl><p>${esc(p.text)}</p><a class="btn red" href="#contact" id="mcta">비슷한 공사 상담하기</a></div>`;
+  const draw=()=>{$('#md').innerHTML=`<div class="gal">${view()}${thumbs()}</div><div class="info"><div class="t">${String(i+1).padStart(2,'0')} — ${esc(p.type)}</div><h3>${esc(p.title)}</h3><dl>${[['위치',p.place],['공사',p.scope],['연도',p.year]].filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}${p.before?'<dt>사진</dt><dd>아래 [전 · 후] 버튼을 누르면 공사 전·후를 비교할 수 있습니다</dd>':''}</dl><p>${esc(p.text)}</p><a class="btn red" href="#contact" id="mcta">비슷한 공사 상담하기</a></div>`;
     $('#md').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;draw()});$('#mcta').onclick=()=>{close();window.__allClose&&window.__allClose()};
     const r=$('#md .ba input');if(r)r.oninput=()=>{pos=+r.value;$('#md .ba').style.setProperty('--x',pos+'%')}};
   draw();$('#ov').classList.add('on');document.body.style.overflow='hidden'}
