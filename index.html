@@ -64,7 +64,11 @@ img{display:block;max-width:100%}
 @media(max-width:720px){.hero::after{background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,0) 18%,rgba(0,0,0,.35) 42%,rgba(0,0,0,.8))}.cap #capT{display:none}.dots{justify-content:flex-start}}
 .hero .wrap{position:relative;z-index:1;padding-bottom:clamp(36px,8vh,80px);width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px}
 .hero .k{font-size:11.5px;font-weight:600;letter-spacing:.22em;opacity:.8}
-.hero h1{font-size:clamp(30px,4.6vw,62px);line-height:1.18;letter-spacing:-.04em;margin:16px 0 18px;font-weight:300}
+.hero h1{font-size:clamp(30px,4.6vw,62px);line-height:1.18;letter-spacing:-.04em;margin:16px 0 34px;font-weight:300}
+.hero h1 .ch{opacity:0}.hero h1 .ch.on{opacity:1}
+.hero h1 .caret{display:inline-block;width:0;height:.92em;vertical-align:-.1em;margin-left:.05em;margin-right:calc(-.05em - 2px);border-left:2px solid currentColor;animation:blink 1s steps(1) infinite}
+.hero h1 .caret.typing{animation:none}
+@keyframes blink{50%{opacity:0}}
 .hero h1 em{font-style:normal;font-weight:700}
 .hero p{font-size:clamp(14px,1.3vw,16px);max-width:32em;margin:0 0 30px;opacity:.88}
 .cap{font-size:11.5px;letter-spacing:.14em;opacity:.8;text-align:right;line-height:1.6}
@@ -90,6 +94,8 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 @media(max-width:760px){.sh{grid-template-columns:minmax(0,1fr)}}
 /* greeting */
 .greet{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px)}
+.greet .body{grid-column:2}
+@media(max-width:900px){.greet .body{grid-column:auto}}
 .greet blockquote{margin:0;font-size:clamp(19px,1.9vw,24px);font-weight:500;line-height:1.6;letter-spacing:-.025em}
 .greet .body{max-width:38em}
 .greet .body p{margin:0 0 18px;font-size:15.5px;color:#3a3a38}
@@ -121,7 +127,12 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 .ov.on{display:flex}
 .md{background:#fff;max-width:1180px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,3vw,48px)}
 .md .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--soft)}
-.md .gnav{display:flex;gap:8px;padding-top:10px}
+.md .gal{position:relative}
+.md .gnav{display:flex;gap:8px;padding:10px 2px 6px;overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.md .gnav button{flex:0 0 auto}
+.md .gar{position:absolute;top:calc(50% - 40px);width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.85);color:#111;font-size:20px;line-height:40px;cursor:pointer;z-index:2;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.md .gar.l{left:10px}.md .gar.r{right:10px}
+.md .gcount{position:absolute;right:10px;top:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:3px 8px;border-radius:20px;z-index:2}
 .md .gnav button{width:64px;height:48px;padding:0;border:0;cursor:pointer;background:none;opacity:.45;transition:opacity .2s}
 .md .gnav button[aria-current=true]{opacity:1;outline:1px solid var(--ink);outline-offset:2px}
 .md .gnav img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
@@ -458,8 +469,7 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <div>
     <div class="k">OFFER DESIGN LAB</div>
-    <h1>오래된 공간을 항상<br><em>새로운 공간</em>으로 바꾸는 디자인.</h1>
-    <p>노후 건물 리모델링, 숙박업, 상업 공간까지. 설계와 디자인 시공을 한 선으로 이어봅니다.</p>
+    <h1 id="heroT" aria-label="오래된 공간을 항상 새로운 공간으로 바꾸는 디자인.">오래된 공간을 항상<br><em>새로운 공간</em>으로 바꾸는 디자인.</h1>
     <div class="btns"><a class="btn red" href="#contact">무료 건물 진단 신청</a><a class="tl" data-link="tel">전화&nbsp;<span data-fill="phone"></span></a><a class="tl" href="#projects">프로젝트 보기</a></div>
     </div>
     <a class="cue" href="#about" aria-label="아래로 스크롤"><span>Scroll</span><i></i></a>
@@ -470,12 +480,10 @@ footer a:hover{color:#fff}
 <section id="about"><div class="wrap">
   <div class="sh"><div><div class="no">01 — ABOUT</div><h2>오래된 공간을<br>다시 새롭게</h2></div><p>오래된 건물이 가진 구조와 시간을 살리고, 지금 필요한 쓰임을 더합니다.</p></div>
   <div class="greet">
-    <blockquote>"같은 공간, 같은 디자인은<br>없습니다. 새로운 공간에 맞춰<br>항상 새로운 디자인을<br>제안합니다."</blockquote>
     <div class="body">
-      <p>안녕하세요, ODL입니다. 오래된 공간에서 건물 리모델링, 숙박업, F&amp;B, 오피스 등 상업 공간을 주력으로 디자인과 시공을 진행하고 있습니다.</p>
-      <p>추억, 온도, 감성, 경제적인 이유 등 여러 이유로 우리는 노후 건물을 마주하게 됩니다.</p>
-      <p>우리는 30년, 40년 된 노후 건물을 리모델링하고 그 공간에 호텔과 상업 공간을 만들면서, 다양한 변수에 대응하는 법을 알게 되었습니다.</p>
-      <p>구조, 기능, 인허가, 설계, 디자인까지 모든 과정을 하나로 이어서 시작합니다.</p>
+      <p>안녕하세요, ODL입니다.<br>새로운 공간을 만들기 시작한 지 벌써 9년의 시간이 흘렀습니다.</p>
+      <p>우리는 오랜 시간 동안 새로운 공간을 만들면서 수많은 실패를 딛고 이 자리에 왔습니다.</p>
+      <p>그동안 겪은 실패를 거름 삼아<br>계속해서 더욱 새로운 공간을 만들기 위해<br>최선을 다하겠습니다.</p>
       <div class="sign"><span class="script">Offer Design Lab _ODL</span></div>
     </div>
   </div>
@@ -631,13 +639,13 @@ const SITE = {
     ['s4','HOSTEL LOUNGE<br>HOSPITALITY'],
     ['s5','CONCRETE LOUNGE<br>COMMERCIAL'],
   ],
-  heroVideo: '',   // 예: 'images/hero.mp4'
+  heroVideo: { pc: 'images/hero-pc.mp4', mobile: 'images/hero-mo.mp4' },   // 예: pc 'images/hero-pc.mp4'(1920×1080), mobile 'images/hero-mo.mp4'(1080×1920). 둘 다 비우면 사진 슬라이드
   /* 숫자로 보는 ODL — 숫자를 채워 주세요. 값이 ''이면 그 칸은 숨겨집니다 */
   stats: [
-    ['2018', '시작한 해', 'Since'],
-    ['300', '완료한 프로젝트', '+'],
+    ['9', '운영해 온 시간', '년'],   // 2018년 시작, 2027년 기준
+    ['200', '완료한 프로젝트', '+'],
     ['35', '노후 건물 리모델링 평균 연식', '년'],
-    ['15', '진행한 숙박업 프로젝트', '+'],
+    ['100', '참여한 숙박업 객실', '+'],
   ],
   /* 진행 과정: 분야별 [제목, 설명, 기간(비우면 안 보임), 사진]. form은 상담 신청서의 공간 유형 */
   processRotate: 3000,   // 분야가 자동으로 바뀌는 간격(ms). 1000 = 1초
@@ -675,18 +683,18 @@ const SITE = {
   ],
   /* 자주 묻는 질문: [질문, 답] */
   faq: [
-    ['비용은 어떻게 정해지나요?', '평당 단가로 한 번에 계산하지 않습니다. 현장에서 구조와 설비 상태를 확인한 뒤, 공사 범위와 마감재 수준에 따라 공정별로 견적을 냅니다. 생각하시는 예산 범위를 알려 주시면 그 안에서 가능한 안을 함께 찾습니다.'],
+    ['비용은 어떻게 정해지나요?', '평당 단가로 한 번에 계산하지 않습니다. 실제로는 인허가가 필요 없는 2층 건물 기준 최소 5천만 원부터 시작하는 경우가 많고, 인허가 여부, 건물 내부·외부 공사 범위, 직접 사용인지 임대용인지에 따라 비용 차이가 크게 납니다. 현장에서 구조와 설비를 확인한 뒤 공정별로 견적을 내고, 생각하시는 예산 범위를 알려 주시면 그 안에서 가능한 안을 함께 찾습니다.'],
     ['공사 기간은 얼마나 걸리나요?', '건물 규모, 공사 범위, 인허가 필요 여부에 따라 달라집니다. 현장 진단 후 공정별 일정표로 정확한 기간을 안내드립니다.'],
     ['대수선이나 용도변경 같은 인허가도 맡아 주나요?', '인허가가 필요한 공사인지부터 검토합니다. 필요한 경우 협력 건축사와 함께 설계와 인허가 절차까지 이어서 진행하고, 인허가가 필요하지 않은 범위로 계획을 조정하는 방법도 함께 제안합니다.'],
     ['건물을 사기 전에도 상담할 수 있나요?', '네. 매입을 검토 중인 건물의 구조 상태, 쓰임을 바꿀 수 있는지, 리모델링에 드는 예상 비용을 미리 함께 살펴볼 수 있습니다.'],
     ['영업을 하면서 공사할 수 있나요?', '가능합니다. 실제로 영업을 하면서 리모델링을 진행하는 경우가 많습니다. 공사 범위와 현장 여건에 따라 방법은 달라지지만, 영업이 꼭 필요하다면 함께 방법을 찾습니다.'],
     ['숙박업은 인허가와 운영 준비까지 도와주나요?', '매물 검토, 인허가, 수익률 분석, 객실 설계, 집기 세팅까지 오픈에 필요한 과정을 함께합니다. 직접 숙박 공간을 운영한 경험을 바탕으로 운영하기 편한 동선을 설계합니다.'],
   ],
-  /* 팀: [이름, 직함, 한 마디(비우면 안 보임), 사진 파일(비우면 이니셜)] — 한 마디와 사진은 지금 예시 */
+  /* 팀: [이름, 직함, 한 마디(비우면 안 보임), 사진 파일(비우면 이니셜), 서명] — 장수진 대표 사진은 받으면 교체(서명 jangsujin) */
   team: [
     /* 5번째 칸: 사진 위 필기체 서명(비우면 안 보임) */
-    ['장수진', '대표', '오래된 건물마다 다시 쓸 이유가 하나씩은 있습니다. 그 이유를 찾는 데서 설계가 시작됩니다.', 'team1.webp', ''],
-    ['임동철', '이사', '도면대로 짓는 것보다, 벽을 열었을 때 나오는 변수를 어떻게 푸느냐가 현장의 실력입니다.', 'team2.webp', 'imdongcheol'],
+    ['장수진', '대표', '현장은 최전선이자 마지노선입니다. 안 되는 것도 가능하게 만드는 것, 그것이 저희의 방식입니다.', 'team1.webp', 'jangsujin'],
+    ['임동철', '이사', '이 세상에 같은 디자인은 없습니다. 새로운 공간을 위한 새로운 디자인, 그것이 저희의 방식입니다.', 'team2.webp', 'imdongcheol'],
   ],
   /* 가이드 PDF: 파일을 올리면 이름을 적어 주세요 (예: 'guide.pdf'). 비우면 '문자로 보내 드립니다' 안내 */
   guidePdf: '',
@@ -702,12 +710,12 @@ const SITE = {
 };
 /* 프로젝트 10개: 사진은 images 폴더, 첫 사진이 대표 사진. before:true면 두 번째 사진을 '공사 전'으로 표시 */
 const PROJECTS = [
-  {type:'건물 리모델링', title:'1968년생 2층 건물 → 리빙 편집숍', place:'성동구 성수동', year:'', scope:'내외부 전체 리모델링 (대수선·인허가 없이)', text:'국밥집과 부동산이 있던 오래된 2층 건물. 구조는 그대로 두고 외벽 타일과 큰 창, 내부를 새로 만들어 성수동 편집숍으로 바꿨습니다.', imgs:['p01a','p01b'], before:true},
+  {type:'건물 리모델링', title:'1968년생 2층 건물 리모델링', place:'성동구 성수동', year:'', scope:'내·외부 전체 리모델링 · 인허가 없는 리모델링', text:'1968년에 지어진 2층 건물입니다. 인허가가 필요 없는 범위에서 내부를 전체 철거한 뒤 외장재와 샷시, 화장실까지 모두 새로 바꿨습니다.', imgs:['p01a','p01b','p01c','p01d','p01e','p01f','p01g','p01h','p01i','p01j','p01k','p01l','p01m','p01n'], before:true},
   {type:'건물 리모델링', title:'붉은 벽돌 단독주택 → 상업 공간', place:'', year:'', scope:'용도변경 · 외관 리모델링', text:'붉은 벽돌과 기와의 단독주택을 흰 벽돌과 검정 철물로 정리해 상업 공간으로 바꿨습니다.', imgs:['p02a','p02b'], before:true},
   {type:'건물 리모델링', title:'6층 건물 외관 리모델링', place:'', year:'', scope:'외관 · 창호 교체', text:'벽돌 입면과 깊은 창으로 건물의 인상을 새로 만들었습니다.', imgs:['p03a']},
-  {type:'숙박업', title:'호스텔 객실 · 라운지', place:'', year:'', scope:'숙박 시설 인테리어', text:'따뜻한 우드 톤과 낮은 조명으로 객실, 복도, 짐 보관 라운지까지 하나의 분위기로 맞췄습니다.', imgs:['p04a','p04b','p04c']},
+  {type:'숙박업', title:'1991년생 건물 호스텔 용도변경', place:'강남구 삼성동', year:'', scope:'용도변경 · 설계 · 시공', text:'1991년에 지어진 일반주거지역 건물입니다. 관광숙박업으로 용도를 변경하고 사업계획승인을 받은 뒤 호스텔로 설계하고 시공했습니다.', imgs:['p04a','p04b','p04c','p04d','p04e','p04f','p04g','p04h','p04i','p04j','p04k']},
   {type:'상업 공간', title:'유리 회의실과 스투코 벽의 오피스', place:'', year:'', scope:'사무실 인테리어', text:'정면에서 유리만 보이도록 프레임을 숨긴 회의실, 스투코 도장 벽, 마블 패턴 회의실로 개방감과 집중을 함께 잡았습니다.', imgs:['p05a','p05b','p05c']},
-  {type:'상업 공간', title:'노출 콘크리트 라운지', place:'', year:'', scope:'상업 공간 인테리어', text:'거친 콘크리트 벽에 부드러운 곡선 소파와 조명을 더해 머물고 싶은 라운지를 만들었습니다.', imgs:['p06a']},
+  {type:'건물 리모델링', title:'1992년생 3층 다가구주택 대수선', place:'마포구 망원동', year:'', scope:'용도변경 · 대수선 · 전체 리모델링', text:'1992년에 지어진 3층 다가구주택입니다. 주택을 상업 시설로 용도변경하면서 내력벽을 해체하고 외부 입면을 새로 바꿨습니다.', imgs:['p06a','p06b','p06c','p06d','p06e','p06f','p06g','p06h']},
   {type:'상업 공간', title:'원목 다이닝 라운지', place:'', year:'', scope:'상업 공간 인테리어', text:'원목 테이블과 계단 아래 수납, 간접 조명으로 따뜻한 모임 공간을 만들었습니다.', imgs:['p07a']},
   {type:'상업 공간', title:'통창 카페', place:'', year:'', scope:'카페 인테리어', text:'한 면 전체를 통창으로 열어 거리 풍경이 공간의 일부가 되도록 했습니다.', imgs:['p08a']},
   {type:'상업 공간', title:'브랜드 오피스 설계 (3D)', place:'', year:'', scope:'사무실 설계 · 3D', text:'유리 블록 벽과 네이비 브랜드 월로 브랜드가 바로 보이는 오피스 입구를 설계했습니다. 3D 설계 이미지입니다.', imgs:['p09a']},
@@ -789,10 +797,39 @@ $('#sg').innerHTML=SITE.stats.filter(x=>x[0]).map(x=>{const pre=x[2]==='Since',s
     else{clearTimeout(t);cats.forEach(b=>b.classList.remove('run'))}},{threshold:.35}).observe($('#process'));
 })();
 $('#faqList').innerHTML=SITE.faq.map(x=>`<details><summary>${esc(x[0])}</summary><p>${esc(x[1])}</p></details>`).join('');
+/* 첫 화면 문구: 타자 치듯 한 글자씩 (한글은 자모가 조합되는 순서로) */
+(function(){
+  const h=$('#heroT');if(!h)return;
+  const CHO='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+  const stages=c=>{const k=c.charCodeAt(0)-0xAC00;if(k<0||k>11171)return[c];
+    const cho=Math.floor(k/588),jong=k%28,base=String.fromCharCode(0xAC00+k-jong);
+    return jong?[CHO[cho],base,c]:[CHO[cho],c]};
+  const list=[];
+  const walk=(node,parent)=>{[...node.childNodes].forEach(n=>{
+    if(n.nodeType===3){[...n.textContent].forEach(c=>{const sp=document.createElement('span');sp.className='ch';sp.textContent=c;sp.setAttribute('aria-hidden','true');parent.appendChild(sp);list.push([sp,c])})}
+    else{const e=n.cloneNode(false);parent.appendChild(e);walk(n,e)}})};
+  const src=h.cloneNode(true);h.textContent='';walk(src,h);
+  const caret=document.createElement('span');caret.className='caret';caret.setAttribute('aria-hidden','true');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){list.forEach(([sp])=>sp.classList.add('on'));return}
+  let i=0;const T=42;
+  const place=sp=>sp.after(caret);
+  list[0][0].before(caret);caret.classList.add('typing');
+  const next=()=>{
+    if(i>=list.length){caret.classList.remove('typing');setTimeout(()=>caret.remove(),2600);return}
+    const [sp,c]=list[i++],st=stages(c);let j=0;sp.classList.add('on');place(sp);
+    const step=()=>{sp.textContent=st[j++];if(j<st.length)setTimeout(step,T);else setTimeout(next,c===' '?T:T+Math.random()*40)};
+    step()};
+  setTimeout(next,600);
+})();
 /* 첫 화면 슬라이드 */
 (function(){
   const box=$('#slides'),dots=$('#dots'),cap=$('#capT'),D=5500;
-  if(SITE.heroVideo){box.innerHTML=`<figure class="sl on"><video src="${esc(SITE.heroVideo)}" poster="images/hero.jpg" autoplay muted loop playsinline></video></figure>`;dots.remove();return}
+  const HV=SITE.heroVideo||{};
+  if(HV.pc||HV.mobile){
+    const mq=matchMedia('(max-aspect-ratio: 1/1)'),pick=()=>mq.matches?(HV.mobile||HV.pc):(HV.pc||HV.mobile);
+    box.innerHTML=`<figure class="sl on"><video autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></figure>`;dots.remove();cap.parentNode.style.display='none';
+    const v=box.querySelector('video'),set=()=>{const f=pick();if(v.getAttribute('src')!==f){v.poster=f.replace(/\.mp4$/,'.jpg');v.src=f;v.play().catch(()=>{})}};
+    set();mq.addEventListener('change',set);return}
   const S=SITE.slides;if(S.length<2){dots.remove();return}
   S.slice(1).forEach(x=>box.insertAdjacentHTML('beforeend',`<figure class="sl"><img src="images/${esc(x[0])}.webp" alt=""></figure>`));
   const els=[...box.children];dots.style.setProperty('--d',D+'ms');
@@ -898,14 +935,18 @@ function open(i){const p=PROJECTS[i];let k=0,pos=50;
   const view=()=>k===-1
     ?`<div class="ba" style="--x:${pos}%"><img src="images/${p.imgs[0]}.webp" alt="${esc(p.title)} 공사 후"><img class="bf" src="images/${p.imgs[1]}.webp" alt="${esc(p.title)} 공사 전"><span class="bl">BEFORE</span><span class="al">AFTER</span><span class="hd" aria-hidden="true"></span><input type="range" min="0" max="100" value="${pos}" aria-label="공사 전·후 비교 위치"></div>`
     :`<img src="images/${p.imgs[k]}.webp" alt="${esc(p.title)}">`;
-  const draw=()=>{$('#md').innerHTML=`<div class="gal">${view()}${thumbs()}</div><div class="info"><div class="t">${String(i+1).padStart(2,'0')} — ${esc(p.type)}</div><h3>${esc(p.title)}</h3><dl>${[['위치',p.place],['공사',p.scope],['연도',p.year]].filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}${p.before?'<dt>사진</dt><dd>아래 [전 · 후] 버튼을 누르면 공사 전·후를 비교할 수 있습니다</dd>':''}</dl><p>${esc(p.text)}</p><a class="btn red" href="#contact" id="mcta">비슷한 공사 상담하기</a></div>`;
+  const nav=()=>k>=0&&p.imgs.length>1?`<button class="gar l" data-k="${(k-1+p.imgs.length)%p.imgs.length}" aria-label="이전 사진">‹</button><button class="gar r" data-k="${(k+1)%p.imgs.length}" aria-label="다음 사진">›</button><span class="gcount">${k+1} / ${p.imgs.length}</span>`:'';
+  const draw=()=>{$('#md').innerHTML=`<div class="gal">${nav()}${view()}${thumbs()}</div><div class="info"><div class="t">${String(i+1).padStart(2,'0')} — ${esc(p.type)}</div><h3>${esc(p.title)}</h3><dl>${[['위치',p.place],['공사',p.scope],['연도',p.year]].filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}${p.before?'<dt>사진</dt><dd>아래 [전 · 후] 버튼을 누르면 공사 전·후를 비교할 수 있습니다</dd>':''}</dl><p>${esc(p.text)}</p><a class="btn red" href="#contact" id="mcta">비슷한 공사 상담하기</a></div>`;
     $('#md').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;draw()});$('#mcta').onclick=()=>{close();window.__allClose&&window.__allClose()};
+    const cur=$('#md .gnav [aria-current=true]');if(cur)cur.scrollIntoView({block:'nearest',inline:'center'});
     const r=$('#md .ba input');if(r)r.oninput=()=>{pos=+r.value;$('#md .ba').style.setProperty('--x',pos+'%')}};
-  draw();$('#ov').classList.add('on');document.body.style.overflow='hidden'}
+  draw();window.__gstep=d=>{if(k<0||p.imgs.length<2)return;k=(k+d+p.imgs.length)%p.imgs.length;draw()};
+  const g=$('#md');let sx=null;g.ontouchstart=e=>{if(e.target.closest('.gal img')&&!e.target.closest('.ba'))sx=e.touches[0].clientX};g.ontouchend=e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40)window.__gstep(dx<0?1:-1)};
+  $('#ov').classList.add('on');document.body.style.overflow='hidden'}
 function close(){$('#ov').classList.remove('on');document.body.style.overflow=(window.__allOpen&&window.__allOpen())?'hidden':''}
 ['#grid','#track','#feat'].forEach(q=>$(q).addEventListener('click',e=>{const c=e.target.closest('[data-i]');if(c)open(+c.dataset.i)}));
 $('#x').onclick=close;$('#ov').addEventListener('click',e=>{if(e.target.id==='ov')close()});
-document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if($('#ov').classList.contains('on'))close();else if(window.__allClose)window.__allClose()});
+document.addEventListener('keydown',e=>{if($('#ov').classList.contains('on')&&window.__gstep&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){window.__gstep(e.key==='ArrowRight'?1:-1);return}if(e.key!=='Escape')return;if($('#ov').classList.contains('on'))close();else if(window.__allClose)window.__allClose()});
 const nav=$('#nav'),tb=$('#topBtn');
 const onS=()=>{nav.classList.toggle('solid',scrollY>window.innerHeight*0.7);tb.classList.toggle('show',scrollY>500)};
 addEventListener('scroll',onS,{passive:true});onS();
