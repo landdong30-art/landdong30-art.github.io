@@ -111,10 +111,10 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 .card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
 .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .card:hover .ph img{transform:scale(1.03)}
-.card .tx{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:8px;padding-top:16px;align-items:baseline}
+.card .tx{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:8px;padding-top:16px;align-items:baseline}
 .card .n{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
 .card h3{margin:0;font-size:16.5px;font-weight:600;letter-spacing:-.02em;line-height:1.45}
-.card .m{grid-column:2/4;font-size:13px;color:var(--sub);margin-top:-4px}
+.card .m{grid-column:2;font-size:13px;color:var(--sub);margin-top:-4px}
 .card .t{font-size:12px;color:var(--sub);white-space:nowrap}
 /* modal */
 .ov{position:fixed;inset:0;z-index:50;background:rgba(250,250,248,.98);display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)}
@@ -204,8 +204,7 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 @media(max-width:720px){
   .fab{position:fixed;right:16px;bottom:84px;z-index:28;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;width:50px;height:50px;border-radius:50%;border:0;background:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s}
   .fab.show{opacity:1;pointer-events:auto;transform:none}
-  .fab i{display:block;width:18px;height:1.5px;background:#fff}
-  body.mopen .fab{opacity:0;pointer-events:none}
+  .fab i{display:block;width:18px;height:1.5px;background:#fff;transition:transform .25s,opacity .2s}
   .top{display:none}
 }
 /* reveal */
@@ -217,26 +216,76 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 @keyframes cue{0%{background-position:0 -40%}100%{background-position:0 140%}}
 @media(max-width:720px){.cue{display:none}}
 /* first project wide */
-@media(min-width:641px){#grid .card:first-child{grid-column:1/-1}#grid .card:first-child .ph{aspect-ratio:21/9}}
-/* mobile menu */
-.burger{display:none}
-.mnav{display:none}
+/* featured + strip + all */
+.feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,3vw,48px);align-items:end}
+.feat .fv .ba,.feat .fv>img{aspect-ratio:16/10}
+.feat .fv>img{width:100%;object-fit:cover}
+.fx .n{font-size:11.5px;letter-spacing:.16em;color:var(--sub)}
+.fx h3{margin:10px 0 6px;font-size:clamp(20px,2vw,26px);font-weight:500;letter-spacing:-.03em;line-height:1.35}
+.fx p{margin:0 0 10px;color:var(--sub);font-size:14px}
+.fx small{display:block;color:var(--sub);font-size:12.5px;margin-bottom:16px}
+.fx .tl{background:none;border:0;border-bottom:1px solid currentColor;font:inherit;font-size:14px;font-weight:500;cursor:pointer;padding:0 0 2px;color:var(--ink)}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr);gap:16px}}
+.strip{margin-top:clamp(40px,5vw,64px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab}
+.strip::-webkit-scrollbar{display:none}
+.track{display:flex;gap:14px;width:max-content;padding:0 clamp(20px,4vw,48px)}
+.sc{flex:none;width:clamp(170px,19vw,260px);background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.sc .ph{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
+.sc img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.sc:hover img{transform:scale(1.05)}
+.sc .st2{display:block;margin-top:10px;font-size:13.5px;font-weight:500;letter-spacing:-.02em;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc .st2 b{font-weight:500;color:var(--sub);font-size:11px;margin-right:8px;letter-spacing:.06em}
+.pmore{display:flex;justify-content:center;margin-top:clamp(28px,4vw,48px)}
+.allbtn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border:1px solid var(--ink);background:none;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;color:var(--ink);transition:background .2s,color .2s}
+.allbtn:hover{background:var(--ink);color:#fff}
+.allbtn span{color:var(--sub);font-weight:400}.allbtn i{font-style:normal}
+.allov{position:fixed;inset:0;z-index:45;background:#fff;display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .3s,transform .3s,visibility 0s .3s}
+.allov.on{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .3s}
+.allhd{border-bottom:1px solid var(--line);flex:none}
+.allhd .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.allhd b{font-size:12px;letter-spacing:.18em;font-weight:600}
+.allhd b span{color:var(--sub);margin-left:6px}
+.vt{display:flex;margin-left:auto;border:1px solid var(--line)}
+.vt button{border:0;background:none;font:inherit;font-size:13px;padding:7px 14px;cursor:pointer;color:var(--sub)}
+.vt button[aria-pressed=true]{background:var(--ink);color:#fff}
+.allx{position:relative;width:40px;height:40px;border:0;background:none;cursor:pointer}
+.allx i{position:absolute;left:10px;right:10px;top:50%;height:1.5px;background:var(--ink);transform:rotate(45deg)}.allx i+i{transform:rotate(-45deg)}
+.allbd{overflow-y:auto;flex:1;padding:clamp(24px,4vw,48px) 0 80px}
+.allov .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 20px}
+@media(max-width:900px){.allov .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}.allov .card h3{font-size:14px}.allov .card .tx{grid-template-columns:1.8em minmax(0,1fr)}}
+.allov .grid.list{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--ink)}
+.grid.list .card{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.grid.list .card .ph{aspect-ratio:1/1}
+.grid.list .card .tx{padding:0;grid-template-columns:2em minmax(0,1fr)}
+.grid.list .card .m{grid-column:2}
+/* mobile: category row + popover menu */
+.mcats,.pop{display:none}
 @media(max-width:720px){
-  .burger{order:3;display:flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;margin-left:6px;background:none;border:0;cursor:pointer;color:inherit;padding:0 10px}
-  .burger i{display:block;height:1.5px;background:currentColor;transition:transform .3s}
+  .nav .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:0}
+  .nav .logo,.nav .menu{height:44px;display:flex;align-items:center}
   .menu{gap:4px;margin-left:auto}
-  body.mopen .burger i:first-child{transform:translateY(3.75px) rotate(45deg)}
-  body.mopen .burger i:last-child{transform:translateY(-3.75px) rotate(-45deg)}
-  body.mopen .nav{background:#fff;color:var(--ink);border-bottom-color:var(--line)}
-  .mnav{display:flex;flex-direction:column;justify-content:space-between;position:fixed;inset:64px 0 0;z-index:19;background:#fff;padding:28px 24px calc(28px + env(safe-area-inset-bottom));opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s,transform .3s,visibility 0s .3s}
-  body.mopen .mnav{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .3s}
-  body.mopen{overflow:hidden}
-  body.mopen .mbar{transform:translateY(110%)}
-  .mnav nav a{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:26px;font-weight:300;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
-  .mnav nav a span{font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--sub)}
-  .mnav .mi{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}
-  .mnav .mi a{text-decoration:none;color:var(--sub)}
-  .mnav .mi a:first-child{color:var(--ink);font-weight:600;font-size:18px;flex-basis:100%}
+  .mcats{display:flex;flex-basis:100%;gap:18px;overflow-x:auto;scrollbar-width:none;padding:6px 0 10px;font-size:13.5px;font-weight:500;letter-spacing:.02em;max-height:44px;transition:max-height .3s,padding .3s,opacity .3s}
+  .mcats::-webkit-scrollbar{display:none}
+  .mcats a{flex:none;text-decoration:none;opacity:.85}
+  .nav.solid .mcats{max-height:0;padding:0;opacity:0;overflow:hidden}
+  .pop{display:flex;flex-direction:column;position:fixed;right:16px;bottom:146px;z-index:29;width:min(62vw,250px);background:#fff;color:var(--ink);box-shadow:0 14px 40px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(10px) scale(.98);transform-origin:bottom right;transition:opacity .25s,transform .25s,visibility 0s .25s}
+  body.mopen .pop{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+  .pophd{display:flex;align-items:center;justify-content:space-between;padding:10px 10px 6px 16px}
+  .pophd b{font-size:10.5px;letter-spacing:.22em;color:var(--sub);font-weight:600}
+  .popx{position:relative;width:34px;height:34px;border:0;background:none;cursor:pointer}
+  .popx i{position:absolute;left:9px;right:9px;top:50%;height:1.5px;background:var(--ink);transform:rotate(45deg)}
+  .popx i+i{transform:rotate(-45deg)}
+  .pop nav{display:flex;flex-direction:column;padding:0 16px}
+  .pop nav a{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+  .pop nav a:last-child{border-bottom:0}
+  .pop nav a span{font-size:10.5px;font-weight:600;letter-spacing:.14em;color:var(--sub);width:1.7em}
+  .pcall{display:flex;align-items:center;gap:10px;margin-top:6px;padding:12px 16px;background:var(--red);color:#fff;text-decoration:none}
+  .pcall svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+  .pcall span{display:grid;font-size:11px;line-height:1.3;opacity:.9}
+  .pcall b{font-size:16px;font-weight:600;opacity:1}
+  body.mopen .fab i:nth-child(2){opacity:0}
+  body.mopen .fab i:first-child{transform:translateY(5.5px) rotate(45deg)}
+  body.mopen .fab i:last-child{transform:translateY(-5.5px) rotate(-45deg)}
 }
 /* stats */
 .stats{padding:clamp(56px,7vw,96px) 0;background:var(--soft)}
@@ -314,27 +363,37 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 .faq details p{margin:0;padding:0 44px 24px 0;color:#55554f;font-size:15px;max-width:44em}
 /* map */
 .loc{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start}
-.gmap{aspect-ratio:1/1;background:var(--soft);border:1px solid var(--line)}
+.gmap{aspect-ratio:4/3;background:var(--soft);border:1px solid var(--line)}
 .gmap iframe{display:block;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05)}
-@media(max-width:760px){.gmap{aspect-ratio:4/3}}
 .rows{border-top:1px solid var(--ink);margin:0}
-.row{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
-.row dt{color:var(--sub);font-size:13px;letter-spacing:.02em}
+.row{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row dt{line-height:0;color:var(--sub)}
+.row dt svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .row dd{margin:0}
-.row dd b{font-size:18px;font-weight:600;letter-spacing:-.02em}
-@media(max-width:760px){.loc{grid-template-columns:minmax(0,1fr)}}
+.row dd b{font-size:17px;font-weight:600;letter-spacing:-.02em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mapbtn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.mapbtn .btn{justify-content:center;min-height:46px;padding:0 12px;font-size:14px}
+@media(max-width:760px){.loc{grid-template-columns:minmax(0,1fr);gap:18px}.gmap{aspect-ratio:16/10}.row{padding:10px 0;font-size:14.5px}.row dd b{font-size:15.5px}}
 /* contact */
 #contact{background:var(--soft);color:var(--ink)}
 #contact .sh p{color:#55554f}
 #contact .qf{border:1px solid var(--line)}
 .cwrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,72px);align-items:start}
 @media(max-width:860px){.cwrap{grid-template-columns:minmax(0,1fr)}}
-.ways{display:grid;border-top:1px solid var(--ink)}
-.way{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:20px 0;border-bottom:1px solid #d6d6d1;text-decoration:none;transition:padding .2s}
-.way:hover{padding-left:6px}
-.way small{color:var(--sub);font-size:12.5px;letter-spacing:.04em}
-.way b{font-size:clamp(17px,1.6vw,20px);font-weight:500;letter-spacing:-.01em}
-.way .ar{color:var(--sub);font-size:14px}
+.ways{display:grid;gap:10px;align-content:start}
+.ways svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.call{display:flex;align-items:center;gap:14px;padding:14px 16px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s}
+.call:hover{border-color:var(--ink)}
+.call:first-child{background:var(--ink);border-color:var(--ink);color:#fff}
+.call span{display:grid;line-height:1.3}
+.call small{font-size:11.5px;letter-spacing:.04em;opacity:.65}
+.call b{font-size:clamp(17px,1.6vw,20px);font-weight:600;letter-spacing:-.01em}
+.icons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:2px}
+.icons a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s,color .2s}
+.icons a:hover{border-color:var(--red);color:var(--red)}
+.icons small{font-size:11px;color:var(--sub);letter-spacing:.02em}
+@media(max-width:860px){.ways{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.icons{grid-column:1/-1}.call{padding:11px 10px;gap:9px}.call b{font-size:14.5px;white-space:nowrap}.call svg{width:19px;height:19px}}
 .qf{background:#fff;color:var(--ink);padding:clamp(22px,3vw,40px);display:grid;gap:22px}
 .qf .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
 @media(max-width:560px){.qf .two{grid-template-columns:minmax(0,1fr)}}
@@ -385,9 +444,9 @@ footer a:hover{color:#fff}
 <body>
 
 <header class="nav" id="nav"><div class="wrap">
-  <a class="logo" href="#top" aria-label="오퍼디자인랩 Offer Design Lab 처음으로"><img class="lw" src="images/logo-white.png" alt="" width="600" height="233"><img class="lc" src="images/logo.png" alt="" width="600" height="233"></a>
-  <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
+  <a class="logo" id="logo" href="./" aria-label="오퍼디자인랩 Offer Design Lab 메인으로"><img class="lw" src="images/logo-white.png" alt="" width="600" height="233"><img class="lc" src="images/logo.png" alt="" width="600" height="233"></a>
   <nav class="menu"><a href="#about">About</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#location">Location</a><a href="#faq">FAQ</a><a class="cta" href="#contact">무료 진단</a></nav>
+  <nav class="mcats" aria-label="섹션"><a href="#about">About</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#contact">Contact</a><a href="#location">Location</a><a href="#faq">FAQ</a></nav>
 </div></header>
 
 <div class="hero" id="top">
@@ -435,8 +494,15 @@ footer a:hover{color:#fff}
 
 <section id="projects"><div class="wrap">
   <div class="sh"><div><div class="no">02 — SELECTED WORKS</div><h2>PROJECTS</h2></div></div>
-  <div class="grid" id="grid"></div>
-</div></section>
+  <div class="feat" id="feat"></div>
+</div>
+  <div class="strip" id="strip" aria-label="프로젝트 둘러보기 (손가락으로 밀거나 누르면 멈춥니다)"><div class="track" id="track"></div></div>
+<div class="wrap"><div class="pmore"><button class="allbtn" id="allBtn">전체 프로젝트 보기 <span id="allN"></span> <i>→</i></button></div></div>
+</section>
+<div class="allov" id="allov" role="dialog" aria-modal="true" aria-label="전체 프로젝트" aria-hidden="true">
+  <div class="allhd"><div class="wrap"><b>PROJECTS <span id="allN2"></span></b><div class="vt" role="tablist"><button aria-pressed="true" data-v="grid">사진</button><button aria-pressed="false" data-v="list">목록</button></div><button class="allx" id="allX" aria-label="닫기"><i></i><i></i></button></div></div>
+  <div class="allbd"><div class="wrap"><div class="grid" id="grid"></div></div></div>
+</div>
 
 <section id="process"><div class="wrap">
   <div class="sh"><div><div class="no">03 — PROCESS</div><h2 id="ph">처음부터 끝까지<br>한 선으로</h2></div><p id="pp">노후 건물은 열어 봐야 아는 변수가 많습니다. 진단부터 오픈까지 같은 팀이 이어서 맡아, 중간에 끊기는 일이 없도록 합니다.</p></div>
@@ -466,12 +532,14 @@ footer a:hover{color:#fff}
     <button type="submit" id="qbtn">무료 진단 · 상담 신청하기</button>
   </form>
   <div class="ways">
-    <a class="way" data-link="tel"><small>대표 번호</small><b data-fill="phone"></b><span class="ar">→</span></a>
-    <a class="way" data-link="mobile"><small>모바일</small><b data-fill="mobile"></b><span class="ar">→</span></a>
-    <a class="way" data-link="mail"><small>이메일</small><b data-fill="email"></b><span class="ar">→</span></a>
-    <a class="way" data-link="ig" target="_blank" rel="noopener"><small>인스타그램</small><b>@offer_design.lab</b><span class="ar">↗</span></a>
-    <a class="way" data-link="hoffer" target="_blank" rel="noopener"><small>숙박 · HOFFER</small><b>@hope_offer</b><span class="ar">↗</span></a>
-    <a class="way" data-link="blog" target="_blank" rel="noopener"><small>블로그</small><b>네이버 블로그</b><span class="ar">↗</span></a>
+    <a class="call" data-link="tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2L19 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><small>대표 번호</small><b data-fill="phone"></b></span></a>
+    <a class="call" data-link="mobile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg><span><small>모바일</small><b data-fill="mobile"></b></span></a>
+    <div class="icons">
+      <a data-link="mail" aria-label="이메일 landdong@naver.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg><small>이메일</small></a>
+      <a data-link="ig" target="_blank" rel="noopener" aria-label="인스타그램 @offer_design.lab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg><small>Instagram</small></a>
+      <a data-link="hoffer" target="_blank" rel="noopener" aria-label="숙박 HOFFER 인스타그램 @hope_offer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V7"/><path d="M3 15h18v4"/><path d="M21 15v-3a2.5 2.5 0 0 0-2.5-2.5H11V15"/><circle cx="7" cy="11.5" r="2"/></svg><small>HOFFER</small></a>
+      <a data-link="blog" target="_blank" rel="noopener" aria-label="네이버 블로그"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M8.5 16V8l7 8V8"/></svg><small>Blog</small></a>
+    </div>
   </div>
   </div>
 </div></section>
@@ -482,13 +550,13 @@ footer a:hover{color:#fff}
     <div class="gmap"><iframe src="https://maps.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%82%BC%EC%84%B1%EB%A1%9C108%EA%B8%B8%205&hl=ko&z=16&output=embed" title="오퍼디자인랩 위치 지도: 서울 강남구 삼성로108길 5" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     <div>
       <dl class="rows">
-        <div class="row"><dt>주소</dt><dd><b>서울 강남구 삼성로108길 5</b></dd></div>
-        <div class="row"><dt>지하철</dt><dd>9호선 삼성중앙역에서 걸어서 약 3분</dd></div>
-        <div class="row"><dt>주변</dt><dd>코엑스 · 봉은사 · 선정릉</dd></div>
-        <div class="row"><dt>상담 시간</dt><dd data-fill="hours"></dd></div>
+        <div class="row"><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span class="sr">주소</span></dt><dd><b>서울 강남구 삼성로108길 5</b></dd></div>
+        <div class="row"><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="13" rx="2.5"/><path d="M6 10h12"/><circle cx="9" cy="13" r=".8" fill="currentColor" stroke="none"/><circle cx="15" cy="13" r=".8" fill="currentColor" stroke="none"/><path d="m8.5 16-2 4.5M15.5 16l2 4.5"/></svg><span class="sr">지하철</span></dt><dd>9호선 삼성중앙역에서 걸어서 약 3분</dd></div>
+        <div class="row"><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V10M18 20V10M10 20v-5h4v5M3 10l9-6 9 6"/></svg><span class="sr">주변</span></dt><dd>코엑스 · 봉은사 · 선정릉</dd></div>
+        <div class="row"><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span class="sr">상담 시간</span></dt><dd data-fill="hours"></dd></div>
       </dl>
-      <div class="btns" style="margin-top:22px">
-        <a class="btn ink" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%82%BC%EC%84%B1%EB%A1%9C108%EA%B8%B8%205" target="_blank" rel="noopener">네이버 지도로 길찾기</a>
+      <div class="mapbtn">
+        <a class="btn ink" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%82%BC%EC%84%B1%EB%A1%9C108%EA%B8%B8%205" target="_blank" rel="noopener">네이버 지도</a>
         <a class="btn ink" href="https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%82%BC%EC%84%B1%EB%A1%9C108%EA%B8%B8%205" target="_blank" rel="noopener">카카오맵</a>
       </div>
     </div>
@@ -531,12 +599,13 @@ footer a:hover{color:#fff}
 </div></footer>
 
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="프로젝트 자세히"><button class="x" id="x" aria-label="닫기">×</button><div class="md" id="md"></div></div>
-<div class="mnav" id="mnav" aria-hidden="true">
+<div class="pop" id="mnav" role="dialog" aria-label="메뉴" aria-hidden="true">
+  <div class="pophd"><b>MENU</b><button class="popx" id="popx" aria-label="메뉴 닫기"><i></i><i></i></button></div>
   <nav><a href="#about"><span>01</span>About</a><a href="#projects"><span>02</span>Projects</a><a href="#process"><span>03</span>Process</a><a href="#contact"><span>04</span>무료 진단 신청</a><a href="#location"><span>05</span>Location</a><a href="#faq"><span>06</span>FAQ</a></nav>
-  <div class="mi"><a data-link="tel" data-fill="phone"></a><a data-link="ig" target="_blank" rel="noopener">Instagram</a><a data-link="blog" target="_blank" rel="noopener">Blog</a></div>
+  <a class="pcall" data-link="tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2L19 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>전화 연결<b data-fill="phone"></b></span></a>
 </div>
 <nav class="rail" id="rail" aria-label="섹션 바로가기"><a href="#about"><b>01</b><span>About</span></a><a href="#projects"><b>02</b><span>Projects</span></a><a href="#process"><b>03</b><span>Process</span></a><a href="#contact"><b>04</b><span>Contact</span></a><a href="#location"><b>05</b><span>Location</span></a><a href="#faq"><b>06</b><span>FAQ</span></a></nav>
-<button class="fab" id="fab" aria-label="메뉴 열기" aria-controls="mnav"><i></i><i></i><i></i></button>
+<button class="fab" id="fab" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
 <button class="top" id="topBtn" aria-label="맨 위로">↑</button>
 <nav class="mbar off" id="mbar" aria-label="빠른 상담"><a data-link="tel">전화 상담</a><a class="go" href="#contact">무료 건물 진단 →</a></nav>
 
@@ -644,13 +713,20 @@ const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&'
 document.querySelectorAll('[data-fill]').forEach(e=>e.textContent=SITE[e.dataset.fill]);
 const L={ig:SITE.ig,hoffer:SITE.hoffer,blog:SITE.blog,tel:'tel:'+SITE.phone.replace(/[^0-9]/g,''),mobile:'tel:'+SITE.mobile.replace(/[^0-9]/g,''),mail:'mailto:'+SITE.email};
 document.querySelectorAll('[data-link]').forEach(e=>e.href=L[e.dataset.link]);
-/* 휴대폰 메뉴 */
-(function(){const b=$('#burger'),m=$('#mnav');if(!b)return;const set=o=>{document.body.classList.toggle('mopen',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');m.setAttribute('aria-hidden',!o)};
-  b.onclick=()=>set(!document.body.classList.contains('mopen'));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})})();
+/* 로고: 메뉴 닫고 메인(맨 위)으로 */
+$('#logo').addEventListener('click',e=>{e.preventDefault();document.body.classList.remove('mopen');const ov=$('#ov');if(ov&&ov.classList.contains('on')){ov.classList.remove('on');document.body.style.overflow=''}
+  history.replaceState(null,'',location.pathname);scrollTo({top:0,behavior:'smooth'})});
+/* 휴대폰 메뉴 (오른쪽 아래 작은 창) */
+(function(){const f=$('#fab'),m=$('#mnav'),x=$('#popx');if(!f||!m)return;
+  const set=o=>{document.body.classList.toggle('mopen',o);f.setAttribute('aria-expanded',o);f.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');m.setAttribute('aria-hidden',!o)};
+  f.onclick=e=>{e.stopPropagation();set(!document.body.classList.contains('mopen'))};x.onclick=()=>set(false);
+  m.addEventListener('click',e=>{if(e.target.closest('nav a'))set(false)});
+  document.addEventListener('click',e=>{if(document.body.classList.contains('mopen')&&!m.contains(e.target)&&e.target!==f)set(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+  addEventListener('scroll',()=>{if(scrollY<innerHeight*.6)set(false)},{passive:true})})();
 /* 오른쪽 따라오는 메뉴 */
-(function(){const r=$('#rail'),f=$('#fab'),b=$('#burger');if(!r)return;const links=[...r.querySelectorAll('a')];
+(function(){const r=$('#rail'),f=$('#fab');if(!r)return;const links=[...r.querySelectorAll('a')];
   const show=()=>{const on=scrollY>innerHeight*.6;r.classList.toggle('show',on);f.classList.toggle('show',on)};addEventListener('scroll',show,{passive:true});show();
-  f.onclick=()=>b&&b.click();
   if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
     links.forEach(a=>{const sec=$(a.getAttribute('href'));if(sec)io.observe(sec)})}})();
 /* 섹션 번호 크게 */
@@ -769,11 +845,41 @@ $('#qf').addEventListener('submit',e=>{e.preventDefault();
   if(ty==='기타'){fl.push([G.type,'__other_option__'],[G.type+'.other_option_response',v('etc')])}else fl.push([G.type,ty]);
   sendG(fl,done);
 });
+const PJ=PROJECTS.slice(0,10),two=n=>String(n).padStart(2,'0'),meta=p=>[p.place||p.scope,p.year].filter(Boolean).join(' · ');
 function render(){
-  $('#grid').innerHTML=PROJECTS.slice(0,10).map((p,i)=>(true)?`<button class="card" data-i="${i}"><div class="ph"><img src="images/${p.imgs[0]}.webp" alt="${esc(p.title)}" loading="lazy"></div><div class="tx"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${esc(p.title)}</h3><span class="t"></span><div class="m">${esc([p.place||p.scope,p.before?'Before / After':''].filter(Boolean).join(' · '))}</div></div></button>`:'').join('');
+  /* 대표 프로젝트 (첫 번째) */
+  const f=PJ[0];
+  $('#feat').innerHTML=f?`<div class="fv">${f.before&&f.imgs[1]?`<div class="ba" id="fba" style="--x:50%"><img src="images/${f.imgs[0]}.webp" alt="${esc(f.title)} 공사 후" loading="lazy"><img class="bf" src="images/${f.imgs[1]}.webp" alt="${esc(f.title)} 공사 전" loading="lazy"><span class="bl">BEFORE</span><span class="al">AFTER</span><span class="hd" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="공사 전·후 비교 위치"></div>`:`<img src="images/${f.imgs[0]}.webp" alt="${esc(f.title)}" loading="lazy">`}</div>
+    <div class="fx"><span class="n">01 — FEATURED</span><h3>${esc(f.title)}</h3><p>${esc(meta(f))}</p>${f.before?'<small>가운데 선을 좌우로 밀어 공사 전·후를 비교해 보세요</small>':''}<button class="tl" data-i="0">자세히 보기 →</button></div>`:'';
+  const fr=$('#fba input');if(fr)fr.oninput=()=>$('#fba').style.setProperty('--x',fr.value+'%');
+  /* 흐르는 띠: 나머지 프로젝트를 두 번 이어 붙여 끊김 없이 */
+  const rest=PJ.map((p,i)=>[p,i]).slice(1);
+  const card=([p,i],dup)=>`<button class="sc" data-i="${i}"${dup?' aria-hidden="true" tabindex="-1"':''}><span class="ph"><img src="images/${p.imgs[0]}.webp" alt="${dup?'':esc(p.title)}" loading="lazy"></span><span class="st2"><b>${two(i+1)}</b>${esc(p.title)}</span></button>`;
+  $('#track').innerHTML=rest.map(x=>card(x)).join('')+rest.map(x=>card(x,1)).join('');
+  /* 전체 보기 */
+  $('#allN').textContent='('+PJ.length+')';$('#allN2').textContent=two(PJ.length);
+  $('#grid').innerHTML=PJ.map((p,i)=>`<button class="card" data-i="${i}"><div class="ph"><img src="images/${p.imgs[0]}.webp" alt="${esc(p.title)}" loading="lazy"></div><div class="tx"><span class="n">${two(i+1)}</span><h3>${esc(p.title)}</h3><div class="m">${esc([meta(p),p.before?'Before / After':''].filter(Boolean).join(' · '))}</div></div></button>`).join('');
 }
 render();
 if(window.__rv)window.__rv();
+/* 흐르는 띠 움직임: 천천히 왼쪽으로, 손대면 멈춤 */
+(function(){const st=$('#strip');if(!st)return;let paused=false,t=0,raf,last=0,acc=0;
+  const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const half=()=>st.scrollWidth/2;
+  const tick=ts=>{const dt=last?Math.min(ts-last,50):16;last=ts;if(!paused&&!reduce&&vis){acc+=dt*0.035;const w=Math.floor(acc);if(w){st.scrollLeft+=w;acc-=w}}if(st.scrollLeft>=half())st.scrollLeft-=half();raf=requestAnimationFrame(tick)};
+  let vis=true;if('IntersectionObserver'in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting},{threshold:0}).observe(st);
+  const stop=()=>{paused=true;clearTimeout(t)},go=d=>{clearTimeout(t);t=setTimeout(()=>{paused=false},d)};
+  st.addEventListener('mouseenter',stop);st.addEventListener('mouseleave',()=>go(300));
+  st.addEventListener('touchstart',stop,{passive:true});st.addEventListener('touchend',()=>go(2500),{passive:true});
+  st.addEventListener('focusin',stop);st.addEventListener('focusout',()=>go(1000));
+  st.addEventListener('scroll',()=>{if(st.scrollLeft<=0)st.scrollLeft+=half()},{passive:true});
+  requestAnimationFrame(tick)})();
+/* 전체 프로젝트 창 */
+(function(){const ov=$('#allov');
+  const set=o=>{ov.classList.toggle('on',o);ov.setAttribute('aria-hidden',!o);document.body.style.overflow=o?'hidden':''};
+  $('#allBtn').onclick=()=>set(true);$('#allX').onclick=()=>set(false);
+  ov.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{ov.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#grid').classList.toggle('list',b.dataset.v==='list')});
+  window.__allClose=()=>set(false);window.__allOpen=()=>ov.classList.contains('on')})();
 function open(i){const p=PROJECTS[i];let k=p.before?-1:0,pos=50;
   const thumbs=()=>{const t=p.imgs.map((m,j)=>`<button data-k="${j}" aria-current="${j===k}" aria-label="${p.before&&j===1?'공사 전 사진':'사진 '+(j+1)}"><img src="images/${m}.webp" alt=""></button>`);
     if(p.before)t.unshift(`<button data-k="-1" class="cmp" aria-current="${k===-1}" aria-label="공사 전·후 비교">전 · 후</button>`);
@@ -782,13 +888,13 @@ function open(i){const p=PROJECTS[i];let k=p.before?-1:0,pos=50;
     ?`<div class="ba" style="--x:${pos}%"><img src="images/${p.imgs[0]}.webp" alt="${esc(p.title)} 공사 후"><img class="bf" src="images/${p.imgs[1]}.webp" alt="${esc(p.title)} 공사 전"><span class="bl">BEFORE</span><span class="al">AFTER</span><span class="hd" aria-hidden="true"></span><input type="range" min="0" max="100" value="${pos}" aria-label="공사 전·후 비교 위치"></div>`
     :`<img src="images/${p.imgs[k]}.webp" alt="${esc(p.title)}">`;
   const draw=()=>{$('#md').innerHTML=`<div class="gal">${view()}${thumbs()}</div><div class="info"><div class="t">${String(i+1).padStart(2,'0')} — ${esc(p.type)}</div><h3>${esc(p.title)}</h3><dl>${[['위치',p.place],['공사',p.scope],['연도',p.year]].filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}${p.before?'<dt>사진</dt><dd>가운데 선을 좌우로 밀면 공사 전·후를 비교할 수 있습니다</dd>':''}</dl><p>${esc(p.text)}</p><a class="btn red" href="#contact" id="mcta">비슷한 공사 상담하기</a></div>`;
-    $('#md').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;draw()});$('#mcta').onclick=close;
+    $('#md').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;draw()});$('#mcta').onclick=()=>{close();window.__allClose&&window.__allClose()};
     const r=$('#md .ba input');if(r)r.oninput=()=>{pos=+r.value;$('#md .ba').style.setProperty('--x',pos+'%')}};
   draw();$('#ov').classList.add('on');document.body.style.overflow='hidden'}
-function close(){$('#ov').classList.remove('on');document.body.style.overflow=''}
-$('#grid').addEventListener('click',e=>{const c=e.target.closest('[data-i]');if(c)open(+c.dataset.i)});
+function close(){$('#ov').classList.remove('on');document.body.style.overflow=(window.__allOpen&&window.__allOpen())?'hidden':''}
+['#grid','#track','#feat'].forEach(q=>$(q).addEventListener('click',e=>{const c=e.target.closest('[data-i]');if(c)open(+c.dataset.i)}));
 $('#x').onclick=close;$('#ov').addEventListener('click',e=>{if(e.target.id==='ov')close()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if($('#ov').classList.contains('on'))close();else if(window.__allClose)window.__allClose()});
 const nav=$('#nav'),tb=$('#topBtn');
 const onS=()=>{nav.classList.toggle('solid',scrollY>window.innerHeight*0.7);tb.classList.toggle('show',scrollY>500)};
 addEventListener('scroll',onS,{passive:true});onS();
