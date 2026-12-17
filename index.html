@@ -14,6 +14,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <meta name="theme-color" content="#037cc4">
 <link rel="canonical" href="https://odl.co.kr/">
+<link rel="alternate" hreflang="ko" href="https://odl.co.kr/"><link rel="alternate" hreflang="en" href="https://odl.co.kr/en.html">
 <!-- 네이버 서치어드바이저 인증 태그를 받으면 바로 아래 줄에 붙여 넣기 -->
 <!-- <meta name="naver-site-verification" content="여기에 코드"> -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"오퍼디자인랩 Offer Design Lab","alternateName":"ODL","url":"https://odl.co.kr/","image":"https://odl.co.kr/images/hero.jpg","telephone":"+82-2-553-8333","email":"landdong@naver.com","address":{"@type":"PostalAddress","streetAddress":"삼성로108길 5, 1층","addressLocality":"강남구","addressRegion":"서울특별시","addressCountry":"KR"},"sameAs":["https://www.instagram.com/offer_design.lab/","https://www.instagram.com/hope_offer/","https://blog.naver.com/landdong"]}</script>
@@ -44,6 +45,8 @@ img{display:block;max-width:100%}
 .menu .cta{opacity:1;border-bottom:1px solid currentColor;padding-bottom:2px}
 .nav.solid{background:rgba(255,255,255,.96);border-bottom-color:var(--line);color:var(--ink);backdrop-filter:blur(8px)}
 @media(max-width:720px){.menu a:not(.cta){display:none}.logo small{display:none}}
+.menu a.lang{font-size:11.5px;font-weight:600;letter-spacing:.12em;border:1px solid currentColor;padding:2px 7px;line-height:1.3}
+@media(max-width:720px){.menu a.lang{display:inline-block}}
 /* hero */
 .hero{position:relative;height:100svh;min-height:600px;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:#222}
 .slides{position:absolute;inset:0}
@@ -78,6 +81,23 @@ img{display:block;max-width:100%}
 .btn.red{background:var(--red);color:#fff}
 .btn.red:hover{background:#02659f}
 .tl{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;line-height:1.4;padding:0 0 2px;align-self:center;min-height:0}
+.btn.wline{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.75);color:#fff;backdrop-filter:blur(2px)}
+.btn.wline:hover{background:#fff;color:#111}
+p,blockquote,dd,li{text-wrap:pretty}h2,h3{text-wrap:balance}.nw{white-space:nowrap}
+.sign .script{display:inline-block;padding:.1em .35em .2em .15em;margin:-.1em -.35em -.2em -.15em}
+.js .sign .script{-webkit-mask-image:linear-gradient(90deg,#000 44%,transparent 56%);mask-image:linear-gradient(90deg,#000 44%,transparent 56%);-webkit-mask-size:240% 100%;mask-size:240% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:100% 0;mask-position:100% 0}
+.js .sign.go .script{animation:write 2.8s cubic-bezier(.5,.15,.35,1) forwards}
+@keyframes write{to{-webkit-mask-position:0 0;mask-position:0 0}}
+.asm{position:relative}.asm.wait{color:transparent}.asm.show{transition:color .6s}.asm canvas{position:absolute;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.js .sign .script{-webkit-mask-image:none;mask-image:none}}
+br.mo{display:none}
+@media(max-width:720px){
+ br.mo{display:inline}
+ .hero h1{font-size:clamp(28px,8.4vw,38px);line-height:1.22;margin:12px 0 26px}
+ .hero .btns.hb{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+ .hero .btns.hb .btn{justify-content:center;padding:0 12px;min-height:52px;font-size:15px}
+ .hero .btns.hb .more{grid-column:1/-1;justify-self:start;margin-top:8px;font-size:13px;opacity:.85}
+}
 .btn.ink{background:none;border:1px solid var(--ink);color:var(--ink)}
 .btn.ink:hover{background:var(--ink);color:#fff}
 /* sections */
@@ -245,6 +265,8 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 .track{display:flex;gap:14px;width:max-content;padding:0 clamp(20px,4vw,48px)}
 .sc{flex:none;width:clamp(170px,19vw,260px);background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
 .sc .ph{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
+.strip.few{cursor:auto}
+@media(min-width:761px){.strip.few .track{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:20px;width:auto;max-width:1240px;margin:0 auto}.strip.few .sc{width:auto}}
 .sc img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .sc:hover img{transform:scale(1.05)}
 .sc .st2{display:block;margin-top:10px;font-size:13.5px;font-weight:500;letter-spacing:-.02em;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -334,6 +356,42 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 .pc button.run em{animation:fill var(--r,3s) linear forwards}
 .pq:hover{background:#02659f}
 @media(max-width:860px){.pc{display:flex;overflow-x:auto;scrollbar-width:none}.pc::-webkit-scrollbar{display:none}.pc button{flex:none;width:72%;padding:16px 18px}}
+.rs{position:relative;display:grid;grid-template-columns:repeat(var(--n,9),minmax(0,1fr));margin:0 0 clamp(28px,3.5vw,44px)}
+.rs .rl{position:absolute;left:calc(50% / var(--n,9));right:calc(50% / var(--n,9));top:6px;height:1px;background:#3a3a3a}
+.rs .rl b{position:absolute;left:0;top:-.5px;height:2px;width:0;background:var(--red)}
+.rs button{position:relative;font:inherit;background:none;border:0;color:#8d8d89;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 4px;text-align:center}
+.rs .dot{width:13px;height:13px;border-radius:50%;background:var(--ink);border:1px solid #6a6a66;transition:.3s;position:relative;z-index:1}
+.rs b{font-size:11.5px;font-weight:600;letter-spacing:.14em;color:#77776f}.rs button.past b{color:#c9c9c4}
+.rs span{font-size:15px;line-height:1.4;color:#77776f;transition:color .3s;word-break:keep-all}
+.rs button.past span{color:#c9c9c4}
+.rs button.past .dot{background:var(--red);border-color:var(--red)}
+.rs button[aria-selected=true] .dot{background:#fff;border-color:#fff;box-shadow:0 0 0 5px rgba(3,124,196,.45)}
+.rs button[aria-selected=true] b,.rs button[aria-selected=true] span{color:#fff}
+.rs button:hover span{color:#fff}
+.rp{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(20px,3vw,48px);align-items:center;border-top:1px solid #3a3a3a;padding-top:clamp(24px,3vw,36px)}
+.rpn{font-size:clamp(56px,6vw,84px);font-weight:200;line-height:.9;letter-spacing:-.04em;color:#fff;min-width:1.4em}
+.rpn small{display:block;font-size:11px;font-weight:600;letter-spacing:.18em;color:#8d8d89;margin-top:10px}
+.rpt h3{font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.02em;margin:0 0 10px;color:#fff}
+.rpt p{margin:0;font-size:clamp(16px,1.3vw,17.5px);line-height:1.75;color:#e2e2de;max-width:34em;min-height:3.5em}
+.rpt,.rpn{transition:opacity .3s ease,transform .3s ease}.rp.fade .rpt,.rp.fade .rpn{opacity:0;transform:translateY(6px)}
+.rpb{display:flex;gap:10px}
+.rpb .ar{width:48px;height:48px;border-radius:50%;border:1px solid #555;background:none;color:#fff;font-size:18px;cursor:pointer}
+.rpb .ar:hover{border-color:#fff}
+.rmcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(32px,4vw,48px)}
+@media(max-width:760px){
+ .rs span{display:none}
+ .rs .dot{width:12px;height:12px}
+ .rs b{font-size:10.5px;letter-spacing:.04em}
+ .rp{grid-template-columns:auto minmax(0,1fr);row-gap:18px;align-items:start}
+ .rp{grid-template-columns:minmax(0,1fr);row-gap:14px}
+ .rpn{font-size:0;line-height:1.2;min-width:0}
+ .rpn small{display:block;margin:0;font-size:11.5px;color:var(--red);letter-spacing:.18em}
+ .rpt h3{font-size:24px;margin-bottom:8px}
+ .rpt p{font-size:16px;min-height:5.3em}
+ .rpt{min-height:7.2em}
+ .rpb{grid-column:1/-1}
+ .rmcta{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rmcta .btn{justify-content:center;padding:0 10px}
+}
 #process{background:var(--ink);color:#fff}
 #faq{background:var(--soft)}
 #process .sh .no{color:#8d8d89}
@@ -460,7 +518,7 @@ footer a:hover{color:#fff}
 
 <header class="nav" id="nav"><div class="wrap">
   <a class="logo" id="logo" href="./" aria-label="오퍼디자인랩 Offer Design Lab 메인으로"><img class="lw" src="images/logo-white.png" alt="" width="600" height="233"><img class="lc" src="images/logo.png" alt="" width="600" height="233"></a>
-  <nav class="menu"><a href="#about">About</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#location">Location</a><a href="#faq">FAQ</a><a class="cta" href="#contact">무료 진단</a></nav>
+  <nav class="menu"><a href="#about">About</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#location">Location</a><a href="#faq">FAQ</a><a class="lang" href="en.html" hreflang="en" lang="en">EN</a><a class="cta" href="#contact">무료 상담</a></nav>
   <nav class="mcats" aria-label="섹션"><a href="#about">About</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#contact">Contact</a><a href="#location">Location</a><a href="#faq">FAQ</a></nav>
 </div></header>
 
@@ -469,8 +527,8 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <div>
     <div class="k">OFFER DESIGN LAB</div>
-    <h1 id="heroT" aria-label="오래된 공간을 항상 새로운 공간으로 바꾸는 디자인.">오래된 공간을 항상<br><em>새로운 공간</em>으로 바꾸는 디자인.</h1>
-    <div class="btns"><a class="btn red" href="#contact">무료 건물 진단 신청</a><a class="tl" data-link="tel">전화&nbsp;<span data-fill="phone"></span></a><a class="tl" href="#projects">프로젝트 보기</a></div>
+    <h1 id="heroT" aria-label="오래된 공간을 항상 새로운 공간으로 바꾸는 디자인.">오래된 공간을 항상<br><em>새로운 공간</em>으로<br class="mo"> 바꾸는 디자인.</h1>
+    <div class="btns hb"><a class="btn red" href="#contact">무료 상담 신청</a><a class="btn wline" data-link="tel"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>전화 연결</a><a class="tl more" href="#projects">프로젝트 보기</a></div>
     </div>
     <a class="cue" href="#about" aria-label="아래로 스크롤"><span>Scroll</span><i></i></a>
     <div class="cap"><div id="capT">ROUND N FLAT<br>SEONGSU, SEOUL</div><div class="dots" id="dots"></div></div>
@@ -478,20 +536,20 @@ footer a:hover{color:#fff}
 </div>
 
 <section id="about"><div class="wrap">
-  <div class="sh"><div><div class="no">01 — ABOUT</div><h2>오래된 공간을<br>다시 새롭게</h2></div><p>오래된 건물이 가진 구조와 시간을 살리고, 지금 필요한 쓰임을 더합니다.</p></div>
+  <div class="sh"><div><div class="no">01 — ABOUT</div><h2>오래된 공간을<br>다시 새롭게</h2></div><p>오래된 건물이 가진 구조와 시간을 살리고,<br class="mo"> 지금 필요한 쓰임을 더합니다.</p></div>
   <div class="greet">
     <div class="body">
-      <p>안녕하세요, ODL입니다.<br>새로운 공간을 만들기 시작한 지 벌써 9년의 시간이 흘렀습니다.</p>
-      <p>우리는 오랜 시간 동안 새로운 공간을 만들면서 수많은 실패를 딛고 이 자리에 왔습니다.</p>
+      <p>안녕하세요, ODL입니다.<br>새로운 공간을 만들기 시작한 지<br class="mo"> 벌써 9년의 시간이 흘렀습니다.</p>
+      <p>우리는 오랜 시간 동안 새로운 공간을 만들면서<br class="mo"> 수많은 실패를 딛고 이 자리에 왔습니다.</p>
       <p>그동안 겪은 실패를 거름 삼아<br>계속해서 더욱 새로운 공간을 만들기 위해<br>최선을 다하겠습니다.</p>
       <div class="sign"><span class="script">Offer Design Lab _ODL</span></div>
     </div>
   </div>
   <div class="services">
-    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 28V9l10-5 10 5v19"/><path d="M3 28h26"/><path d="M11 13h3v3h-3zM18 13h3v3h-3zM11 20h3v3h-3z"/><path d="M18 28v-8h3v8"/><path d="M24 3v6"/><path d="M22 5h4"/></svg><h3>노후 건물 리모델링</h3><p>대수선 · 구조 보강 · 용도변경 · 증축</p></div>
-    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25V8"/><path d="M3 19h26v6"/><path d="M29 19v-4a3 3 0 0 0-3-3H14v7"/><circle cx="8.5" cy="14.5" r="2.5"/></svg><h3>호스텔 · 숙박업</h3><p>매물 검토, 인허가, 수익률 분석, 객실 설계, 집기 셋팅 등 오픈까지</p></div>
-    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13 6 5h20l2 8"/><path d="M4 13c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3"/><path d="M6 16v12h20V16"/><path d="M13 28v-7h6v7"/></svg><h3>상업 공간</h3><p>매장 · 쇼룸 · 카페, 설계부터 가구·간판까지</p></div>
-    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="16" rx="1"/><path d="M12 10V7a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3"/><path d="M4 17h24"/><path d="M14 17v3h4v-3"/></svg><h3>오피스</h3><p>이전 · 리뉴얼 · 신규 오피스 설계와 시공</p></div>
+    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 28V9l10-5 10 5v19"/><path d="M3 28h26"/><path d="M11 13h3v3h-3zM18 13h3v3h-3zM11 20h3v3h-3z"/><path d="M18 28v-8h3v8"/><path d="M24 3v6"/><path d="M22 5h4"/></svg><h3>노후 건물 리모델링</h3><p><span class="nw">대수선 ·</span> <span class="nw">구조 보강 ·</span> <span class="nw">용도변경 ·</span> <span class="nw">증축</span></p></div>
+    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25V8"/><path d="M3 19h26v6"/><path d="M29 19v-4a3 3 0 0 0-3-3H14v7"/><circle cx="8.5" cy="14.5" r="2.5"/></svg><h3>호스텔 · 숙박업</h3><p><span class="nw">매물 검토,</span> <span class="nw">인허가,</span> <span class="nw">수익률 분석,</span> <span class="nw">객실 설계,</span> <span class="nw">집기 셋팅 등</span> <span class="nw">오픈까지</span></p></div>
+    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13 6 5h20l2 8"/><path d="M4 13c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3"/><path d="M6 16v12h20V16"/><path d="M13 28v-7h6v7"/></svg><h3>상업 공간</h3><p><span class="nw">매장 ·</span> <span class="nw">쇼룸 ·</span> 카페, 설계부터 가구·간판까지</p></div>
+    <div class="sv"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="10" width="24" height="16" rx="1"/><path d="M12 10V7a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3"/><path d="M4 17h24"/><path d="M14 17v3h4v-3"/></svg><h3>오피스</h3><p><span class="nw">이전 ·</span> <span class="nw">리뉴얼 ·</span> 신규 오피스 설계와 시공</p></div>
   </div>
 </div></section>
 
@@ -499,7 +557,7 @@ footer a:hover{color:#fff}
 
 <section id="team" class="teamsec"><div class="wrap">
   <div class="team">
-    <div class="tl2"><div class="no">TEAM</div><p>설계와 시공, 운영까지 직접 챙기는 두 사람이 처음 상담부터 오픈까지 함께합니다.</p></div>
+    <div class="tl2"><div class="no">TEAM</div><p>설계와 시공, 운영까지 직접 챙기는 두 사람이<br class="mo"> 처음 상담부터 오픈까지 함께합니다.</p></div>
     <div class="tg" id="teamg"></div>
   </div>
 </div></section>
@@ -517,16 +575,16 @@ footer a:hover{color:#fff}
 </div>
 
 <section id="process"><div class="wrap">
-  <div class="sh"><div><div class="no">03 — PROCESS</div><h2 id="ph">처음부터 끝까지<br>한 선으로</h2></div><p id="pp">노후 건물은 열어 봐야 아는 변수가 많습니다. 진단부터 오픈까지 같은 팀이 이어서 맡아, 중간에 끊기는 일이 없도록 합니다.</p></div>
-  <div class="pc" id="pc" role="tablist" aria-label="분야"></div>
-  <div class="ps" id="ps">
-    <div class="pv" id="pv"></div>
-    <div class="pt" id="pt" role="tablist" aria-label="진행 단계"></div>
+  <div class="sh"><div><div class="no">03 — PROCESS</div><h2>상담부터 유지·보수까지,<br>9단계 로드맵</h2></div><p>처음 상담부터 오픈 뒤 관리까지<br class="mo"> 같은 팀이 한 선으로 이어서 맡습니다.</p></div>
+  <div class="rmx" id="rmx">
+    <div class="rs" role="tablist" aria-label="진행 순서"><i class="rl"><b></b></i></div>
+    <div class="rp" aria-live="polite"><div class="rpn"></div><div class="rpt"><h3></h3><p></p></div><div class="rpb"><button class="ar" data-d="-1" aria-label="이전 단계">←</button><button class="ar" data-d="1" aria-label="다음 단계">→</button></div></div>
   </div>
+  <div class="rmcta"><a class="btn red" href="#contact">1단계 상담 신청하기</a><a class="btn wline" data-link="tel">전화 연결</a></div>
 </div></section>
 
 <section id="contact"><div class="wrap">
-  <div class="sh"><div><div class="no">04 — CONTACT</div><h2>내 공간,<br>무료로 진단받기</h2></div><p>어떤 공간인지부터 들려주세요. 신청서를 남겨 주시면 24시간 안에 먼저 연락드리고, 현장 진단 일정을 잡아 드립니다. 급하시면 전화로 바로 연락 주세요. 1차 유선 상담과 자료 검토는 무료입니다. 현장 방문 실측은 건물 정보를 확인한 뒤 일정을 조율해 진행합니다.</p></div>
+  <div class="sh"><div><div class="no">04 — CONTACT</div><h2>내 공간,<br>무료로 진단받기</h2></div><p>어떤 공간인지부터 들려주세요.<br class="mo"> 신청서를 남겨 주시면 24시간 안에 먼저 연락드리고, 현장 진단 일정을 잡아 드립니다.<br class="mo"> 급하시면 전화로 바로 연락 주세요.<br class="mo"> 1차 유선 상담과 자료 검토는 무료입니다.<br class="mo"> 현장 방문 실측은 건물 정보를 확인한 뒤<br class="mo"> 일정을 조율해 진행합니다.</p></div>
   <div class="cwrap">
   <form class="qf" id="qf" novalidate>
     <div class="two">
@@ -541,7 +599,7 @@ footer a:hover{color:#fff}
     <label class="f"><span>문의 내용</span><textarea name="msg" maxlength="2000" placeholder="건물 위치, 면적, 예산 등 편하게 적어 주세요."></textarea></label>
     <label class="agree"><input type="checkbox" name="agree" required><span>개인정보 수집·이용에 동의합니다. (필수)<small>이름과 연락처는 상담 연락에만 쓰고, 상담이 끝나면 1년 안에 지웁니다. <a href="privacy.html" target="_blank" rel="noopener">자세히 보기</a></small></span></label>
     <div class="err" id="qerr" role="alert"></div>
-    <button type="submit" id="qbtn">무료 진단 · 상담 신청하기</button>
+    <button type="submit" id="qbtn">무료 상담 신청하기</button>
   </form>
   <div class="ways">
     <a class="call" data-link="tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2L19 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><small>대표 번호</small><b data-fill="phone"></b></span></a>
@@ -557,7 +615,7 @@ footer a:hover{color:#fff}
 </div></section>
 
 <section id="location"><div class="wrap">
-  <div class="sh"><div><div class="no">05 — LOCATION</div><h2>삼성중앙역에서<br>걸어서 3분</h2></div><p>삼성중앙역과 코엑스 사이에 있습니다. 방문 전에 연락 주시면 자료를 준비해 두겠습니다.</p></div>
+  <div class="sh"><div><div class="no">05 — LOCATION</div><h2>삼성중앙역에서<br>걸어서 3분</h2></div><p>삼성중앙역과 코엑스 사이에 있습니다.<br class="mo"> 방문 전에 연락 주시면 자료를 준비해 두겠습니다.</p></div>
   <div class="loc">
     <div class="gmap"><iframe src="https://maps.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%82%BC%EC%84%B1%EB%A1%9C108%EA%B8%B8%205&hl=ko&z=16&output=embed" title="오퍼디자인랩 위치 지도: 서울 강남구 삼성로108길 5" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     <div>
@@ -576,7 +634,7 @@ footer a:hover{color:#fff}
 </div></section>
 
 <section id="faq"><div class="wrap">
-  <div class="sh"><div><div class="no">06 — FAQ</div><h2>자주 묻는 질문</h2></div><p>더 궁금한 점은 상담 신청서나 전화로 편하게 물어봐 주세요.</p></div>
+  <div class="sh"><div><div class="no">06 — FAQ</div><h2>자주 묻는 질문</h2></div><p>더 궁금한 점은 상담 신청서나 전화로<br class="mo"> 편하게 물어봐 주세요.</p></div>
   <div class="faq" id="faqList"></div>
 </div></section>
 
@@ -585,7 +643,7 @@ footer a:hover{color:#fff}
   <div>
     <div class="no">FREE GUIDE · 준비 중</div>
     <h2>노후 건물 리모델링,<br>비용과 기간 가이드</h2>
-    <p>노후 건물 리모델링에 드는 비용과 기간을 정리한 가이드를 <b class="soon">준비하고 있습니다</b>. 이름과 연락처를 남기시면 가이드가 완성되는 대로 가장 먼저 보내 드립니다.</p>
+    <p>노후 건물 리모델링에 드는 비용과 기간을 정리한<br class="mo"> 가이드를 <b class="soon">준비하고 있습니다</b>.<br class="mo"> 이름과 연락처를 남기시면<br class="mo"> 가이드가 완성되는 대로 가장 먼저 보내 드립니다.</p>
     <form class="gf" id="gf" novalidate>
       <input type="text" name="name" placeholder="이름" autocomplete="name" maxlength="40" aria-label="이름">
       <input type="tel" name="phone" placeholder="연락처 010-0000-0000" autocomplete="tel" inputmode="tel" maxlength="20" aria-label="연락처">
@@ -613,13 +671,13 @@ footer a:hover{color:#fff}
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="프로젝트 자세히"><button class="x" id="x" aria-label="닫기">×</button><div class="md" id="md"></div></div>
 <div class="pop" id="mnav" role="dialog" aria-label="메뉴" aria-hidden="true">
   <div class="pophd"><b>MENU</b><button class="popx" id="popx" aria-label="메뉴 닫기"><i></i><i></i></button></div>
-  <nav><a href="#about"><span>01</span>About</a><a href="#projects"><span>02</span>Projects</a><a href="#process"><span>03</span>Process</a><a href="#contact"><span>04</span>무료 진단 신청</a><a href="#location"><span>05</span>Location</a><a href="#faq"><span>06</span>FAQ</a></nav>
+  <nav><a href="#about"><span>01</span>About</a><a href="#projects"><span>02</span>Projects</a><a href="#process"><span>03</span>Process</a><a href="#contact"><span>04</span>무료 상담 신청</a><a href="#location"><span>05</span>Location</a><a href="#faq"><span>06</span>FAQ</a></nav>
   <a class="pcall" data-link="tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2L19 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>전화 연결<b data-fill="phone"></b></span></a>
 </div>
 <nav class="rail" id="rail" aria-label="섹션 바로가기"><a href="#about"><b>01</b><span>About</span></a><a href="#projects"><b>02</b><span>Projects</span></a><a href="#process"><b>03</b><span>Process</span></a><a href="#contact"><b>04</b><span>Contact</span></a><a href="#location"><b>05</b><span>Location</span></a><a href="#faq"><b>06</b><span>FAQ</span></a></nav>
 <button class="fab" id="fab" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
 <button class="top" id="topBtn" aria-label="맨 위로">↑</button>
-<nav class="mbar off" id="mbar" aria-label="빠른 상담"><a data-link="tel">전화 상담</a><a class="go" href="#contact">무료 건물 진단 →</a></nav>
+<nav class="mbar off" id="mbar" aria-label="빠른 상담"><a data-link="tel">전화 연결</a><a class="go" href="#contact">무료 상담 신청 →</a></nav>
 
 <script>
 /* ============ 여기만 고치면 됩니다 ============ */
@@ -647,39 +705,18 @@ const SITE = {
     ['35', '노후 건물 리모델링 평균 연식', '년'],
     ['100', '참여한 숙박업 객실', '+'],
   ],
-  /* 진행 과정: 분야별 [제목, 설명, 기간(비우면 안 보임), 사진]. form은 상담 신청서의 공간 유형 */
-  processRotate: 3000,   // 분야가 자동으로 바뀌는 간격(ms). 1000 = 1초
-  process: [
-    {name:'건물 리모델링', form:'건물', lead:'노후 건물의 구조를 살려 다시 쓰는 과정',
-      title:'부수지 않고,<br>다시 쓰는 7단계', sub:'노후 건물은 열어 봐야 아는 변수가 많습니다. 진단부터 준공까지 같은 팀이 이어서 맡아, 중간에 끊기는 일이 없도록 합니다.', steps:[
-      ['상담', '건물 위치, 연식, 쓰임, 예산과 시기를 여쭙고 24시간 안에 먼저 연락드립니다.', '', 'p03a'],
-      ['건물 진단', '현장을 방문해 구조, 설비, 누수 상태와 대수선·용도변경 필요 여부를 확인합니다.', '', 'p01b'],
-      ['기획 · 예산', '건물의 새 쓰임과 임대·운영 계획에 맞춰 공사 범위와 예산을 정리합니다.', '', 'p01a'],
-      ['설계 · 3D', '평면과 3D 시안으로 완성 모습을 미리 보고, 마감재와 공정별 견적을 확정합니다.', '', 'p09a'],
-      ['인허가', '대수선·용도변경 등 필요한 인허가를 협력 건축사와 함께 진행합니다.', '', 'p02b'],
-      ['구조 보강 · 시공', '구조 보강부터 외관, 내부 마감까지 공정별 일정표에 맞춰 시공합니다.', '', 'p10a'],
-      ['준공 · 오픈', '준공 점검을 마치고 새 쓰임에 맞춰 공간을 넘겨 드립니다.', '', 'hero'],
-    ]},
-    {name:'숙박업', form:'숙박업', lead:'매물 검토부터 객실 오픈까지, 운영해 본 팀이 함께',
-      title:'매물부터 오픈까지,<br>운영자의 눈으로', sub:'숙박업은 허가와 수익이 먼저입니다. 매물 검토부터 객실 설계, 집기 세팅까지 오픈에 필요한 모든 준비를 한 번에 합니다.', steps:[
-      ['상담', '운영하려는 숙박 형태, 지역, 예산과 오픈 희망 시기를 여쭙습니다.', '', 'p04a'],
-      ['매물 검토', '숙박업 허가가 가능한 건물인지, 입지와 구조를 함께 검토합니다.', '', 'p02b'],
-      ['수익률 분석', '객실 수, 객단가, 운영비를 바탕으로 투자 대비 수익을 따져 봅니다.', '', 'p04c'],
-      ['객실 설계 · 3D', '운영 동선과 청소 동선까지 고려해 객실과 공용 공간을 설계합니다.', '', 'p09a'],
-      ['인허가', '숙박업 신고에 필요한 시설 기준과 서류, 일정을 챙깁니다.', '', 'p04b'],
-      ['시공 · 집기 세팅', '시공을 마치고 침구, 가구, 비품까지 바로 운영할 수 있게 세팅합니다.', '', 'p10c'],
-      ['오픈', '직접 숙박 공간을 운영한 경험으로 오픈 준비를 함께합니다.', '', 's4'],
-    ]},
-    {name:'상업 공간', form:'상가', lead:'F&B · 오피스 · 매장, 브랜드가 보이는 공간',
-      title:'브랜드가 보이는<br>공간을 만드는 법', sub:'업종과 동선에 맞춰 공간을 기획하고, 오픈 일정에 맞춰 가구와 조명, 간판까지 설치합니다.', steps:[
-      ['상담', '업종, 면적, 예산과 오픈 희망 시기를 여쭙습니다.', '', 'p08a'],
-      ['현장 실측', '현장을 방문해 치수와 설비, 전기 용량, 동선 조건을 확인합니다.', '', 'p10b'],
-      ['브랜드 · 동선 기획', '브랜드의 분위기와 손님·직원의 동선에 맞춰 공간을 구성합니다.', '', 'p07a'],
-      ['설계 · 3D', '3D 시안으로 완성 모습을 미리 보고 마감재와 조명을 정합니다.', '', 'p09a'],
-      ['견적 · 계약', '공정별 견적서와 일정표를 드리고 계약합니다.', '', 'p05c'],
-      ['시공', '오픈 일정에 맞춰 공정별로 시공하고 중간 점검 내용을 공유합니다.', '', 'p10c'],
-      ['가구 · 사인 · 오픈', '가구, 조명, 간판까지 설치하고 오픈을 함께합니다.', '', 'p06a'],
-    ]},
+  roadmapStep: 2000,   // 로드맵이 다음 단계로 넘어가는 간격(ms). 2000 = 2초
+  /* 진행 과정 로드맵: [단계 이름, 설명] — 순서대로 표시됩니다 */
+  roadmap: [
+    ['상담', '현장 위치와 연식, 예산과 희망하시는 방향을 중심으로 상담합니다.'],
+    ['1차 미팅', '현장을 함께 보며 구조와 설비 상태, 원하시는 방향을 확인합니다.'],
+    ['제안서 제출', '공간 계획과 디자인, 공사 범위, 일정을 정리해 제안서를 드립니다.'],
+    ['2차 미팅', '제안서를 함께 보며 범위와 디자인, 예산을 조정합니다.'],
+    ['견적 및 계약', '확정된 범위로 공정별 세부 견적을 산출하고 계약서를 작성합니다.'],
+    ['현장 답사', '총괄·설계·현장 담당자가 모두 현장에 모여 공사 전 변수를 점검하고, 의뢰인과 공간에 대한 최종 회의를 진행합니다.'],
+    ['시공', '철거부터 마감까지 공정표에 맞춰 시공하고 진행 상황을 공유합니다.'],
+    ['준공', '마감 상태를 함께 점검하고 공간을 넘겨 드립니다.'],
+    ['셋팅 및 유지·보수', '가구와 집기 셋팅부터 오픈 뒤 유지·보수까지 이어서 챙깁니다.'],
   ],
   /* 자주 묻는 질문: [질문, 답] */
   faq: [
@@ -693,8 +730,8 @@ const SITE = {
   /* 팀: [이름, 직함, 한 마디(비우면 안 보임), 사진 파일(비우면 이니셜), 서명] — 장수진 대표 사진은 받으면 교체(서명 jangsujin) */
   team: [
     /* 5번째 칸: 사진 위 필기체 서명(비우면 안 보임) */
-    ['장수진', '대표', '현장은 최전선이자 마지노선입니다. 안 되는 것도 가능하게 만드는 것, 그것이 저희의 방식입니다.', 'team1.webp', 'jangsujin'],
-    ['임동철', '이사', '이 세상에 같은 디자인은 없습니다. 새로운 공간을 위한 새로운 디자인, 그것이 저희의 방식입니다.', 'team2.webp', 'imdongcheol'],
+    ['장수진', '대표', '현장은 최전선이자\n마지노선입니다.\n안 되는 것도\n가능하게 만드는 것,\n그것이 저희의 방식입니다.', 'team1.webp', 'jangsujin'],
+    ['임동철', '이사', '이 세상에 같은\n디자인은 없습니다.\n새로운 공간을 위한\n새로운 디자인,\n그것이 저희의 방식입니다.', 'team2.webp', 'imdongcheol'],
   ],
   /* 가이드 PDF: 파일을 올리면 이름을 적어 주세요 (예: 'guide.pdf'). 비우면 '문자로 보내 드립니다' 안내 */
   guidePdf: '',
@@ -708,18 +745,13 @@ const SITE = {
   gform: { action:'https://docs.google.com/forms/d/e/1FAIpQLSfTWocHpzHpKiSV9ny65gDoeaeubQvpilrMDEoJKiwxpIvwbg/formResponse',
            name:'entry.1030622577', phone:'entry.1333889386', type:'entry.1013378194', when:'entry.466511215', msg:'entry.1623295421' },
 };
-/* 프로젝트 10개: 사진은 images 폴더, 첫 사진이 대표 사진. before:true면 두 번째 사진을 '공사 전'으로 표시 */
+/* 프로젝트 5개: 사진은 images 폴더, 첫 사진이 대표 사진. before:true면 두 번째 사진을 '공사 전'으로 표시 */
 const PROJECTS = [
   {type:'건물 리모델링', title:'1968년생 2층 건물 리모델링', place:'성동구 성수동', year:'', scope:'내·외부 전체 리모델링 · 인허가 없는 리모델링', text:'1968년에 지어진 2층 건물입니다. 인허가가 필요 없는 범위에서 내부를 전체 철거한 뒤 외장재와 샷시, 화장실까지 모두 새로 바꿨습니다.', imgs:['p01a','p01b','p01c','p01d','p01e','p01f','p01g','p01h','p01i','p01j','p01k','p01l','p01m','p01n'], before:true},
-  {type:'건물 리모델링', title:'붉은 벽돌 단독주택 → 상업 공간', place:'', year:'', scope:'용도변경 · 외관 리모델링', text:'붉은 벽돌과 기와의 단독주택을 흰 벽돌과 검정 철물로 정리해 상업 공간으로 바꿨습니다.', imgs:['p02a','p02b'], before:true},
-  {type:'건물 리모델링', title:'6층 건물 외관 리모델링', place:'', year:'', scope:'외관 · 창호 교체', text:'벽돌 입면과 깊은 창으로 건물의 인상을 새로 만들었습니다.', imgs:['p03a']},
   {type:'숙박업', title:'1991년생 건물 호스텔 용도변경', place:'강남구 삼성동', year:'', scope:'용도변경 · 설계 · 시공', text:'1991년에 지어진 일반주거지역 건물입니다. 관광숙박업으로 용도를 변경하고 사업계획승인을 받은 뒤 호스텔로 설계하고 시공했습니다.', imgs:['p04a','p04b','p04c','p04d','p04e','p04f','p04g','p04h','p04i','p04j','p04k']},
-  {type:'상업 공간', title:'유리 회의실과 스투코 벽의 오피스', place:'', year:'', scope:'사무실 인테리어', text:'정면에서 유리만 보이도록 프레임을 숨긴 회의실, 스투코 도장 벽, 마블 패턴 회의실로 개방감과 집중을 함께 잡았습니다.', imgs:['p05a','p05b','p05c']},
   {type:'건물 리모델링', title:'1992년생 3층 다가구주택 대수선', place:'마포구 망원동', year:'', scope:'용도변경 · 대수선 · 전체 리모델링', text:'1992년에 지어진 3층 다가구주택입니다. 주택을 상업 시설로 용도변경하면서 내력벽을 해체하고 외부 입면을 새로 바꿨습니다.', imgs:['p06a','p06b','p06c','p06d','p06e','p06f','p06g','p06h']},
-  {type:'상업 공간', title:'원목 다이닝 라운지', place:'', year:'', scope:'상업 공간 인테리어', text:'원목 테이블과 계단 아래 수납, 간접 조명으로 따뜻한 모임 공간을 만들었습니다.', imgs:['p07a']},
-  {type:'상업 공간', title:'통창 카페', place:'', year:'', scope:'카페 인테리어', text:'한 면 전체를 통창으로 열어 거리 풍경이 공간의 일부가 되도록 했습니다.', imgs:['p08a']},
-  {type:'상업 공간', title:'브랜드 오피스 설계 (3D)', place:'', year:'', scope:'사무실 설계 · 3D', text:'유리 블록 벽과 네이비 브랜드 월로 브랜드가 바로 보이는 오피스 입구를 설계했습니다. 3D 설계 이미지입니다.', imgs:['p09a']},
-  {type:'건물 리모델링', title:'대수선 · 구조 보강 현장', place:'', year:'', scope:'대수선 · H빔 구조 보강', text:'오래된 건물의 구조를 H빔으로 보강하고 외장을 새로 하는 공정입니다. 완공 사진은 추가 예정입니다.', imgs:['p10a','p10b','p10c']},
+  {type:'상업 공간', title:'역삼동 소규모 아트홀', place:'강남구 역삼동', year:'', scope:'소규모 공연장 인테리어', text:'팬 사인회와 공연을 위한 소규모 공연장입니다. 무대와 계단식 객석, 공연 조명, 흡음 마감으로 공간을 구성했습니다.', imgs:['p11a','p11b','p11c','p11d','p11e','p11f','p11g']},
+  {type:'건물 리모델링', title:'1988년생 2층 단독주택 용도변경', place:'광진구 자양동', year:'', scope:'용도변경 · 대수선 · 일부 증축', text:'1988년에 지어진 2층 단독주택입니다. 기존 건물의 스타일을 살리면서 세 가지 색만으로 디자인했습니다. 옛 정취는 그대로 두되, 세련되게 풀어냈습니다.', imgs:['p12a','p12b','p12c','p12d','p12e','p12f','p12g','p12h','p12i','p12j','p12k','p12l','p12m'], before:true},
 ];
 /* ============================================ */
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -762,41 +794,68 @@ $('#sg').innerHTML=SITE.stats.filter(x=>x[0]).map(x=>{const pre=x[2]==='Since',s
   const run=()=>{cancelAnimationFrame(raf);const T=1800,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/T),ease=1-Math.pow(1-k,4);
       nums.forEach(e=>{e.textContent=Math.round(+e.dataset.to*ease)});if(k<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
   zero();new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)run();else zero()})},{threshold:.35}).observe($('#sg'))})();
-/* 진행 과정: 분야 자동 전환 + 단계 슬라이드 */
+/* 진행 과정 로드맵: 보이는 동안 STEP 시간마다 다음 단계로, 선은 끊김 없이 계속 채워짐 */
 (function(){
-  const C=SITE.process,R=SITE.processRotate||3000,pc=$('#pc'),pv=$('#pv'),pt=$('#pt'),ph=$('#ph'),pp=$('#pp'),two=n=>String(n).padStart(2,'0');
-  let c=0,n=0,t,vis=false,hold=false,arts=[],tabs=[];
-  pc.innerHTML=C.map((x,j)=>`<button role="tab" aria-selected="${!j}"><b>${esc(x.name)}</b><span>${esc(x.lead)}</span><i>${x.steps.length} STEPS</i><em></em></button>`).join('');
-  pc.style.setProperty('--r',R+'ms');
-  const cats=[...pc.children];
-  const build=()=>{const P=C[c].steps,N=P.length;
-    pv.innerHTML=P.map((x,j)=>`<article class="pi" role="tabpanel" aria-label="${esc(C[c].name)} ${j+1}단계 ${esc(x[0])}"><figure><img src="images/${esc(x[3])}.webp" alt=""></figure><div class="px"><div class="pn">${esc(C[c].name)} · <b>${two(j+1)}</b> / ${two(N)}</div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p>${x[2]?`<small>${esc(x[2])}</small>`:''}<div class="pa"><button data-d="-1" aria-label="이전 단계">←</button><button data-d="1" aria-label="다음 단계">→</button><a class="pq" href="#contact" data-s="${esc(x[0])}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/></svg>즉시 상담</a></div></div></article>`).join('');
-    pt.innerHTML=P.map((x,j)=>`<button role="tab"><span>${two(j+1)}</span>${esc(x[0])}<i></i></button>`).join('');
-    arts=[...pv.children];tabs=[...pt.children];tabs.forEach((b,k)=>b.onclick=()=>{stop();go(k)});pt.scrollLeft=0};
-  const go=j=>{const N=arts.length;n=(j+N)%N;arts.forEach((a,k)=>a.classList.toggle('on',k===n));
-    tabs.forEach((b,k)=>b.setAttribute('aria-selected',k===n));
-    const tb=tabs[n];if(n&&pt.scrollWidth>pt.clientWidth)pt.scrollTo({left:tb.offsetLeft-pt.clientWidth/2+tb.offsetWidth/2,behavior:'smooth'})};
-  const head=()=>{ph.classList.add('fade');pp.classList.add('fade');setTimeout(()=>{ph.innerHTML=C[c].title;pp.textContent=C[c].sub;ph.classList.remove('fade');pp.classList.remove('fade')},250)};
-  const pick=(j,auto)=>{c=(j+C.length)%C.length;cats.forEach((b,k)=>{b.setAttribute('aria-selected',k===c);b.classList.remove('run')});
-    head();build();go(0);
-    const cb=cats[c];if(pc.scrollWidth>pc.clientWidth)pc.scrollTo({left:cb.offsetLeft-16,behavior:'smooth'});
-    clearTimeout(t);if(vis&&!hold){void pc.offsetWidth;cb.classList.add('run');t=setTimeout(()=>pick(c+1,true),R)}};
-  const stop=()=>{hold=true;clearTimeout(t);cats.forEach(b=>b.classList.remove('run'))};
-  cats.forEach((b,k)=>b.onclick=()=>{stop();pick(k)});
-  pv.addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){stop();go(n+ +b.dataset.d);return}
-    const q=e.target.closest('.pq');if(!q)return;stop();
-    const f=$('#qf');if(!f)return;const r=f.querySelector(`[name=type][value="${C[c].form}"]`);if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}))}
-    const m=f.elements.msg,tag=`[${C[c].name} · ${q.dataset.s}] 단계 관련 문의입니다.\n`;if(m&&!m.value.trim())m.value=tag;
-    setTimeout(()=>f.elements.name&&f.elements.name.focus({preventScroll:true}),600)});
-  let x0=null;pv.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
-  pv.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){stop();go(n+(dx<0?1:-1))}x0=null});
-  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)hold=true;
-  ph.innerHTML=C[0].title;pp.textContent=C[0].sub;build();go(0);
-  if('IntersectionObserver'in window)new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v===vis)return;vis=v;
-    if(vis&&!hold){cats[c].classList.remove('run');void pc.offsetWidth;cats[c].classList.add('run');clearTimeout(t);t=setTimeout(()=>pick(c+1,true),R)}
-    else{clearTimeout(t);cats.forEach(b=>b.classList.remove('run'))}},{threshold:.35}).observe($('#process'));
+  const R=SITE.roadmap||[],N=R.length,STEP=SITE.roadmapStep||1500,rs=$('#rmx .rs'),rp=$('#rmx .rp'),two=n=>String(n).padStart(2,'0');
+  rs.style.setProperty('--n',N);
+  rs.insertAdjacentHTML('beforeend',R.map((x,j)=>`<button role="tab" aria-selected="false" aria-label="${j+1}단계 ${esc(x[0])}"><i class="dot"></i><b>${two(j+1)}</b><span>${esc(x[0])}</span></button>`).join(''));
+  const bs=[...rs.querySelectorAll('button')],bar=rs.querySelector('.rl b'),num=rp.querySelector('.rpn'),h=rp.querySelector('h3'),p=rp.querySelector('p');
+  let n=0,t,vis=false,hold=matchMedia('(prefers-reduced-motion: reduce)').matches,over=false;
+  const pct=k=>(N>1?Math.min(k,N-1)/(N-1)*100:0)+'%';
+  const setBar=(k,ms,ease)=>{bar.style.transition=ms?`width ${ms}ms ${ease||'linear'}`:'none';bar.style.width=pct(k)};
+  const put=()=>{num.innerHTML=`${two(n+1)}<small>STEP ${two(n+1)} / ${two(N)}</small>`;h.textContent=R[n][0];p.textContent=R[n][1];rp.classList.remove('fade')};
+  const mark=()=>bs.forEach((b,k)=>{b.setAttribute('aria-selected',k===n);b.classList.toggle('past',k<n)});
+  const show=(j,first)=>{n=(j+N)%N;mark();if(first)put();else{rp.classList.add('fade');setTimeout(put,260)}};
+  const running=()=>vis&&!hold&&!over;
+  const loop=()=>{clearTimeout(t);if(!running())return;
+    if(n<N-1){setBar(n+1,STEP);t=setTimeout(()=>{show(n+1);loop()},STEP)}
+    else t=setTimeout(()=>{if(!running())return;setBar(0,0);show(0);void bar.offsetWidth;loop()},STEP*1.8)};
+  const pause=()=>{clearTimeout(t);setBar(n,250,'ease')};
+  const stop=()=>{hold=true;pause()};
+  bs.forEach((b,k)=>b.onclick=()=>{stop();show(k);setBar(k,400,'ease')});
+  rp.querySelectorAll('.ar').forEach(b=>b.onclick=()=>{stop();show(n+ +b.dataset.d);setBar(n,400,'ease')});
+  let x0=null;rp.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+  rp.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40){stop();show(n+(dx<0?1:-1));setBar(n,400,'ease')}});
+  const box=$('#rmx');box.addEventListener('mouseenter',()=>{over=true;pause()});box.addEventListener('mouseleave',()=>{over=false;loop()});
+  show(0,true);setBar(0,0);
+  if('IntersectionObserver'in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)loop();else pause()},{threshold:.4}).observe(box);
 })();
 $('#faqList').innerHTML=SITE.faq.map(x=>`<details><summary>${esc(x[0])}</summary><p>${esc(x[1])}</p></details>`).join('');
+/* 인사말: 서명이 써지듯, 제목은 획이 모여 만들어지듯 */
+(function(){
+  document.documentElement.classList.add('js');
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sg=$('#about .sign');
+  if(sg){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){setTimeout(()=>sg.classList.add('go'),250);o.disconnect()}}),{threshold:.6});o.observe(sg)}
+  const h=$('#about .sh h2');if(!h||RM||!window.HTMLCanvasElement)return;
+  const COL=getComputedStyle(h).color;h.classList.add('asm','wait');
+  const run=()=>{
+    const dpr=Math.min(2,devicePixelRatio||1),hr=h.getBoundingClientRect(),cs=getComputedStyle(h);
+    const vw=document.documentElement.clientWidth,padX=Math.min(120,hr.left,vw-hr.right),padY=90;
+    const W=hr.width+padX*2,H=hr.height+padY*2;
+    const cv=document.createElement('canvas');cv.width=Math.ceil(W*dpr);cv.height=Math.ceil(H*dpr);
+    cv.style.cssText=`left:${-padX}px;top:${-padY}px;width:${W}px;height:${H}px`;
+    const off=document.createElement('canvas');off.width=cv.width;off.height=cv.height;const o=off.getContext('2d');
+    o.scale(dpr,dpr);o.fillStyle='#000';o.font=`${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;o.textBaseline='middle';
+    const tw=document.createTreeWalker(h,NodeFilter.SHOW_TEXT);let n;
+    while(n=tw.nextNode()){const t=n.textContent.trim();if(!t)continue;const rg=document.createRange();rg.selectNodeContents(n);const r=rg.getClientRects()[0];if(!r)continue;
+      o.fillText(t,r.left-hr.left+padX,r.top-hr.top+padY+r.height/2)}
+    const d=o.getImageData(0,0,off.width,off.height).data,P=[],st=Math.max(2,Math.round(2.6*dpr));
+    for(let y=0;y<off.height;y+=st)for(let x=0;x<off.width;x+=st)if(d[(y*off.width+x)*4+3]>120){
+      const a=Math.random()*Math.PI*2,r=60+Math.random()*160;
+      P.push({tx:x,ty:y,sx:x+Math.cos(a)*r*dpr,sy:y+Math.sin(a)*r*dpr*.6,a0:Math.random()*Math.PI,dl:(x/off.width)*520+Math.random()*380})}
+    const c=cv.getContext('2d');h.appendChild(cv);
+    const col=COL,DUR=1100,ease=t=>1-Math.pow(1-t,3);let t0=null;
+    const frame=ts=>{if(t0===null)t0=ts;const T=ts-t0;c.clearRect(0,0,cv.width,cv.height);c.strokeStyle=col;c.lineCap='round';c.lineWidth=1.3*dpr;c.beginPath();let left=0;
+      for(const p of P){let k=(T-p.dl)/DUR;if(k<=0){left++;continue}if(k>1)k=1;else left++;const e=ease(k),x=p.sx+(p.tx-p.sx)*e,y=p.sy+(p.ty-p.sy)*e,L=(9*(1-e)+st*.55)*1,an=p.a0*(1-e);
+        c.moveTo(x-Math.cos(an)*L/2,y-Math.sin(an)*L/2);c.lineTo(x+Math.cos(an)*L/2,y+Math.sin(an)*L/2)}
+      c.stroke();
+      if(left>0)requestAnimationFrame(frame);
+      else{h.classList.add('show');h.classList.remove('wait');cv.style.transition='opacity .6s';cv.style.opacity='0';setTimeout(()=>{cv.remove();h.classList.remove('show')},700)}};
+    requestAnimationFrame(frame)};
+  const go=()=>{(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(run,150))};
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.disconnect();go()}}),{threshold:.6});io.observe(h);
+})();
 /* 첫 화면 문구: 타자 치듯 한 글자씩 (한글은 자모가 조합되는 순서로) */
 (function(){
   const h=$('#heroT');if(!h)return;
@@ -845,7 +904,7 @@ $('#faqList').innerHTML=SITE.faq.map(x=>`<details><summary>${esc(x[0])}</summary
   go(0);
 })();
 /* 팀 */
-$('#teamg').innerHTML=SITE.team.map(x=>`<figure class="tm"><div class="ph">${x[3]?`<img src="images/${esc(x[3])}" alt="${esc(x[0])} ${esc(x[1])}" loading="lazy">`:`<span>${esc(x[0].slice(0,1))}</span>`}${x[4]?`<i class="sig" aria-hidden="true">${esc(x[4])}</i>`:''}</div><figcaption>${x[2]?`<blockquote>“${esc(x[2])}”</blockquote>`:''}<b>${esc(x[0])}</b><small>${esc(x[1])}</small></figcaption></figure>`).join('');
+$('#teamg').innerHTML=SITE.team.map(x=>`<figure class="tm"><div class="ph">${x[3]?`<img src="images/${esc(x[3])}" alt="${esc(x[0])} ${esc(x[1])}" loading="lazy">`:`<span>${esc(x[0].slice(0,1))}</span>`}${x[4]?`<i class="sig" aria-hidden="true">${esc(x[4])}</i>`:''}</div><figcaption>${x[2]?`<blockquote>“${esc(x[2]).replace(/\n/g,'<br class="mo"> ')}”</blockquote>`:''}<b>${esc(x[0])}</b><small>${esc(x[1])}</small></figcaption></figure>`).join('');
 /* 유입 경로: 링크 끝 ?from=ig 등을 기억해 신청서에 함께 보냄 */
 const SRC_NAMES={ig:'인스타그램',hoffer:'HOFFER 인스타',blog:'네이버 블로그',clip:'네이버 클립',inpock:'인포크',kakao:'카카오톡',naver:'네이버 검색',card:'명함·QR'};
 const SRC=(()=>{let v='';try{v=new URLSearchParams(location.search).get('from')||sessionStorage.getItem('odl_from')||'';if(v)sessionStorage.setItem('odl_from',v)}catch(e){}return v?(SRC_NAMES[v]||v):''})();
@@ -903,7 +962,8 @@ function render(){
   /* 흐르는 띠: 나머지 프로젝트를 두 번 이어 붙여 끊김 없이 */
   const rest=PJ.map((p,i)=>[p,i]).slice(1,SITE.stripMax||12);
   const card=([p,i],dup)=>`<button class="sc" data-i="${i}"${dup?' aria-hidden="true" tabindex="-1"':''}><span class="ph"><img src="images/${p.imgs[0]}.webp" alt="${dup?'':esc(p.title)}" loading="lazy"></span><span class="st2"><b>${two(i+1)}</b>${esc(p.title)}</span></button>`;
-  $('#track').innerHTML=rest.map(x=>card(x)).join('')+rest.map(x=>card(x,1)).join('');
+  const few=rest.length<5;$('#strip').classList.toggle('few',few);$('#strip').style.setProperty('--c',rest.length||1);
+  $('#track').innerHTML=rest.map(x=>card(x)).join('')+(few?'':rest.map(x=>card(x,1)).join(''));
   /* 전체 보기 */
   $('#allN').textContent='('+PJ.length+')';$('#allN2').textContent=two(PJ.length);
   $('#grid').innerHTML=PJ.map((p,i)=>`<button class="card" data-i="${i}"><div class="ph"><img src="images/${p.imgs[0]}.webp" alt="${esc(p.title)}" loading="lazy"></div><div class="tx"><span class="n">${two(i+1)}</span><h3>${esc(p.title)}</h3><div class="m">${esc([meta(p),p.before?'Before / After':''].filter(Boolean).join(' · '))}</div></div></button>`).join('');
@@ -911,7 +971,7 @@ function render(){
 render();
 if(window.__rv)window.__rv();
 /* 흐르는 띠 움직임: 천천히 왼쪽으로, 손대면 멈춤 */
-(function(){const st=$('#strip');if(!st)return;let paused=false,t=0,raf,last=0,acc=0;
+(function(){const st=$('#strip');if(!st||st.classList.contains('few'))return;let paused=false,t=0,raf,last=0,acc=0;
   const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   const half=()=>st.scrollWidth/2;
   const tick=ts=>{const dt=last?Math.min(ts-last,50):16;last=ts;if(!paused&&!reduce&&vis){acc+=dt*0.035;const w=Math.floor(acc);if(w){st.scrollLeft+=w;acc-=w}}if(st.scrollLeft>=half())st.scrollLeft-=half();raf=requestAnimationFrame(tick)};
