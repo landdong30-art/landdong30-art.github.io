@@ -7,7 +7,7 @@
 <meta name="description" content="Offer Design Lab (ODL) is a Seoul studio specializing in remodeling old buildings: major renovation, change of use, hostels and hospitality, offices and commercial interiors. One team from design to construction. Also known in Korean as 오퍼디자인랩, 오퍼디자인, 오퍼랩, 오디랩. 5 Samseong-ro 108-gil, Gangnam-gu — 3 minutes from Samseong Jungang Station.">
 <meta name="keywords" content="Offer Design Lab, ODL, 오퍼디자인랩, 오퍼디자인, 오퍼랩, 오디랩, old building remodeling Seoul, commercial interior, hospitality interior, Gangnam office remodeling">
 <meta property="og:title" content="Offer Design Lab (ODL) | 오퍼디자인랩">
-<meta property="og:description" content="Design that always turns old spaces into new ones. Offer Design Lab (ODL, 오퍼디자인랩·오퍼디자인·오퍼랩·오디랩) — old building remodeling · Hospitality · Commercial spaces">
+<meta property="og:description" content="Old spaces, made new. Offer Design Lab (ODL, 오퍼디자인랩·오퍼디자인·오퍼랩·오디랩) — old building remodeling · Hospitality · Commercial spaces">
 <meta property="og:site_name" content="Offer Design Lab ODL">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://odl.co.kr/images/hero.jpg">
@@ -212,6 +212,9 @@ section>.wrap>.sh{border-top-color:var(--ink)}
 .gd .badge{position:absolute;top:14px;right:-10px;background:var(--red);color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;padding:6px 12px;transform:rotate(2deg)}
 .gd p .soon{font-weight:600;color:var(--ink)}
 .gdone b{display:block;font-size:20px;font-weight:600;margin-bottom:10px}
+.gdl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 16px}
+.gdl .btn{padding:0 22px;font-size:14.5px}
+.gdl span{font-size:13px;color:#55554f}
 @media(max-width:760px){.gd{grid-template-columns:minmax(0,1fr)}.gd figure{max-width:200px}.gf{grid-template-columns:minmax(0,1fr)}.gf button{min-height:50px}}
 /* mobile bar */
 .mbar{display:none}
@@ -529,7 +532,7 @@ br.mo{display:none!important}</style>
   <div class="wrap">
     <div>
     <div class="k">OFFER DESIGN LAB</div>
-    <h1 id="heroT" aria-label="Design that always turns old spaces into new ones.">Design that always<br class="mo"> turns old spaces<br>into <em>new ones</em>.</h1>
+    <h1 id="heroT" aria-label="Old spaces, made new.">Old spaces,<br class="mo"> made <em>new</em>.</h1>
     <div class="btns hb"><a class="btn red" href="#contact">Free consultation</a><a class="btn wline" data-link="tel"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call us</a><a class="tl more" href="#projects">View projects</a></div>
     </div>
     <a class="cue" href="#about" aria-label="Scroll down"><span>Scroll</span><i></i></a>
@@ -641,15 +644,16 @@ br.mo{display:none!important}</style>
 </div></section>
 
 <section id="guide" class="guide"><div class="wrap"><div class="gd">
-  <figure><img src="images/guide.webp" alt="Cover: Old building remodeling — cost and schedule guide" loading="lazy"><span class="badge">Coming soon</span></figure>
+  <figure><img src="images/guide.webp" alt="Cover: Remodeling old commercial buildings — field guide" loading="lazy"><span class="badge">Free PDF</span></figure>
   <div>
-    <div class="no">FREE GUIDE · Coming soon</div>
-    <h2>Old building remodeling:<br>a cost and schedule guide</h2>
-    <p>We are <b class="soon">preparing a guide</b> to the cost and schedule of remodeling an old building.<br class="mo"> Leave your name and number<br class="mo"> and you will be the first to get it.</p>
+    <div class="no">FREE GUIDE · 10-PAGE PDF (KOREAN)</div>
+    <h2>Remodeling old commercial buildings:<br>a field guide</h2>
+    <p>What to check before you sign — building age, structure, change of use, fire, parking and septic tank — plus practical tips to stop the budget from blowing up, and the free 3-photo space check.<br class="mo"> Ten pages, written in Korean.</p>
+    <div class="gdl"><a class="btn red" href="assets/docs/odl-remodeling-guide-2026.pdf" download="odl-remodeling-guide-2026.pdf">Download the guide PDF (10 pages)</a></div>
     <form class="gf" id="gf" novalidate>
       <input type="text" name="name" placeholder="Name" autocomplete="name" maxlength="40" aria-label="Name">
       <input type="tel" name="phone" placeholder="Phone 010-0000-0000" autocomplete="tel" inputmode="tel" maxlength="20" aria-label="Phone">
-      <button type="submit">Send it when ready</button>
+      <button type="submit">Text it to me</button>
       <label class="agree"><input type="checkbox" name="agree"><span>I agree to the use of my personal information (Required) <a href="privacy.html" target="_blank" rel="noopener">View (Korean)</a></span></label>
       <div class="err" id="gerr" role="alert"></div>
     </form>
@@ -687,7 +691,7 @@ const SITE = {
   phone: '02-553-8333',                 // 대표 번호
   mobile: '010-3974-4982',              // 모바일
   email: 'contact@odl.co.kr',
-  hours: 'Weekdays 08:00 – 18:00',
+  hours: 'Weekdays 09:00 – 18:00 · Closed weekends & holidays',
   ig: 'https://www.instagram.com/offer_design.lab/',
   hoffer: 'https://www.instagram.com/hope_offer/',
   blog: 'https://blog.naver.com/landdong',
@@ -736,7 +740,7 @@ const SITE = {
     ['Lim Dongcheol', 'Director', 'No two designs in this world\nare the same.\nNew design for every new space —\nthat is how we work.', 'team2.webp', 'imdongcheol'],
   ],
   /* 가이드 PDF: 파일을 올리면 이름을 적어 주세요 (예: 'guide.pdf'). 비우면 '문자로 보내 드립니다' 안내 */
-  guidePdf: '',
+  guidePdf: 'assets/docs/odl-remodeling-guide-2026.pdf',
   /* 신청서 공간 유형: [화면에 보이는 이름, 구글 폼 선택지 글자]. 구글 폼 선택지를 바꾸면 오른쪽 글자도 같이 바꾸기 */
   stripMax: 12,   // 홈 화면 흐르는 띠에 보여줄 최대 개수(대표 포함). 나머지는 '전체 프로젝트 보기'에서
   types: [['Building remodel','건물'],['Hospitality','숙박업'],['Commercial','상가'],['Other','기타']],
@@ -914,8 +918,8 @@ $('#faqList').innerHTML=SITE.faq.map(x=>`<details><summary>${esc(x[0])}</summary
 /* 팀 */
 $('#teamg').innerHTML=SITE.team.map(x=>`<figure class="tm"><div class="ph">${x[3]?`<img src="images/${esc(x[3])}" alt="${esc(x[0])} ${esc(x[1])}" loading="lazy">`:`<span>${esc(x[0].slice(0,1))}</span>`}${x[4]?`<i class="sig" aria-hidden="true">${esc(x[4])}</i>`:''}</div><figcaption>${x[2]?`<blockquote>“${esc(x[2]).replace(/\n/g,'<br class="mo"> ')}”</blockquote>`:''}<b>${esc(x[0])}</b><small>${esc(x[1])}</small></figcaption></figure>`).join('');
 /* 유입 경로: 링크 끝 ?from=ig 등을 기억해 신청서에 함께 보냄 */
-const SRC_NAMES={ig:'Instagram',hoffer:'HOFFER Instagram',blog:'Naver Blog',clip:'Naver Clip',inpock:'Inpock',kakao:'KakaoTalk',naver:'Naver search',card:'Business card / QR'};
-const SRC=(()=>{let v='';try{v=new URLSearchParams(location.search).get('from')||sessionStorage.getItem('odl_from')||'';if(v)sessionStorage.setItem('odl_from',v)}catch(e){}return v?(SRC_NAMES[v]||v):''})();
+const SRC_NAMES={ig:'Instagram',plantdc:'@plant_dc',hoffer:'HOFFER Instagram',blog:'Naver Blog',clip:'Naver Clip',place:'Naver Place',daangn:'Daangn',google:'Google',powerlink:'Naver PowerLink',card:'Business card / QR',sample:'B2B sample',guide:'Guide PDF',inpock:'Inpock',kakao:'KakaoTalk',naver:'Naver search'};
+const SRC=(()=>{let v='';try{v=(new URLSearchParams(location.search).get('from')||sessionStorage.getItem('odl_from')||'').trim().toLowerCase();if(v)sessionStorage.setItem('odl_from',v)}catch(e){}return v?(SRC_NAMES[v]||v):''})();
 const srcTag=()=>SRC?`[EN site · source: ${SRC}] `:'';
 /* 구글 폼으로 보내기 (상담 신청서·가이드 공용) */
 function sendG(fields,done){const G=SITE.gform;if(!G.action){console.log('Preview submission',fields);return done()}
@@ -929,8 +933,8 @@ $('#gf').addEventListener('submit',e=>{e.preventDefault();const f=e.target,v=k=>
   if(!/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(v('phone'))){err.textContent='Please enter your phone number like 010-0000-0000.';return f.elements.phone.focus()}
   if(!f.elements.agree.checked){err.textContent='Please agree to the use of your personal information.';return}
   const G=SITE.gform;f.querySelector('button').disabled=true;
-  sendG([[G.name,v('name')],[G.phone,v('phone')],[G.type,'건물'],[G.msg,srcTag()+'[EN site · guide PDF request] Please send me the guide when it is ready.']],()=>{
-    f.outerHTML=`<div class="gdone"><b>You are on the list, ${esc(v('name'))}.</b>${SITE.guidePdf?`<a class="btn red" href="${esc(SITE.guidePdf)}" download>Download the guide PDF</a>`:`<p>When the guide is ready we will text it to ${esc(v('phone'))}.</p>`}</div>`})});
+  sendG([[G.name,v('name')],[G.phone,v('phone')],[G.type,'건물'],[G.msg,srcTag()+'[EN site · guide PDF request] Please send me the guide.']],()=>{
+    f.outerHTML=`<div class="gdone"><b>Thank you, ${esc(v('name'))}.</b>${SITE.guidePdf?`<p>You can download the guide PDF right now.</p><a class="btn red" href="${esc(SITE.guidePdf)}" download="odl-remodeling-guide-2026.pdf">Download the guide PDF</a>`:`<p>When the guide is ready we will text it to ${esc(v('phone'))}.</p>`}</div>`})});
 /* 휴대폰 하단 상담 바: 상담 문의 섹션이 보이면 숨김 */
 (function(){const bar=$('#mbar');if(!bar||!('IntersectionObserver'in window))return;
   const seen=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('off',seen.size>0)},{threshold:.05});
