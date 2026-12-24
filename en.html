@@ -693,7 +693,7 @@ const SITE = {
   phone: '02-553-8333',                 // 대표 번호
   mobile: '010-3974-4982',              // 모바일
   email: 'contact@odl.co.kr',
-  hours: 'Weekdays 08:00 – 18:00',
+  hours: 'Weekdays 09:00 – 18:00 · Closed weekends & holidays',
   ig: 'https://www.instagram.com/offer_design.lab/',
   hoffer: 'https://www.instagram.com/hope_offer/',
   blog: 'https://blog.naver.com/landdong',
@@ -921,10 +921,10 @@ $('#faqList').innerHTML=SITE.faq.map(x=>`<details><summary>${esc(x[0])}</summary
 /* 팀 */
 $('#teamg').innerHTML=SITE.team.map(x=>`<figure class="tm"><div class="ph">${x[3]?`<img src="images/${esc(x[3])}" alt="${esc(x[0])} ${esc(x[1])}" loading="lazy">`:`<span>${esc(x[0].slice(0,1))}</span>`}${x[4]?`<i class="sig" aria-hidden="true">${esc(x[4])}</i>`:''}</div><figcaption>${x[2]?`<blockquote>“${esc(x[2]).replace(/\n/g,'<br class="mo"> ')}”</blockquote>`:''}<b>${esc(x[0])}</b><small>${esc(x[1])}</small></figcaption></figure>`).join('');
 /* 유입 경로: 링크 끝 ?from=ig 등을 기억해 신청서에 함께 보냄 */
-const SRC_NAMES={ig:'Instagram',hoffer:'HOFFER Instagram',blog:'Naver Blog',clip:'Naver Clip',inpock:'Inpock',kakao:'KakaoTalk',naver:'Naver search',card:'Business card / QR',ig_hoffer_gr:'HOFFER 인스타(그린)',ig_odl_gr:'ODL 인스타(그린)'};
+const SRC_NAMES={ig:'Instagram',plantdc:'@plant_dc',hoffer:'HOFFER Instagram',blog:'Naver Blog',clip:'Naver Clip',place:'Naver Place',daangn:'Daangn',google:'Google',powerlink:'Naver PowerLink',card:'Business card / QR',sample:'B2B sample',guide:'Guide PDF',inpock:'Inpock',kakao:'KakaoTalk',naver:'Naver search',ig_hoffer_gr:'HOFFER 인스타(그린)',ig_odl_gr:'ODL 인스타(그린)'};
 /* 그린리모델링 배너 */
 (function(){const g=SITE.green,b=document.querySelector('.grb');if(!g||!b||document.documentElement.lang!=='ko')return;const d=new Date(Date.now()+9*36e5).toISOString().slice(0,10);if(g.open&&(!g.until||d<=g.until))b.hidden=false})();
-const SRC=(()=>{let v='';try{v=new URLSearchParams(location.search).get('from')||sessionStorage.getItem('odl_from')||'';if(v)sessionStorage.setItem('odl_from',v)}catch(e){}return v?(SRC_NAMES[v]||v):''})();
+const SRC=(()=>{let v='';try{v=(new URLSearchParams(location.search).get('from')||sessionStorage.getItem('odl_from')||'').trim().toLowerCase();if(v)sessionStorage.setItem('odl_from',v)}catch(e){}return v?(SRC_NAMES[v]||v):''})();
 const srcTag=()=>SRC?`[EN site · source: ${SRC}] `:'';
 /* 구글 폼으로 보내기 (상담 신청서·가이드 공용) */
 function sendG(fields,done){const G=SITE.gform;if(!G.action){console.log('Preview submission',fields);return done()}
